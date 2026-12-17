@@ -1,0 +1,14 @@
+\subsection{Shutdown}
+\label{sec:shutdown}
+
+During shutdown, the engine is transferred from its nominal operating condition to a safe non-operating state. This is typically achieved by closing the main propellant valves and interrupting the energy supply to the turbines. Similar to start-up, the sequence and closing characteristics of the valves determine the transient mixture ratio and chamber-pressure decay.
+
+The fuel and oxidizer systems generally have different stored fluid masses, pressure levels, valve response times, and hydraulic resistances. The corresponding mass flows therefore do not necessarily decrease at the same rate. This can cause temporary fuel-rich or oxidizer-rich conditions in the combustion chamber. Depending on the engine and propellant combination, such mixture-ratio excursions can increase thermal loads, affect combustion stability, or expose components to an undesirable chemical environment.
+
+After the turbine-driving flow is reduced, the turbopumps continue to rotate because of their mechanical inertia. The decreasing pump pressure rise, residual system pressure, and continuing discharge of propellant determine the chamber-pressure tail-off. Reverse flows or pressure equalisation between connected volumes may occur if the valve sequence and check-valve behaviour are not represented correctly.
+
+Thermal processes also continue after combustion has ended. Heat stored in the combustion chamber walls can be transferred to the remaining coolant and may cause boiling or pressure build-up in trapped fluid volumes. This effect is commonly referred to as thermal soak-back. Purging and venting procedures may therefore be required to remove residual propellant, prevent undesired reactions, and return the engine to a safe condition.
+
+For reusable engines, chilldown, start-up, and shutdown are not only operational events but also contribute to component lifetime. Repeated thermal gradients, pressure cycles, turbopump acceleration, and changes in mechanical loading can lead to low-cycle fatigue and accumulated damage. Consequently, a transient engine model should predict both the overall system response and the local operating conditions relevant to component limitations.
+
+In the context of this work, particular attention is given to the prediction capability of the existing LUMEN system model during ignition and start-up. The comparison with experimental data is used to determine whether the implemented component models, initial conditions, valve sequences, heat-transfer models, and turbopump characteristics reproduce the dominant physical processes of the transient. Remaining discrepancies can subsequently be assigned to individual subsystems and used to identify potential model improvements.

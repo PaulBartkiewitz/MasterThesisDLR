@@ -1,0 +1,51 @@
+\newpage
+\section{Pipeing}
+\label{lab:piping_old_model_subsystem}
+Pipes are used to connect the individual components, thereby the pipes influence the fluid in terms of pressure loss and temperature change of the transported fluid. Since heat flow in the pipes itself is dependent on the temperature of the wall and the fluid it can have transient effects causing incorrect flow quantities which can lead to intensified off nominal bevior of other components.
+
+\begin{center}
+    \includegraphics[
+        width=0.8\linewidth, height=0.75\textheight, keepaspectratio]
+        {{Images/4_EcoSim Model/4.3/4.3.5_Pipeing/schematic_with_pipes.png}}
+    \captionof{figure}{Relevant Pipe Systems}
+    \label{fig:pipes_overview}
+\end{center}
+
+In total the model is split up in 5 different sub models. Damping valves and Bypass valves are not taken into account, since the mass flow is assumend to be zero anyways. The pipeing after the turbine outlet is not taken into account as well since the turbines choke and therefore the flow conditions downstream of the turbine will not affect the conditions inside the turbine or else upstream.
+
+%--------------------------------------------------------------------------
+% ---------------------------- Supply Lines -------------------------------
+%--------------------------------------------------------------------------
+\paragraph{Supply Lines}
+Both supply lines are connceted to the test bench facility and are feed near constant fluid properties. Both lines are in a good agreement to the experimental values (NEED to check, might be that the temperature is perfect)
+
+\begin{center}
+    \includegraphics[
+        width=0.8\linewidth, height=0.75\textheight, keepaspectratio]
+        {Images/4_EcoSim Model/4_2/Schematics/Sub_Schematic_Oxidizer_Pump_cutted.pdf}
+    \captionof{figure}{Oxidizer pump schematic}
+    \label{fig:sub_schematic_oxidizer_pump}
+\end{center}
+
+
+%--------------------------------------------------------------------------
+% -------------------------- Oxidizer Feed Line ---------------------------
+%--------------------------------------------------------------------------
+\paragraph{Oxidizer Feed Line}
+
+
+
+%--------------------------------------------------------------------------
+% ---------------------------- Fuel Feed Line -----------------------------
+%--------------------------------------------------------------------------
+\paragraph{Fuel Feed Line}
+
+
+
+%--------------------------------------------------------------------------
+% -------------------------- Turbines Feed Line ---------------------------
+%--------------------------------------------------------------------------
+\paragraph{Turbines Feed Line}
+
+
+

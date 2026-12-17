@@ -1,0 +1,183 @@
+%--------------------------------------------------------------------------
+% ---------------------- Turbopumps - Without Spin Start ------------------
+%--------------------------------------------------------------------------
+\newpage
+\section{Turbopumps -- Without Spin Start}
+\label{sec:tp_without_spin_start}
+
+An independent assessment of the turbine submodels is not feasible due
+to the absence of experimental shaft torque measurements. Consequently,
+the pumps and turbines are coupled within the subsystem illustrated in
+Figure~\ref{fig:schematic_submodel_turbopumps_no_spin_start}.
+
+The subsystem incorporates only the piping elements required for
+numerically stable operation. This approach minimises the influence
+of heat transfer and pressure losses within the turbine inlet piping,
+allowing the investigation to focus on the predictive capability of
+the turbopump submodels themselves.
+
+%--------------------------------------------------------------------------
+% ----------------------------- Submodel Schematic ------------------------
+%--------------------------------------------------------------------------
+
+\begin{center}
+	\includegraphics[
+	width=0.8\linewidth,
+	height=0.75\textheight,
+	keepaspectratio]
+	{Images/4_EcoSim Model/4.3/4.3.3_Powerpack_no_spin_start/LUMEN_25_TurboPumps_no_spin_start_schematic.pdf}
+	\captionof{figure}{Schematic of the coupled turbopump submodels
+		without the spin-start system.}
+	\label{fig:schematic_submodel_turbopumps_no_spin_start}
+\end{center}
+
+The assessment focuses on the transient engine operation following
+the spin-start phase, which was investigated separately in the
+preceding section. It should be noted that due to the absence
+of experimental oxidizer turbine inlet temperature measurements,
+the measured fuel turbine inlet temperature is used as a reference
+for the oxidizer turbine inlet.
+
+The predictive capability of the coupled turbopump submodels is
+assessed based on the shaft speeds, pump outlet pressures, and
+turbine shaft powers. Figure~\ref{plot:turbopump_shaft_speed_no_spin_start_submodel}
+compares the simulated and experimental shaft speeds of the fuel
+and oxidizer turbopumps, together with the corresponding residuals.
+
+\begin{figure}[H]
+	\centering
+	
+	% LEFT: Fuel Turbopump
+	\begin{minipage}[c]{0.48\linewidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.75\textheight,
+		keepaspectratio]
+		{Images/4_EcoSim Model/4.3/4.3.3_Powerpack_no_spin_start/fuel_shaft_speed.pdf}
+		
+		\small (a) Fuel turbopump
+	\end{minipage}
+	\hfill
+	% RIGHT: Oxidizer Turbopump
+	\begin{minipage}[c]{0.48\linewidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.75\textheight,
+		keepaspectratio]
+		{Images/4_EcoSim Model/4.3/4.3.3_Powerpack_no_spin_start/oxidizer_shaft_speed.pdf}
+		
+		\small (b) Oxidizer turbopump
+	\end{minipage}
+	
+	\caption{Comparison of the simulated and experimental turbopump
+		shaft speeds and corresponding residuals.}
+	\label{plot:turbopump_shaft_speed_no_spin_start_submodel}
+\end{figure}
+
+The simulated shaft speeds reproduce the general trend of the
+experimental data. However, pronounced deviations are observed during
+the transient phase following spin start. A similar behaviour is
+observed for the fuel and oxidizer turbopumps, indicating a common
+deficiency in the representation of the transient system dynamics.
+
+%--------------------------------------------------------------------------
+% --------------------------- Pump Outlet Pressure ------------------------
+%--------------------------------------------------------------------------
+
+The influence of the shaft speed deviations on the pump performance
+is investigated by comparing the simulated and experimental pump
+outlet pressures in
+Figure~\ref{plot:turbopump_outlet_pressure_no_spin_start_submodel}.
+
+\begin{figure}[H]
+	\centering
+	
+	% LEFT: Fuel Turbopump
+	\begin{minipage}[c]{0.48\linewidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.75\textheight,
+		keepaspectratio]
+		{Images/4_EcoSim Model/4.3/4.3.3_Powerpack_no_spin_start/fuel_pump_outlet_pressure.pdf}
+		
+		\small (a) Fuel turbopump
+	\end{minipage}
+	\hfill
+	% RIGHT: Oxidizer Turbopump
+	\begin{minipage}[c]{0.48\linewidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.75\textheight,
+		keepaspectratio]
+		{Images/4_EcoSim Model/4.3/4.3.3_Powerpack_no_spin_start/oxidizer_pump_outlet_pressure.pdf}
+		
+		\small (b) Oxidizer turbopump
+	\end{minipage}
+	
+	\caption{Comparison of the simulated and experimental pump
+		outlet pressures and corresponding residuals.}
+	\label{plot:turbopump_outlet_pressure_no_spin_start_submodel}
+\end{figure}
+
+Similar to the shaft speeds, the simulated pump outlet pressures
+follow the general trend of the experimental data, while the
+largest discrepancies occur during the transient phase.
+Considering the good agreement obtained in the pump
+submodel assessment under prescribed rotational speeds, these
+deviations are attributed, at least in part, to inaccuracies in
+the prediction of the shaft dynamics.
+
+%--------------------------------------------------------------------------
+% ----------------------------- Turbine Power -----------------------------
+%--------------------------------------------------------------------------
+
+To further investigate the origin of the observed discrepancies,
+the simulated turbine shaft powers are compared with the
+corresponding experimentally derived reference powers in
+Figure~\ref{plot:turbopump_power_no_spin_start_submodel}.
+
+\begin{figure}[H]
+	\centering
+	
+	% LEFT: Fuel Turbine
+	\begin{minipage}[c]{0.48\linewidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.75\textheight,
+		keepaspectratio]
+		{Images/4_EcoSim Model/4.3/4.3.3_Powerpack_no_spin_start/fuel_power.pdf}
+		
+		\small (a) Fuel turbine
+	\end{minipage}
+	\hfill
+	% RIGHT: Oxidizer Turbine
+	\begin{minipage}[c]{0.48\linewidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.75\textheight,
+		keepaspectratio]
+		{Images/4_EcoSim Model/4.3/4.3.3_Powerpack_no_spin_start/oxidizer_power.pdf}
+		
+		\small (b) Oxidizer turbine
+	\end{minipage}
+	
+	\caption{Comparison of the simulated and experimentally derived
+		turbine shaft powers and corresponding residuals.}
+	\label{plot:turbopump_power_no_spin_start_submodel}
+\end{figure}
+
+The power extracted from the pump sub model analysis was used to compare against this models power output. It is visible that the power residual is larger then the other quantities compared. It need to be taken into account that also the pump model had slight derivations from the experimental data. Taking this into account, affecting mainly the fuel pump would increase the show discreptancy slighlty. We can see that the absolute value of the fuel error is larger then on the oxidizer side.
+
+%--------------------------------------------------------------------------
+% ------------------------------- Conclusion ------------------------------
+%--------------------------------------------------------------------------
+
+Overall, the coupled turbopump submodels reproduce the general
+operating behaviour observed in the experimental data. However,
+the predictive capability is shows significant residuals during the transient start-up phase.

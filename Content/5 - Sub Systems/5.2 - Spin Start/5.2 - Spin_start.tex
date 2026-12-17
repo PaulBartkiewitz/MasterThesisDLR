@@ -1,0 +1,122 @@
+
+\section{Turbo Pumps - Spin Start}
+\label{sec:turbo_pumps-ramp_up}
+
+The spin start is evaluted by using the integrated model \ref{fig:schematic_submodel_turbopumps_spin_start} of both turbopumps and the nitrogen supply system as well as the methane cooling channel interface. The system will be used later in this thesis again in order to evaluate the piping system in between the cooling channel outlet and the turbines inlet, see \ref{lab:piping_old_model_subsystem}
+.
+
+\begin{center}
+	\includegraphics[
+	width=0.8\linewidth, height=0.75\textheight, keepaspectratio]
+	{Images/4_EcoSim Model/4.3/4.3.2_Powerpack_spin_start/LUMEN_Powerpack_Spin_Start_schematic.pdf}
+	\captionof{figure}{Schematic of the turbo pumps and the inlet pipeing.}
+	\label{fig:schematic_submodel_turbopumps_spin_start}
+\end{center}
+
+In this analysis the pipes are considered close to ambient temperature as well as the nitrogen starting the turbines during spin start up. This is why the heat transfer is not taken into account here. In contradiction to the pump setup, the mass flow here is not a input variable for the turbines, since the mass flow is not fully correct due to the different fluids used. To account for this, the pressure is given in the nitrogen supply, as well as the valve timings. As soon as the pressure of the methane from the cooling channels is bigger then the one given by the spin start the engine is self sustaining and the spin starts ends automatically by the checkvalve closing.
+
+
+In the data which was evaluated the majority of the runs are started using the spin start system. It also includes another runs starting with boot-Strap to compare the behavior of both start up mechanism with the simulation predictions.
+
+First of all the nitrogen and methane mass flows are shown in order to get a first overview of the conditons inside the turbines. 
+
+
+% TWO PLOTS SIDE BY SIDE (LEFT: FUEL | RIGHT: OXIDIZER)
+% Y-axis: Mass flow (N2 / Methane)
+% X-axis: Time
+
+\begin{center}
+	\includegraphics[
+	width=0.8\linewidth, height=0.75\textheight, keepaspectratio]
+	{Images/4_EcoSim Model/4.3/4.3.2_Powerpack_spin_start/methane_mass_flow.pdf}
+	\captionof{figure}{Mass flows of both turbines during spin start / boot-strap.}
+	\label{fig:total_mass_flows_turbopumps_spin_start}
+\end{center}
+
+
+
+The analysis of the pumps bevorehand showed that all simulations predict the outlet pressure very well, so that the pumps are considered working corrctly in this analysis. This leads also to the evalution of the shaft speed of the turbopump and the outlet pressure in order to get an idea of the predictiove capability.
+
+
+% TWO PLOTS SIDE BY SIDE (LEFT: FUEL | RIGHT: OXIDIZER)
+% Y-axis: Shaft Speed
+% X-axis: Time
+
+\begin{figure}[H]
+	\centering
+	
+	% LEFT: Fuel Turbopump
+	% Y-axis: Shaft Speed
+	% X-axis: Time
+	\begin{minipage}[c]{0.48\linewidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.75\textheight,
+		keepaspectratio
+		]{Images/4_EcoSim Model/4.3/4.3.2_Powerpack_spin_start/fuel_shaft_speed.pdf}
+		
+		\small (a) Fuel Turbopump
+	\end{minipage}
+	\hfill
+	% RIGHT: Oxidizer Turbopump
+	% Y-axis: Shaft Speed
+	% X-axis: Time
+	\begin{minipage}[c]{0.48\linewidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.75\textheight,
+		keepaspectratio
+		]{Images/4_EcoSim Model/4.3/4.3.2_Powerpack_spin_start/oxidizer_shaft_speed.pdf}
+		
+		\small (b) Oxidizer Turbopump
+	\end{minipage}
+	
+	\caption{Shaft speed over time for the turbopumps}
+	\label{plot:turbopump_shaft_speed_spin_start_submodel}
+\end{figure}
+
+
+
+% TWO PLOTS SIDE BY SIDE (LEFT: FUEL | RIGHT: OXIDIZER)
+% Y-axis: Outlet Pressure
+% X-axis: Time
+
+\begin{figure}[H]
+	\centering
+	
+	% LEFT: Fuel Turbopump
+	% Y-axis: Outlet Pressure
+	% X-axis: Time
+	\begin{minipage}[c]{0.48\linewidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.75\textheight,
+		keepaspectratio
+		]{Images/4_EcoSim Model/4.3/4.3.2_Powerpack_spin_start/fuel_pump_outlet_pressure.pdf}
+		
+		\small (a) Fuel Turbopump
+	\end{minipage}
+	\hfill
+	% RIGHT: Oxidizer Turbopump
+	% Y-axis: Outlet Pressure
+	% X-axis: Time
+	\begin{minipage}[c]{0.48\linewidth}
+		\centering
+		\includegraphics[
+		width=\linewidth,
+		height=0.75\textheight,
+		keepaspectratio
+		]{Images/4_EcoSim Model/4.3/4.3.2_Powerpack_spin_start/oxidizer_pump_outlet_pressure.pdf}
+		
+		\small (b) Oxidizer Turbopump
+	\end{minipage}
+	
+	\caption{Outlet pressure over time for the turbopumps}
+	\label{plot:turbopump_outlet_pressure_spin_start_submodel}
+\end{figure}
+
+
+It is visible that the spin start mostly overpredicts the turbine outlet power, which is visible by the shaft speed overprediction and outlet pressure overprediction of the pumps.

@@ -1,0 +1,47 @@
+\subsection{Turbine Component Model}
+\label{sec:turbine_component_model}
+
+The turbine component is modeled based on the fundamental conservation equations for mass, momentum, and energy. However, the modeling of turbomachinery requires additional dynamic relations to accurately represent the transfer of momentum and energy between the fluid and the rotating shaft. The component operates as an energy extraction device, converting the enthalpy of the working fluid into mechanical work.
+
+\subsubsection{Dynamic Torque Balance and Energy Conservation}
+The rotational speed of the turbine is calculated dynamically by balancing the torques acting on the shaft. The equation of motion accounts for the system inertia, the torque produced by the fluid expansion, and the load torque at the shaft:
+
+\begin{equation}
+    I \frac{d\omega}{dt} = T_{\text{shaft}} - T
+    \label{eq:turbine_momentum}
+\end{equation}
+
+where $I$ is the moment of inertia, $\omega$ is the angular velocity, $T_{\text{shaft}}$ is the external shaft torque, and $T$ is the torque produced by the turbine.
+
+The conservation of energy dictates that the mechanical power extracted from the fluid (shaft power) corresponds to the decrease in the total enthalpy flow across the turbine:
+
+\begin{equation}
+    (\dot{m}h)_{\text{out}} = T\omega - (\dot{m}h)_{\text{in}}
+    \label{eq:turbine_energy}
+\end{equation}
+
+where $\dot{m}$ is the mass flow rate and $h$ is the specific enthalpy.
+
+\subsubsection{Performance Map and Dimensionless Coefficients}
+The torque $T$ is determined from a performance map (characteristic curve) that relates the turbine's operation to the flow conditions. This relationship is expressed using dimensionless coefficients to ensure validity across different operating scales.
+
+The \textit{reduced speed coefficient}, $N_{\text{red}}$, relates the blade speed at the tip to the velocity of the sound at the inlet:
+
+\begin{equation}
+    N_{\text{red}} = \frac{r_t \omega}{a_{\text{in}}}
+    \label{eq:reduced_speed}
+\end{equation}
+
+where $r_t$ is the characteristic blade tip radius and $a_{\text{in}}$ is the speed of sound at the inlet.
+
+The \textit{specific torque}, $\tau$, is defined as:
+
+\begin{equation}
+    \tau = \frac{T}{r_t \dot{m}_i a_{\text{in}}} = f(N_{\text{red}}, \pi_i)
+    \label{eq:specific_torque}
+\end{equation}
+
+where $\dot{m}_i$ is the mass flow rate at the inlet and $\pi_i$ is the inlet pressure ratio. The torque coefficient $\tau$ is interpolated from the map based on the calculated $N_{\text{red}}$ and $\pi_i$, allowing the calculation of the physical torque $T$.
+
+\subsubsection{Flow Regime Assumptions}
+Within the LUMEN framework, the model utilizes supersonic turbine blades. A key modeling assumption is that the inlet mass flow is assumed to be choked at the throat of the inlet nozzles. Consequently, the flow is limited by sonic conditions at the throat, and no additional modifications to the momentum equation are required for pressure generation, distinguishing it from compressor or pump models where pressure rise is explicitly modeled as a source term.

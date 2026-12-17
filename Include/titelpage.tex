@@ -1,0 +1,84 @@
+\pagenumbering{Roman}
+
+\begin{titlepage}
+    \thispagestyle{empty}
+
+    % ----------------------------------------------------
+    % Logo
+    % ----------------------------------------------------
+    % Das Logo reserviert weder horizontal noch vertikal Platz.
+    % Die sichtbare Umrandung dient zunächst zur Kontrolle.
+   \noindent
+\makebox[0pt][l]{%
+    \hspace*{-\dimexpr 1in+\hoffset+\oddsidemargin\relax}%
+    \raisebox{0mm}[0pt][0pt]{%
+        \begingroup
+        \setlength{\fboxsep}{0pt}%
+        \setlength{\fboxrule}{0.5pt}%
+        %\fbox{%
+            \includegraphics[
+                width=21cm,
+                height=35mm,
+                trim={0mm 262mm 0mm 0mm},
+                clip
+            ]{Images/Logos/combined_logo}%
+        %}%
+        \endgroup
+    }%
+}%
+    % ----------------------------------------------------
+    % Inhalt der Titelseite
+    % ----------------------------------------------------
+    \begin{center}
+
+        \vspace*{3.0cm}
+
+        {\large\sffamily
+            Master Thesis
+            \par
+        }
+
+        \vspace{1.0cm}
+
+        {\Large\sffamily
+            Transient Simulation of the LOX/LNG Expander Bleed\\ 
+            Rocket Engine LUMEN
+            \par
+        }
+
+        \vspace{1.5cm}
+
+        {\normalsize
+            by Bartkiewitz, Paul\\
+            Matriculation number: 407146
+            \par
+        }
+
+        \vspace{4.0cm}
+
+        {\sffamily
+            This thesis was submitted to the\\
+            Institute of Jet Propulsion and Turbomachinery
+
+
+            \vspace{0.7cm}
+
+            Faculty of Mechanical Engineering\\
+            RWTH Aachen University
+
+            \vspace{0.7cm}
+
+            \begin{tabular}{@{}lll@{}}
+                1. & Examiner:   & Univ.-Prof. Dr.-Ing. Jan Christian Deeken \\
+                %%2. & Prüfer:   & Dr.-Ing. Stefan Henninger          \\
+                   & Supervisor: & Eldin Kurudzija, M.\,Sc.
+            \end{tabular}
+
+            \vspace{1cm}
+
+            Aachen, \today
+        }
+
+    \end{center}
+
+\end{titlepage}

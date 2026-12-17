@@ -1,0 +1,73 @@
+\subsection{Centrifugal Pump Component Model}
+\label{sec:pump_component_model}
+
+The pump component models a centrifugal pump where fluid dynamics are governed by non dimensional characteristic curves. Unlike a simple pressure source, the pump's performance specifically its head generation and required driving torque is determined as a function of the operating flow rate and rotational speed. The calculation of the outlet pressure is achieved implicitly through a momentum balance within the fluid control volume.
+
+\subsubsection{Dimensionless Characteristic Curves}
+The pump operation is defined by three primary dimensionless coefficients, which are interpolated from manufacturer data provided in lookup tables. These coefficients decouple the fluid mechanics from the specific operating conditions.
+
+The \textit{flow coefficient}, $\phi^+$, represents the ratio of mass flow to rotational inertia:
+\begin{equation}
+    \phi^+ = \frac{\dot{m}}{\rho_{\text{in}} \omega}
+    \label{eq:flow_coeff}
+\end{equation}
+
+where $\dot{m}$ is the mass flow rate, $\rho_{\text{in}}$ is the fluid density at the inlet, and $\omega$ is the angular velocity of the shaft.
+
+Based on the calculated $\phi^+$, the model retrieves the \textit{head coefficient}, $\psi^+$, and the \textit{torque coefficient}, $C^+$ (or $\lambda^+$), from their respective characteristic curves:
+\begin{equation}
+    \psi^+ = f_{\psi}(\phi^+) = \frac{\Delta P}{\rho_{\text{in}} \omega^2}
+\end{equation}
+\begin{equation}
+    C^+ = f_{C}(\phi^+) = \frac{T}{\rho_{\text{in}} \omega^2}
+\end{equation}
+
+These coefficients serve as the bridge between the fluid properties and the mechanical work performed by the pump.
+
+\subsubsection{Momentum Balance and Pressure Rise Calculation}
+The pressure rise across the pump is not applied as a boundary condition but rather as a source term within the momentum conservation equation for the control volume. In a steady state simulation, where the rate of change of momentum is zero, the momentum balance simplifies to a force equilibrium:
+
+\begin{equation}
+    P_{in, dynamic} - P_{out, dynamic} + \Delta P_{pump} = 0
+    \label{eq:momentum_balance}
+\end{equation}
+
+The terms in this equation are defined as follows:
+
+\textbf{1. Inlet and Outlet Dynamic Pressure:} The total energy at the boundaries includes both static pressure ($P$) and kinetic energy (dynamic pressure):
+\begin{equation}
+    P_{in, dynamic} = P_{in} + \frac{1}{2} \rho_{in} v_{in}^2
+\end{equation}
+\begin{equation}
+    P_{out, dynamic} = P_{out} + \frac{1}{2} \rho_{out} v_{out}^2
+\end{equation}
+
+\textbf{2. The Pump Pressure Boost ($\Delta P_{pump}$):} This term represents the energy added to the fluid by the impeller. It is derived from the Total Dynamic Head ($H_{TDH}$), which is calculated using the head coefficient $\psi^+$ and corrected for cavitation effects ($H_{cav}$):
+\begin{equation}
+    \Delta P_{pump} = \rho_{in} \cdot g \cdot (H_{TDH} - H_{cav})
+    \label{eq:pump_boost}
+\end{equation}
+where $H_{TDH}$ is related to the head coefficient by $H_{TDH} = \frac{\omega^2 \psi^+}{g}$, and $g$ is the gravitational acceleration ($9.806 \, \text{m/s}^2$).
+
+\subsubsection{Numerical Solution for Outlet Pressure}
+The solver determines the outlet pressure by rearranging Eq.~\eqref{eq:momentum_balance}. The algorithm proceeds as follows:
+
+\begin{enumerate}
+    \item \textbf{Head Calculation:} Using the inlet density and mass flow, $\phi^+$ is computed and used to interpolate $\psi^+$ from the table. This determines the theoretical head $H_{TDH}$.
+    \item \textbf{Cavitation Check:} If the inlet pressure drops below the vapor pressure, cavitation losses ($H_{cav}$) are applied to reduce the effective head.
+    \item \textbf{Pressure Resolution:} The boost term $\Delta P_{pump}$ is calculated via Eq.~\eqref{eq:pump_boost}. The solver then calculates the internal pump volume pressure required to satisfy the energy balance, effectively setting the outlet static pressure $P_{out}$ such that:
+    
+    \begin{equation}
+        P_{out, dynamic} = P_{in, dynamic} + \Delta P_{pump}
+    \end{equation}
+    
+    Finally, the static pressure $P_{out}$ is extracted from the total dynamic pressure by subtracting the outlet kinetic energy.
+
+\end{enumerate}
+
+\subsubsection{Torque and Energy Conservation}
+The torque coefficient $C^+$ is used to determine the mechanical load on the shaft:
+\begin{equation}
+    T = C^+ \cdot \rho_{in} \omega^2
+\end{equation}
+This torque, combined with the rotational speed, defines the work done on the fluid ($W = T \cdot \omega$). This energy input is applied to the enthalpy balance of the outlet stream, ensuring that the thermal state of the fluid reflects the mechanical work performed by the pump.

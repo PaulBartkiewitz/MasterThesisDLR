@@ -1,0 +1,78 @@
+\subsection{Turbine Velocity Triangles and Aerodynamic Similarity}
+\label{subsec:fundamentals_turbine_velocity_triangles}
+
+The aerodynamic performance of supersonic impulse turbines depends on the flow conditions at the rotor inlet, particularly the relative Mach number and the relative flow angle \cite{Hahn2019TurbineDesign,Hahn2023TransientTurbine}. These quantities can be obtained from the stator expansion and the inlet velocity triangle. The indices 0, 1 and 2 denote the stator inlet, rotor inlet and rotor outlet, respectively; the subscripts $t$ and $s$ indicate stagnation quantities and isentropic reference states.
+
+\paragraph{Stator expansion}
+The stagnation enthalpy is defined as $h_{it}=h_i+c_i^2/2$. For a calorically perfect gas with constant specific heat capacity $c_p$ and specific heat ratio $\gamma$, the corresponding stagnation temperature and pressure are
+\begin{equation}
+ T_{it}=T_i+\frac{c_i^2}{2c_p},\qquad
+ p_{it}=p_i\left(\frac{T_{it}}{T_i}\right)^{\gamma/(\gamma-1)}.
+ \label{eq:triangle_stagnation}
+\end{equation}
+For an adiabatic stator with negligible energy accumulation, $h_{0t}=h_{1t}$. The isentropic reference expansion to the outlet pressure $p_1$ yields
+\begin{equation}
+ T_{1s}=T_{0t}\left(\frac{p_1}{p_{0t}}\right)^{(\gamma-1)/\gamma},\qquad
+ c_{1s}=\sqrt{2(h_{0t}-h_{1s})}.
+ \label{eq:triangle_isentropic}
+\end{equation}
+Irreversibilities reduce the stagnation pressure by $\Delta p_t=p_{0t}-p_{1t}$. A possible pressure loss coefficient is $\zeta_p=\Delta p_t/(\rho_{1s}c_{1s}^2/2)$; the normalization must correspond to the adopted loss correlation. The actual outlet state and velocity for the perfect-gas approximation follow from
+\begin{equation}
+ T_1=T_{0t}\left(\frac{p_1}{p_{1t}}\right)^{(\gamma-1)/\gamma},\qquad
+ c_1=\sqrt{2c_p(T_{0t}-T_1)}.
+ \label{eq:triangle_actual}
+\end{equation}
+
+\paragraph{Rotor inlet velocity triangle}
+The circumferential blade velocity at a representative radius $r_m$ is $U=r_m\omega=2\pi r_m n/60$, where $n$ is expressed in revolutions per minute. The relative velocity is obtained from the absolute velocity by the transformation $\boldsymbol{w}_1=\boldsymbol{c}_1-\boldsymbol{U}$. With the flow angles measured from the positive circumferential direction, as illustrated in Figure~\ref{fig:fundamentals_velocity_triangle}, the components are
+\begin{equation}
+ \begin{aligned}
+ c_{1u}&=c_1\cos\alpha_1, & c_{1a}&=c_1\sin\alpha_1,\\
+ w_{1u}&=c_{1u}-U, & w_{1a}&=c_{1a}.
+ \end{aligned}
+ \label{eq:triangle_components}
+\end{equation}
+\begin{equation}
+ \begin{aligned}
+ w_1&=\sqrt{c_1^2+U^2-2Uc_1\cos\alpha_1},\\
+ \alpha_1&=\operatorname{atan2}(c_{1a},c_{1u}),\qquad
+ \beta_1=\operatorname{atan2}(w_{1a},w_{1u}).
+ \end{aligned}
+ \label{eq:triangle_relative_velocity}
+\end{equation}
+\begin{figure}[htbp]
+ \centering
+ \begin{tikzpicture}[>=stealth,scale=0.85]
+ \draw[->,gray] (0,0)--(7.5,0) node[right] {$u$};
+ \draw[->,gray] (0,0)--(0,3.0) node[above] {$a$};
+ \draw[dashed,gray] (6,0)--(6,2.2);
+ \draw[->,very thick,blue!65!black] (0,0)--(6,2.2) node[pos=.48,above left] {$\boldsymbol{c}_1$};
+ \draw[->,very thick,teal!70!black] (0,0)--(2.5,0) node[midway,below] {$\boldsymbol{U}$};
+ \draw[->,very thick,orange!85!black] (2.5,0)--(6,2.2) node[midway,below right] {$\boldsymbol{w}_1$};
+ \draw (1,0) arc[start angle=0,end angle=20.14,radius=1];
+ \node at (1.3,.20) {$\alpha_1$};
+ \draw (3.4,0) arc[start angle=0,end angle=32.15,radius=.9];
+ \node at (3.7,.32) {$\beta_1$};
+ \node[right] at (6,1.1) {$c_{1a}=w_{1a}$};
+ \draw[<->,gray] (0,-.65)--(6,-.65) node[midway,below] {$c_{1u}$};
+ \end{tikzpicture}
+ \caption{Rotor inlet velocity triangle in the axial--circumferential plane.}
+ \label{fig:fundamentals_velocity_triangle}
+\end{figure}
+The absolute and relative Mach numbers are determined using the same local static speed of sound $a_1$:
+\begin{equation}
+ a_1^2=\left(\frac{\partial p}{\partial\rho}\right)_s,
+ \qquad M_1=\frac{c_1}{a_1},\qquad M_{1,\mathrm{rel}}=\frac{w_1}{a_1}.
+ \label{eq:triangle_mach}
+\end{equation}
+For a calorically perfect gas, $a_1=\sqrt{\gamma RT_1}$. Deviations from the design inlet Mach number and flow angle can alter the shock structure, incidence and associated rotor losses \cite{Hahn2019TurbineDesign,Hahn2023TransientTurbine}.
+
+\paragraph{Aerodynamic similarity}
+For constant gas properties and comparable effective stator pressure ratios, Equation~\ref{eq:triangle_actual} gives $c_1\propto\sqrt{T_{0t}}$ and $a_1\propto\sqrt{T_{0t}}$. Thus, $M_1$ remains approximately constant. In contrast, the relative inlet conditions additionally depend on the circumferential blade velocity:
+\begin{equation}
+ M_{1,\mathrm{rel}}^2=M_1^2+\left(\frac{U}{a_1}\right)^2
+ -2M_1\frac{U}{a_1}\cos\alpha_1,
+ \qquad \frac{U}{a_1}\propto\frac{n}{\sqrt{T_{0t}}}.
+ \label{eq:triangle_similarity}
+\end{equation}
+Similarly, $\beta_1$ depends on $U/c_1$ and $\alpha_1$. For fixed geometry and stator outlet angle, simultaneous increases in rotational speed and inlet total temperature can therefore partially compensate for one another. A constant corrected rotational speed $n_{\mathrm{corr}}=n\sqrt{T_{\mathrm{ref}}/T_{0t}}$ preserves the inlet velocity triangle in dimensionless form under these assumptions. This does not imply complete aerodynamic similarity, since Reynolds number and real-fluid effects may vary independently.

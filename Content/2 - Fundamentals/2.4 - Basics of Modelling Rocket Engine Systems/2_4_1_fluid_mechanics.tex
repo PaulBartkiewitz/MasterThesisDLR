@@ -1,0 +1,95 @@
+\subsection{Fluid Mechanics}
+
+\paragraph{Choked Flow}
+Choked flow describes a compressible flow condition in which the local flow 
+velocity reaches the speed of sound at the minimum flow cross section. For a 
+converging flow passage, such as an orifice or valve restriction, this condition 
+is typically reached at the smallest effective flow area. In a converging-diverging 
+nozzle, the sonic condition occurs at the geometric throat. The corresponding 
+Mach number is
+
+\begin{equation}
+    Ma = \frac{u}{a} = 1,
+\end{equation}
+
+where $u$ is the local flow velocity and $a$ is the local speed of sound. For an 
+ideal gas, the speed of sound is given by
+
+\begin{equation}
+    a = \sqrt{\gamma R T},
+\end{equation}
+
+with the ratio of specific heats $\gamma$, the specific gas constant $R$, and 
+the static temperature $T$ \cite{Anderson2003,Sutton2017}.
+
+As the downstream pressure of a compressible flow restriction is reduced, the 
+mass flow rate initially increases. Once sonic conditions are reached at the 
+minimum cross section, a further reduction of the downstream pressure no longer 
+increases the mass flow rate. The flow is then referred to as \textit{choked}. 
+For an ideal gas undergoing isentropic flow, choking occurs when the pressure 
+ratio falls below the critical pressure ratio
+
+\begin{equation}
+    \frac{p^{*}}{p_{0}}
+    =
+    \left(
+        \frac{2}{\gamma+1}
+    \right)^{\frac{\gamma}{\gamma-1}},
+    \label{eq:critical_pressure_ratio}
+\end{equation}
+
+where $p_{0}$ denotes the stagnation pressure upstream of the restriction and 
+$p^{*}$ is the static pressure at the sonic cross section.
+
+Under these conditions, the maximum mass flow rate through an effective area 
+$A$ can be expressed as
+
+\begin{equation}
+    \dot{m}_{\mathrm{choked}}
+    =
+    C_{\mathrm{d}} A p_{0}
+    \sqrt{
+        \frac{\gamma}{R T_{0}}
+    }
+    \left(
+        \frac{2}{\gamma+1}
+    \right)^{
+        \frac{\gamma+1}{2(\gamma-1)}
+    },
+    \label{eq:choked_mass_flow}
+\end{equation}
+
+where $T_{0}$ is the upstream stagnation temperature and $C_{\mathrm{d}}$ is the 
+discharge coefficient accounting for non-ideal flow effects.
+
+Choking is particularly relevant for liquid rocket engine modelling because 
+injectors, valves, turbine flow passages, bleed lines, and the combustion chamber 
+nozzle can operate under conditions where the mass flow becomes largely 
+independent of the downstream pressure. Once a component is choked, disturbances 
+downstream of the sonic location cannot propagate upstream through the flow field. 
+The mass flow rate is therefore predominantly determined by the upstream 
+thermodynamic state and the effective flow area.
+
+This behaviour is especially important during transient engine operation. During 
+start-up, the pressure ratio across valves, injectors, turbines, and other 
+restrictions can change rapidly. A component may therefore transition between 
+unchoked and choked operating conditions. Such a transition changes the 
+sensitivity of the mass flow rate to upstream and downstream pressures and can 
+consequently affect the transient response of the complete engine system.
+
+For example, if an injector element is choked, an error in the simulated chamber 
+pressure has only a limited direct influence on the corresponding injector mass 
+flow. The origin of a mass-flow discrepancy must then primarily be searched 
+upstream, for example in the pump discharge pressure, propellant temperature, 
+density, valve opening area, or injector flow coefficient. In contrast, for an 
+unchoked restriction, both upstream and downstream pressure conditions influence 
+the mass flow rate. Correct identification of the flow regime is therefore 
+important when tracing deviations through the integrated engine model.
+
+The ideal-gas relations presented above provide a useful description of the 
+underlying mechanism. Within the simulation of cryogenic rocket engines, however, 
+real-fluid properties can deviate considerably from the ideal-gas approximation, 
+particularly close to saturation and the critical point. Consequently, the local 
+speed of sound, density, enthalpy, and choking condition should generally be 
+evaluated using the corresponding real-fluid thermodynamic properties when 
+modelling oxygen or methane under such conditions.

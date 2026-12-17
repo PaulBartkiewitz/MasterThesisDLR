@@ -1,0 +1,15 @@
+\section{Liquid Rocket Engine Cycles}
+\label{sec:liquid_rocket_engine_cycles}
+
+Liquid rocket engines generate thrust by burning fuel and oxidizer in a combustion chamber and accelerating the resulting gas through a nozzle. Engine cycles differ in the method used to supply propellants at the required injection pressure \cite{Sutton2017,HuzelHuang1992}. Pressure-fed engines rely on pressurized tanks, whereas pump-fed engines increase the propellant pressure using pumps driven by turbines or electric motors.
+
+Turbopump-fed cycles are distinguished by the source and routing of the turbine working fluid. Gas-generator cycles use a separate combustion process and discharge the turbine exhaust outside the main combustion chamber (open cycle). Staged-combustion cycles, including full-flow configurations, generate the turbine working fluid in preburners and route it into the main combustion chamber (closed cycle). In contrast, expander cycles derive turbine power from regenerative heat transfer.
+
+\subsection{Expander and Expander-Bleed Cycles}
+\label{sec:expander_bleed_cycle}
+
+In an expander cycle, a cryogenic propellant, typically the fuel, absorbs heat from the thrust chamber through regenerative cooling channels. The heated propellant expands through one or more turbines, driving the propellant pumps without requiring a gas generator or preburner.
+
+In a closed expander cycle, the turbine exhaust enters the main combustion chamber. The turbine outlet pressure must therefore exceed the chamber pressure, accounting for downstream pressure losses. In an expander-bleed cycle, the turbine exhaust is discharged at a lower pressure, allowing a higher turbine pressure ratio and potentially greater specific turbine work at the expense of specific impulse. In both configurations, the available turbine power is constrained by regenerative heat transfer, which limits scalability \cite{Haemisch2021Cooling,Gulczynski2023Turbopump}.
+
+The LUMEN demonstrator employs an expander-bleed cycle using liquid oxygen and liquefied natural gas. Fuel regeneratively cools the combustion chamber and nozzle extension and supplies the working fluid for both turbines. Part of the heated cooling flow can be remixed with the main fuel flow to control its injection temperature, while the turbine exhaust is discharged \cite{Traudt2024LUMEN,Dresia2023DesignControl}. The resulting coupling between heat transfer, turbopump operation and combustion is particularly relevant during transient operation, as discussed in Section~\ref{sec:transient_phenomena}.

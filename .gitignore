@@ -1,0 +1,59 @@
+# LaTeX compilation files
+*.aux
+*.log
+*.bbl
+*.blg
+*.toc
+*.lof
+*.lot
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex
+*.synctex.gz
+*.bcf
+*.run.xml
+*.idx
+*.ind
+*.ilg
+*.acn
+*.acr
+*.alg
+*.glg
+*.glo
+*.gls
+*.nav
+*.snm
+*.vrb
+*.xdv
+
+# Generated thesis PDF
+/main.pdf
+
+# Temporary and backup files
+*.bak
+*.tmp
+*.swp
+*~
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Credentials
+.env
+.env.*
+
+# Temporary SyncTeX files
+*.synctex*.gz
+
+# Generated thesis PDFs
+/Abschlussarbeit.pdf
+
+# TeXnicCenter project and session files
+*.tcp
+*.tps

@@ -1,0 +1,23 @@
+\subsection{Regenerative Cooling Model}
+\label{sec:regenerative_cooling_model}
+
+In expander-bleed engines, the regenerative cooling system
+serves two purposes: limiting the thermal loading of the
+thrust chamber structure and increasing the enthalpy of
+the coolant to provide the energy required to drive the
+turbines. Consequently, its thermal and hydraulic
+characteristics directly influence the overall engine
+performance \cite{Haemisch2021Cooling}.
+
+Within the ESPSS framework, the cooling channels are
+represented by fluid components thermally coupled to
+solid wall components. The model accounts for fluid
+friction, convective heat transfer and thermal conduction
+within the surrounding structure.
+
+For LUMEN, the combustion chamber and nozzle extension
+cooling channels are modelled separately. The hot-gas-side
+heat transfer is approximated using a modified Bartz
+correlation, while additional thermal capacitances are
+introduced to represent the thermal inertia of the
+structure \cite{Kurudzija2025Validation,Kurudzija_Transient}.

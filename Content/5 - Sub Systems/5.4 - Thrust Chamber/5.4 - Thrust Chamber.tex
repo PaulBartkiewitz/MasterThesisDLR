@@ -1,0 +1,196 @@
+\newpage
+\section{Chamber \& Cooling Channels}
+The combustion chamber and the cooling channels are thermally coupled. Since no experimental heat flux data are available to define the thermal boundary conditions independently, these components are assessed within a common subsystem.
+
+\begin{center}
+	\includegraphics[
+	width=0.8\linewidth, height=0.75\textheight, keepaspectratio]
+	{Images/4_EcoSim Model/4.3/4.3.4_Chamber/LUMEN_Chamber_schematic.pdf}
+	\captionof{figure}{Chamber \& Cooling Channels Schematic}
+	\label{fig:schematic_chamber}
+\end{center}
+
+The analysis is divided into three sub systems, the thrust  chamber including the feed lines, the chamber cooling channels and the nozzle extension cooling channels.
+
+%--------------------------------------------------------------------------
+% ---------------------------- Thrust Chamber -----------------------------
+%--------------------------------------------------------------------------
+\paragraph{Thrust Chamber}
+
+% =========================================================
+% Chamber data comparison
+% =========================================================
+Altough a good agreement within the simulated and experimental data is reached within the beginning of the start up, it is visible that the chamber pressure sparks in the beginning leading to an overprediction of the simulation over the experimental data. 
+
+\begin{center}
+	\includegraphics[width=0.60\linewidth]
+	{Images/4_EcoSim Model/4.3/4.3.4_Chamber/combustion_chamber_pressure.pdf}
+	
+	\captionof{figure}{Comparison of the simulated and experimental
+		combustion chamber pressures and corresponding residuals.}
+	\label{fig:dc-thrust-chamber}
+\end{center}
+
+
+Altough a good agreement within the simulated and experimental data is reached within the beginning of the start up, it is visible that the chamber pressure sparks in the beginning leading to an overprediction of the simulation over the experimental data.
+
+
+%--------------------------------------------------------------------------
+% ---------------------- Chamber Cooling Channels -------------------------
+%--------------------------------------------------------------------------
+\paragraph{Chamber Cooling Channels}
+
+% =========================================================
+% Cooling-channel boundary condition
+% =========================================================
+\begin{center}
+	
+	\begin{minipage}[t]{0.60\linewidth}
+		\centering
+		\includegraphics[width=\linewidth]
+		{Images/4_EcoSim Model/4.3/4.3.4_Chamber/chamber_cooling_mass_flow.pdf}
+		
+		\smallskip
+		{\small Mass Flow}
+	\end{minipage}
+	
+	\captionof{figure}{Mass flow boundary condition of the chamber cooling channels}
+	\label{fig:bc-chamber-cooling-channels}
+	
+\end{center}
+
+
+% =========================================================
+% Cooling-channel data comparison
+% =========================================================
+
+\begin{center}
+	
+	% First row: inlet and outlet pressure
+	\noindent
+	\begin{minipage}[t]{0.48\linewidth}
+		\centering
+		\vspace{0pt}
+		\includegraphics[width=\linewidth]{Images/4_EcoSim Model/4.3/4.3.4_Chamber/chamber_cooling_inlet_pressure.pdf}
+		
+		\smallskip
+		{\small (a) Cooling Channel Inlet Pressure}
+	\end{minipage}%
+	\hfill
+	\begin{minipage}[t]{0.48\linewidth}
+		\centering
+		\vspace{0pt}
+		\includegraphics[width=\linewidth]{Images/4_EcoSim Model/4.3/4.3.4_Chamber/chamber_cooling_outlet_pressure.pdf}
+		
+		\smallskip
+		{\small (b) Cooling Channel Outlet Pressure}
+	\end{minipage}
+	
+	\par\medskip
+	
+	% Second row: inlet and outlet temperature
+	\noindent
+	\begin{minipage}[t]{0.48\linewidth}
+		\centering
+		\vspace{0pt}
+		\includegraphics[width=\linewidth]{Images/4_EcoSim Model/4.3/4.3.4_Chamber/chamber_cooling_inlet_temperature.pdf}
+		
+		\smallskip
+		{\small (c) Cooling Channel Inlet Temperature}
+	\end{minipage}%
+	\hfill
+	\begin{minipage}[t]{0.48\linewidth}
+		\centering
+		\vspace{0pt}
+		\includegraphics[width=\linewidth]{Images/4_EcoSim Model/4.3/4.3.4_Chamber/chamber_cooling_outlet_temperature.pdf}
+		
+		\smallskip
+		{\small (d) Cooling Channel Outlet Temperature}
+	\end{minipage}
+	
+	\captionof{figure}{Comparison of simulated and experimental pressures and temperatures at the inlet and outlet of the thrust chamber cooling channels}
+	\label{fig:chamber-cooling_pressure_and_temp_comp}
+	
+\end{center}
+
+It can be seen that all runs except for run 2 and 3 show a similar trend for the outlet temperature of the chamber cooling channels. This behavior needs to be further investiagted and could also be due to incorrect experimental values since simulation data follows the usual trend like the other values. Also the input data does not suggest such a behavior. In addition to this it needs to be acknowledged that run 8 simulation data underpredicts the experimental outlet temperaure for most of the time during start up. Another thing to mention is that the spike in the cooling channel outlet temperature at the beginning of the start up, this might be the reason due to the lower mass flow in the simulation then in the experiments during this timeframe.
+
+
+%---------------------------------------------------------------
+% ---------- Nozzle Extension Cooling Channels
+%---------------------------------------------------------------
+\paragraph{Nozzle Extension Cooling Channels}
+
+
+% =========================================================
+% Nozzle-extension cooling-channel data comparison
+% =========================================================
+
+\begin{center}
+	\begin{minipage}[t]{0.48\linewidth}
+		\centering
+		\includegraphics[width=\linewidth]
+		{Images/4_EcoSim Model/4.3/4.3.4_Chamber/nozzle_cooling_mass_flow.pdf}
+		
+		\smallskip
+		{\small Mass Flow}
+	\end{minipage}
+	
+	\captionof{figure}{Comparison of the simulated and experimental nozzle-extension cooling-channel data}
+	\label{fig:nozzle-extension-cooling-channels_mass_flow}
+\end{center}
+
+The mass flow condition is well meet and within the sensor accuracy range.
+
+\begin{center}
+	
+	% First row: inlet and outlet pressure
+	\noindent
+	\begin{minipage}[t]{0.48\linewidth}
+		\centering
+		\vspace{0pt}
+		\includegraphics[width=\linewidth]{Images/4_EcoSim Model/4.3/4.3.4_Chamber/nozzle_cooling_inlet_pressure.pdf}
+		
+		\smallskip
+		{\small (a) Cooling Channel Inlet Pressure}
+	\end{minipage}%
+	\hfill
+	\begin{minipage}[t]{0.48\linewidth}
+		\centering
+		\vspace{0pt}
+		\includegraphics[width=\linewidth]{Images/4_EcoSim Model/4.3/4.3.4_Chamber/nozzle_cooling_outlet_pressure.pdf}
+		
+		\smallskip
+		{\small (b) Cooling Channel Outlet Pressure}
+	\end{minipage}
+	
+	\par\medskip
+	
+	% Second row: inlet and outlet temperature
+	\noindent
+	\begin{minipage}[t]{0.48\linewidth}
+		\centering
+		\vspace{0pt}
+		\includegraphics[width=\linewidth]{Images/4_EcoSim Model/4.3/4.3.4_Chamber/nozzle_cooling_inlet_temperature.pdf}
+		
+		\smallskip
+		{\small (c) Cooling Channel Inlet Temperature}
+	\end{minipage}%
+	\hfill
+	\begin{minipage}[t]{0.48\linewidth}
+		\centering
+		\vspace{0pt}
+		\includegraphics[width=\linewidth]{Images/4_EcoSim Model/4.3/4.3.4_Chamber/nozzle_cooling_outlet_temperature.pdf}
+		
+		\smallskip
+		{\small (d) Cooling Channel Outlet Temperature}
+	\end{minipage}
+	
+	\captionof{figure}{Comparison of simulated and experimental pressures and temperatures at the inlet and outlet of the nozzle extension cooling channels}
+	\label{fig:dc-nozzle-extension-cooling}
+	
+\end{center}
+
+The inlet pressure is well meet, but the dataset of run 1 shows a similar behavior then in the analysis of the chamber cooling channels. This leads to the offset of the outlet presure showing significant discreptancies over the other runs. Other then that the outlet pressure is well meet and within the sensors accuracy range.
+
+\textcolor{red}{The cooling channels inlet temperature is not meet fully and shows a constant offset after a short amout of time in the start up. This could be due to the resason of the sensor and the simulated positon. In addition run 1 sensors show off nominal behavior and suggest a sensor failure}. The channel outlet temperature shows slight underprediction in the beginning of the start up  and acceptable results shortly after the start up began.

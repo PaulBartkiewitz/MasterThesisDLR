@@ -1,0 +1,35 @@
+\section{Expander and Expander-Bleed Cycle}
+\label{sec:expander_bleed_cycle}
+
+The expander cycle is a turbopump-fed engine cycle in which the turbine power is obtained from heat transferred from the thrust chamber to a cryogenic propellant. The fuel is commonly used as the coolant because it generally provides suitable thermophysical properties and avoids direct contact between hot turbine components and an oxidizing working fluid. After leaving the fuel pump, the fuel flows through regenerative cooling channels integrated into the combustion chamber wall and, depending on the engine architecture, the nozzle or nozzle extension.
+
+Within the cooling channels, the fuel absorbs heat from the hot-gas-side wall. Its temperature and specific enthalpy increase, while the combustion chamber structure is maintained within its permitted temperature range. The heated fuel is subsequently expanded through one or more turbines. The resulting turbine power drives the fuel and oxidizer pumps, thereby establishing the pressure levels required for injection into the combustion chamber.
+
+For a simplified turbopump assembly, the steady-state power balance can be expressed as
+
+\begin{equation}
+    P_{\mathrm{T}} \eta_{\mathrm{m}}
+    =
+    P_{\mathrm{P,f}}
+    +
+    P_{\mathrm{P,o}},
+    \label{eq:turbopump_power_balance}
+\end{equation}
+
+where \(P_{\mathrm{T}}\) denotes the turbine power, \(\eta_{\mathrm{m}}\) the mechanical efficiency, and \(P_{\mathrm{P,f}}\) and \(P_{\mathrm{P,o}}\) the power requirements of the fuel and oxidizer pumps, respectively. If the engine employs separate turbopump shafts, an individual power balance must be considered for each shaft.
+
+In a closed expander cycle, the turbine exhaust is routed to the main injector and enters the combustion chamber. Consequently, the complete propellant mass flow contributes to the combustion process and the generation of thrust. However, the achievable turbine pressure ratio is constrained by the requirement that the turbine outlet pressure must remain above the combustion chamber pressure, including the pressure losses between the turbine outlet and the injector.
+
+The expander-bleed cycle removes this restriction by discharging the turbine exhaust at a lower pressure instead of injecting it into the main combustion chamber. The resulting increase in turbine pressure ratio can provide higher specific turbine work and facilitate the operation of the propellant pumps. Since the turbine mass flow is discharged, however, this part of the propellant does not participate in the main combustion process. The expander-bleed cycle is therefore classified as an open cycle and exhibits a performance penalty compared with a corresponding closed expander cycle \cite{Haemisch2021Cooling,Gulczynski2023Turbopump}.
+
+The performance of both configurations depends strongly on the heat transferred to the coolant. The available turbine power is influenced by the cooling-channel geometry, coolant mass flow, coolant inlet state, wall temperature, heat-transfer coefficients, pressure losses, and thermophysical properties of the propellant. This creates a strong coupling between the thrust chamber, regenerative cooling system, turbines, pumps, and combustion process.
+
+An increase in chamber pressure can increase the heat flux into the coolant and therefore the available turbine power. At the same time, a higher chamber pressure requires a higher pump discharge pressure and consequently increases the required pump power. The operating point of the engine is established through the equilibrium between these interacting components.
+
+This coupling is particularly important during engine start-up. Before combustion is established, only a limited amount of heat is available in the cooling channels. The turbines may therefore initially be unable to generate sufficient power to accelerate the pumps independently. Expander-cycle engines consequently require a suitable start-up strategy, which may include tank-head operation, an external turbine starter, or another temporary source of turbine power. Once combustion and regenerative heat transfer have developed sufficiently, the engine can transition to self-sustained operation.
+
+The maximum achievable thrust of a conventional expander-cycle engine is limited by the available cooling surface and heat input. When an engine is scaled up, the propellant mass flow and required pump power increase more strongly than the available heat-transfer area. This scaling behaviour makes conventional expander cycles particularly attractive for upper-stage engines with moderate thrust levels. The expander-bleed configuration partially relaxes this limitation through the higher turbine pressure ratio, although the available turbine power remains dependent on regenerative heat transfer.
+
+The LUMEN demonstrator employs an expander-bleed architecture using liquid oxygen and liquefied natural gas. The combustion chamber and nozzle extension are regeneratively cooled with the fuel. The heated cooling flow is used to drive the fuel and oxidizer turbines, while part of the cooling flow can be remixed with the main fuel flow to control the fuel injection temperature. The remaining turbine-driving flow is discharged after expansion \cite{Traudt2024LUMEN,Dresia2023DesignControl}.
+
+This architecture results in strong interactions between the cooling system, turbopumps, valves, and combustion chamber. Accurately predicting these interactions is therefore essential for the analysis of both steady-state operating points and transient engine operation.

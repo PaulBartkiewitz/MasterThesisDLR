@@ -1,0 +1,176 @@
+
+%   1.) Pakete
+%       a) Sprache, Zeichen, Symbole
+%       b) Bilder
+%       c) Tabellen
+%       d) Formatierung
+%       e) Sonstige
+
+%%%%%% -----------------------------------------------------------------
+%%%%%% 1.) Pakete
+
+
+%%% a) Sprache, Zeichen, Symbole
+
+\usepackage[english]{babel}                     %% Sprache
+\selectlanguage{english}
+\usepackage[utf8]{inputenc}                     %% UTF-8
+\usepackage[T1]{fontenc}                        %% Zeichensatz
+\usepackage{amssymb}                            %% Symbole
+\usepackage{amsmath}                            %% AMS-Mathematik
+\usepackage{textcomp}                           %% Zusätzliche Symbole
+\usepackage{eurosym}                            %% Eurosymbol
+\usepackage{bbding}                             %% Sonderzeichen
+\usepackage{xfrac}                              %% Brüche
+\usepackage{lmodern}                            %% Schrift
+\usepackage{siunitx}                            %% SI-Einheiten
+
+
+%%% b) Bilder
+
+\usepackage{graphicx}                           %% Bilder einfügen
+\usepackage{subfigure}                          %% Unterabbildungen
+\usepackage{lscape}                             %% Gedrehte Seiten
+
+
+% ======================================================================
+% AUTOMATIC PLACEHOLDERS FOR MISSING IMAGES
+%
+% Features:
+% - Existing images are inserted normally.
+% - Missing images are replaced with placeholders.
+% - Empty filenames are handled.
+% - Supports PDF, PNG, JPG, JPEG.
+% - Shows the missing filename in the placeholder.
+% - No changes to existing \includegraphics commands required.
+%
+% ======================================================================
+
+\makeatletter
+
+% Save original graphics command
+\let\OriginalIncludeGraphics\includegraphics
+
+
+% ----------------------------------------------------------------------
+% Placeholder design
+% ----------------------------------------------------------------------
+
+\newcommand{\MissingGraphicPlaceholder}[1]{%
+	\begingroup
+	\setlength{\fboxsep}{8pt}%
+	\setlength{\fboxrule}{0.6pt}%
+	\fbox{%
+		\parbox[c][5cm][c]{%
+			\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax
+		}{%
+			\centering
+			\normalfont
+			\bfseries Missing Figure\par
+			\vspace{8pt}%
+			\normalfont\small\ttfamily
+			\detokenize{#1}%
+		}%
+	}%
+	\endgroup
+}
+
+
+% ----------------------------------------------------------------------
+% Safe includegraphics command
+% ----------------------------------------------------------------------
+
+\renewcommand{\includegraphics}[2][]{%
+	
+	% Check whether the filename is empty
+	\if\relax\detokenize{#2}\relax
+	
+	\MissingGraphicPlaceholder{No filename specified}%
+	
+	\else
+	
+	% Check original filename
+	\IfFileExists{#2}{%
+		
+		\OriginalIncludeGraphics[#1]{#2}%
+		
+	}{%
+		
+		% Check PDF
+		\IfFileExists{#2.pdf}{%
+			
+			\OriginalIncludeGraphics[#1]{#2.pdf}%
+			
+		}{%
+			
+			% Check PNG
+			\IfFileExists{#2.png}{%
+				
+				\OriginalIncludeGraphics[#1]{#2.png}%
+				
+			}{%
+				
+				% Check JPG
+				\IfFileExists{#2.jpg}{%
+					
+					\OriginalIncludeGraphics[#1]{#2.jpg}%
+					
+				}{%
+					
+					% Check JPEG
+					\IfFileExists{#2.jpeg}{%
+						
+						\OriginalIncludeGraphics[#1]{#2.jpeg}%
+						
+					}{%
+						
+						% No image found
+						\MissingGraphicPlaceholder{#2}%
+						
+					}%
+				}%
+			}%
+		}%
+	}%
+	
+	\fi
+}
+
+\makeatother
+
+% ======================================================================
+% END AUTOMATIC IMAGE PLACEHOLDERS
+% ======================================================================
+
+
+%%% c) Tabellen
+
+\usepackage{multirow}                           %% Tabellen
+\usepackage{booktabs}                           %% Horizontale Linien
+\usepackage{dcolumn}                            %% Dezimalausrichtung
+\usepackage{tabularx}                           %% Flexible Tabellen
+
+
+%%% d) Formatierung
+
+\usepackage[hang,bf,labelformat=simple]{caption} %% Abbildungsbeschriftung
+%\usepackage{capt-of}                            %% Captions
+\usepackage{color}                              %% Textfarbe
+\usepackage{url}                                %% URLs
+\usepackage[pdfpagelabels]{hyperref}            %% PDF-Links
+\usepackage{psfrag}                             %% PS-Beschriftungen
+\usepackage{paralist}                           %% Kompakte Listen
+\usepackage{array}                              %% Tabellenformatierung
+\usepackage{rotating}                           %% Drehbare Objekte
+\usepackage{shortvrb}                           %% Verbatim-Kurzform
+\usepackage{xcolor}                             %% Erweiterte Farben
+\usepackage{icomma}                             %% Dezimalkomma
+
+
+%%% e) Sonstige
+
+\usepackage[numbers]{natbib}                    %% BibTeX
+\usepackage{import}                             %% Import von Dateien
+\usepackage[textsize=scriptsize,german]{todonotes}
+\usepackage{pdfpages}                           %% PDF-Seiten einfügen
+\usepackage{makeidx}                            %% Index

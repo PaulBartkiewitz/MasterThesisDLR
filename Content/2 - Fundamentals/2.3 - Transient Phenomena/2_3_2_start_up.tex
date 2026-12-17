@@ -1,0 +1,31 @@
+\subsection{Start-Up}
+\label{sec:start_up}
+
+The objective of the start-up sequence is to transfer the engine from its initial condition to a stable operating point while maintaining all relevant component limits. Depending on the engine architecture, the sequence includes opening the main and bypass valves, initiating turbopump rotation, establishing propellant flow, activating the ignition system, building up chamber pressure, and transitioning to self-sustained operation.
+
+The exact timing of these events is important. If ignition occurs before sufficient propellant flow has been established, the mixture in the combustion chamber may lie outside the permitted ignition range. Conversely, excessive propellant accumulation before ignition can lead to a rapid pressure rise or a hard start. Differences between the filling times of the fuel and oxidizer systems can also produce temporary mixture-ratio excursions. The valve sequence must therefore coordinate the hydraulic response of both propellant branches with the ignition process.
+
+For an expander or expander-bleed engine, start-up is additionally governed by a thermal--hydraulic feedback mechanism. The pumps must generate sufficient pressure to establish the required propellant flow through the engine. At the same time, the pumps require turbine power, while the available turbine power depends on the enthalpy gained by the fuel in the regeneratively cooled thrust chamber. This heat input again depends on the development of combustion and chamber pressure. At the beginning of the start-up transient, this feedback loop is not yet established. Therefore, an additional mechanism may be required to initiate turbopump rotation and establish the initial propellant flow.
+
+One possibility is a \textit{spin-start}, in which an external energy source is used to accelerate the turbopump before sufficient turbine power is available from the normal engine cycle. The external starter reduces the initial torque imbalance of the turbopump and allows the pumps to generate the pressure rise required to establish propellant flow through the engine. Once combustion and regenerative heating have developed sufficiently, the turbine can increasingly be driven by the normal working fluid of the engine. The subsequent acceleration towards the operating point is often referred to as the \textit{bootstrap} process, since increasing turbopump speed, propellant mass flow, chamber pressure, heat transfer, and turbine power reinforce each other.
+
+The transient rotational behaviour of a turbopump shaft can be described in simplified form by
+
+\begin{equation}
+    J\frac{\mathrm{d}\omega}{\mathrm{d}t}
+    =
+    \tau_{\mathrm{T}}
+    -
+    \tau_{\mathrm{P}}
+    -
+    \tau_{\mathrm{loss}},
+    \label{eq:shaft_dynamics}
+\end{equation}
+
+where \(J\) is the shaft moment of inertia, \(\omega\) the rotational speed, \(\tau_{\mathrm{T}}\) the turbine torque, \(\tau_{\mathrm{P}}\) the total pump torque, and \(\tau_{\mathrm{loss}}\) the mechanical loss torque. During spin-start, the turbine torque is initially provided or supported by the external starter flow. As the engine transitions into the bootstrap phase, the contribution of the normal turbine-driving flow increases. The shaft inertia introduces a dynamic delay and determines, together with the turbine and pump torque characteristics, how quickly the turbopump can accelerate.
+
+In the LUMEN engine, an external gaseous-nitrogen supply is used for the spin-start of the turbopumps. The nitrogen flow initially drives the turbines and accelerates the shafts before sufficient energy is available from the regeneratively heated fuel. During ignition and chamber-pressure build-up, the heat transferred to the fuel in the cooling channels increases. Consequently, the available turbine power from the engine cycle also increases and progressively replaces the external starter contribution. This transition from externally driven spin-start to the self-sustained bootstrap of the engine must occur without a significant loss of pump pressure, excessive shaft acceleration, overspeed, or unstable chamber operation \cite{Traudt2024LUMEN}.
+
+During the chamber-pressure build-up, the turbopumps, cooling system, combustion chamber, and valves interact strongly. The development of chamber pressure affects the heat transferred to the coolant, which changes the turbine-inlet state and turbine power. The resulting change in turbopump speed modifies the propellant mass flows and pump discharge pressures, which again influence combustion chamber operation.
+
+A transient simulation model must represent these feedback mechanisms to predict the start-up duration, pressure overshoots, mixture-ratio excursions, cavitation margins, and transition to the target operating point.

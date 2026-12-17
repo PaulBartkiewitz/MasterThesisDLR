@@ -1,0 +1,113 @@
+
+\subsection{Dynamic System Identification and Transfer Function Models}
+\label{sec:dynamic_system_identification}
+
+Control theory provides mathematical methods for describing, analysing, and predicting the dynamic behaviour of physical systems. Besides the design of feedback controllers, these methods are widely applied to system identification, where mathematical model structures and their parameters are determined from observed input-output relationships. System identification is particularly relevant for complex thermofluid systems, in which transient processes cannot always be adequately represented by stationary correlations or simplified physical models \cite{Ljung1999,Ljung2002}.
+
+A dynamic system can be described using a transfer function relating an input signal to an output signal in the Laplace domain:
+
+\begin{equation}
+    G(s) = \frac{Y(s)}{U(s)},
+    \label{eq:transfer_function}
+\end{equation}
+
+where $U(s)$ and $Y(s)$ represent the Laplace transforms of the input and output signals, respectively, and $s$ denotes the complex frequency variable. For linear time-invariant systems under zero initial conditions, transfer functions provide a compact representation of the dynamic response, including characteristic time constants and damping behaviour.
+
+\paragraph{First-Order Lag Elements (PT1)}
+
+First-order lag elements, commonly referred to as PT1 elements, represent one of the simplest dynamic model structures. Their transfer function is given by
+
+\begin{equation}
+    G_{\mathrm{PT1}}(s) =
+    \frac{K}{\tau s + 1},
+    \label{eq:pt1_transfer_function}
+\end{equation}
+
+where $K$ denotes the stationary gain and $\tau$ represents the characteristic time constant. The corresponding differential equation is
+
+\begin{equation}
+    \tau \frac{\mathrm{d}y(t)}{\mathrm{d}t}
+    + y(t) = K u(t).
+    \label{eq:pt1_differential}
+\end{equation}
+
+For a constant input step and zero initial output, the response follows an exponential function:
+
+\begin{equation}
+    y(t) = K u_0
+    \left(1-e^{-t/\tau}\right).
+    \label{eq:pt1_step_response}
+\end{equation}
+
+After one time constant, approximately $63.2\,\%$ of the total response has been completed. PT1 elements are therefore suitable for approximating processes dominated by a single characteristic relaxation time, such as simplified thermal equilibration processes.
+
+\paragraph{Second-Order Lag Elements (PT2)}
+
+Second-order lag elements extend the first-order representation by introducing an additional dynamic order. Their general transfer function can be expressed as
+
+\begin{equation}
+    G_{\mathrm{PT2}}(s) =
+    \frac{K}{
+    \tau^2 s^2 + 2\zeta\tau s + 1
+    },
+    \label{eq:pt2_transfer_function}
+\end{equation}
+
+where $\zeta$ represents the damping ratio. Depending on the damping, second-order systems can exhibit oscillatory ($0<\zeta<1$), critically damped ($\zeta=1$), or overdamped ($\zeta>1$) behaviour.
+
+For non-oscillatory transient processes, a PT2 element can alternatively be represented by two first-order lag elements connected in series:
+
+\begin{equation}
+    G_{\mathrm{PT2}}(s) =
+    \frac{K}{
+    (\tau_1 s + 1)(\tau_2 s + 1)
+    },
+    \label{eq:pt2_cascade}
+\end{equation}
+
+where $\tau_1$ and $\tau_2$ denote the time constants of the individual stages. The corresponding differential equations are
+
+\begin{align}
+    \tau_1 \frac{\mathrm{d}x_1(t)}{\mathrm{d}t}
+    + x_1(t) &= K u(t), \\
+    \tau_2 \frac{\mathrm{d}y(t)}{\mathrm{d}t}
+    + y(t) &= x_1(t).
+    \label{eq:pt2_cascade_differential}
+\end{align}
+
+This formulation permits two distinct characteristic time scales and consequently provides greater flexibility in representing transient behaviour. However, the increased number of parameters can complicate parameter identification and potentially result in overfitting.
+
+\paragraph{Parameter Identification}
+
+The unknown parameters of dynamic models can be estimated by minimizing the deviations between model predictions and experimental measurements. A widely established approach is nonlinear least-squares estimation \cite{Ljung1999,Ljung2002}.
+
+For a parameter vector $\boldsymbol{\theta}$, the optimization problem is formulated as
+
+\begin{equation}
+    \boldsymbol{\theta}_{\mathrm{opt}}
+    =
+    \underset{\boldsymbol{\theta}}{\operatorname{arg\,min}}
+    \sum_{i=1}^{N}
+    \left[
+    y_{\mathrm{model}}(t_i,\boldsymbol{\theta})
+    -
+    y_{\mathrm{exp}}(t_i)
+    \right]^2.
+    \label{eq:least_squares_identification}
+\end{equation}
+
+Here, $y_{\mathrm{model}}$ denotes the predicted model output, $y_{\mathrm{exp}}$ represents the experimental measurement, and $N$ is the number of evaluated data points.
+
+Alternative approaches include weighted least squares, robust regression, and maximum-likelihood estimation. These methods differ in their treatment of measurement uncertainties, outliers, and the statistical assumptions imposed on the residuals.
+
+When several experimental datasets are available, parameter identification can be performed separately for each experiment or using a common parameter set across multiple experiments. The latter approach enables the assessment of whether the identified parameters describe the underlying system behaviour independently of a particular operating trajectory.
+
+However, minimizing the identification error alone does not necessarily ensure predictive capability. Independent validation is required to evaluate model generalization and determine whether increased model complexity is justified.
+
+\paragraph{Application to Liquid Rocket Engines}
+
+System identification techniques have previously been investigated for pump-fed liquid rocket engines. Arps \cite{Arps2021} applied system identification methods to dynamic rocket-engine models, including simulations performed using EcosimPro. The investigation demonstrated the applicability of reduced-order representations to rocket-engine dynamics while illustrating the limitations associated with simplified linear models.
+
+In the context of transient turbopump simulations, dynamic transfer-function models provide a possible means of approximating time-dependent deviations between experimental observations and numerical model predictions. First- and second-order lag elements offer comparatively simple mathematical structures for describing delayed or gradual responses.
+
+Nevertheless, such elements represent phenomenological approximations rather than direct physical descriptions of turbine loss mechanisms. Consequently, identified time constants should not automatically be interpreted as physical relaxation times without additional experimental or theoretical justification.

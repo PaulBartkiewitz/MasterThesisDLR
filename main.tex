@@ -1,0 +1,72 @@
+
+% =====================================================================
+%  IST LaTeX Template
+%  Original Version: 1.02 - 2023/01
+%  Modified by Paul Bartkiewitz
+% =====================================================================
+
+\documentclass[12pt,a4paper,headinclude,headsepline,parskip,twoside,numbers=noenddot]{scrbook}
+
+\input{Include/Packages.tex}
+\input{Include/Settings.tex}
+%\usepackage{caption}
+\usepackage{graphicx}
+% \usepackage{subcaption}
+\usepackage{float}
+\usepackage{natbib}
+
+\begin{document}
+
+\input{Include/titelpage}
+\cleardoublepage
+\renewcommand{\baselinestretch}{0.85}\small\normalsize
+\pagenumbering{roman}
+\setcounter{page}{1}
+
+% ------ Includes ------
+\tableofcontents
+
+\listoffigures
+\addcontentsline{toc}{chapter}{List of Figures}
+
+\listoftables
+\addcontentsline{toc}{chapter}{List of Tables}
+
+\input{Include/nomenclature}
+
+\cleardoublepage
+\renewcommand{\baselinestretch}{1.00}\normalsize
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% ------ Content ------
+\input{Content/1 - Introduction/1_Introduction}
+\input{Content/2 - Fundamentals/2_Fundamentals}
+\input{Content/3 - Methodology/3_Methodology}
+\input{Content/4 - Baseline Model/4_Baseline_Model}
+\input{Content/5 - Sub Systems/5_Sub_Systems}
+\input{Content/6 - Model Development & Evaluation/6_Model_Development_and_Evaluation}
+\input{Content/7 - Revised Model/7_Revised_Model}
+\input{Content/8 - Conclusion and Outlook/8_Conclusion_and_Outlook}
+
+% ------ Bibliography ------
+\cleardoublepage
+\renewcommand{\baselinestretch}{0.90}\normalsize
+\urlstyle{same}
+
+\phantomsection
+\addcontentsline{toc}{chapter}{Bibliography}
+\renewcommand{\bibname}{Bibliography}
+\bibliographystyle{natdin}
+%\nocite{*}
+\bibliography{Bibliography}
+-
+% ------ Appendix ------
+\cleardoublepage
+\renewcommand{\baselinestretch}{1.00}\normalsize
+\appendix
+\input{Content/Appendix/appendix}
+
+% \listoftodos
+
+\end{document}
