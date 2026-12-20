@@ -20,19 +20,27 @@ The analysis is divided into three sub systems, the thrust  chamber including th
 % =========================================================
 % Chamber data comparison
 % =========================================================
-Altough a good agreement within the simulated and experimental data is reached within the beginning of the start up, it is visible that the chamber pressure sparks in the beginning leading to an overprediction of the simulation over the experimental data. 
+The simulated chamber pressure shows good agreement with the experimental data during the initial phase of start-up. However, a pressure spike at the beginning of the run leads to an overprediction relative to the measurements. The corresponding chamber-cooling mass-flow boundary condition is shown alongside the chamber-pressure comparison in Figure~\ref{fig:chamber-pressure-and-cooling-mass-flow}.
 
 \begin{center}
-	\includegraphics[width=0.60\linewidth]
-	{Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/combustion_chamber_pressure.pdf}
-	
-	\captionof{figure}{Comparison of the simulated and experimental
-		combustion chamber pressures and corresponding residuals.}
-	\label{fig:dc-thrust-chamber}
+	\begin{minipage}[t]{0.48\linewidth}
+		\centering
+		\includegraphics[width=\linewidth]
+		{Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/combustion_chamber_pressure.pdf}
+		\smallskip
+		{\small (a) Combustion chamber pressure}
+	\end{minipage}%
+	\hfill
+	\begin{minipage}[t]{0.48\linewidth}
+		\centering
+		\includegraphics[width=\linewidth]
+		{Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/chamber_cooling_mass_flow.pdf}
+		\smallskip
+		{\small (b) Chamber-cooling mass flow}
+	\end{minipage}
+	\captionof{figure}{Comparison of the simulated and experimental combustion-chamber pressure and the mass-flow boundary condition of the chamber cooling channels.}
+	\label{fig:chamber-pressure-and-cooling-mass-flow}
 \end{center}
-
-
-Altough a good agreement within the simulated and experimental data is reached within the beginning of the start up, it is visible that the chamber pressure sparks in the beginning leading to an overprediction of the simulation over the experimental data.
 
 
 %--------------------------------------------------------------------------
@@ -43,23 +51,6 @@ Altough a good agreement within the simulated and experimental data is reached w
 % =========================================================
 % Cooling-channel boundary condition
 % =========================================================
-\begin{center}
-	
-	\begin{minipage}[t]{0.60\linewidth}
-		\centering
-		\includegraphics[width=\linewidth]
-		{Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/chamber_cooling_mass_flow.pdf}
-		
-		\smallskip
-		{\small Mass Flow}
-	\end{minipage}
-	
-	\captionof{figure}{Mass flow boundary condition of the chamber cooling channels}
-	\label{fig:bc-chamber-cooling-channels}
-	
-\end{center}
-
-
 % =========================================================
 % Cooling-channel data comparison
 % =========================================================
