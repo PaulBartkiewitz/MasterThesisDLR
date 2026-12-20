@@ -8,7 +8,7 @@ The spin start is evaluted by using the integrated model \ref{fig:schematic_subm
 \begin{center}
 	\includegraphics[
 	width=0.8\linewidth, height=0.75\textheight, keepaspectratio]
-	{Images/4_EcoSim Model/4.3/4.3.2_Powerpack_spin_start/LUMEN_Powerpack_Spin_Start_schematic.pdf}
+	{Images/4_Sub_Model_Assessments/Schematics/LUMEN_Powerpack_Spin_Start_schematic.pdf}
 	\captionof{figure}{Schematic of the turbo pumps and the inlet pipeing.}
 	\label{fig:schematic_submodel_turbopumps_spin_start}
 \end{center}
@@ -21,15 +21,14 @@ In the data which was evaluated the majority of the runs are started using the s
 First of all the nitrogen and methane mass flows are shown in order to get a first overview of the conditons inside the turbines. 
 
 
-% TWO PLOTS SIDE BY SIDE (LEFT: FUEL | RIGHT: OXIDIZER)
+% TWO PLOTS SIDE BY SIDE (LEFT: OXIDIZER | RIGHT: FUEL)
 % Y-axis: Mass flow (N2 / Methane)
 % X-axis: Time
 
 \begin{center}
-	\includegraphics[
-	width=0.8\linewidth, height=0.75\textheight, keepaspectratio]
-	{Images/4_EcoSim Model/4.3/4.3.2_Powerpack_spin_start/methane_mass_flow.pdf}
-	\captionof{figure}{Mass flows of both turbines during spin start / boot-strap.}
+	\includegraphics[width=\textwidth]
+	{Images/4_Sub_Model_Assessments/4.2_Spin_Start/n2_methane_mass_flow__w100pct_160mm.pdf}
+	\captionof{figure}{Mass flows of both turbines during spin start / boot-strap. Measured methane mass flow and the corresponding error are available only for Run~8.}
 	\label{fig:total_mass_flows_turbopumps_spin_start}
 \end{center}
 
@@ -38,39 +37,35 @@ First of all the nitrogen and methane mass flows are shown in order to get a fir
 The analysis of the pumps bevorehand showed that all simulations predict the outlet pressure very well, so that the pumps are considered working corrctly in this analysis. This leads also to the evalution of the shaft speed of the turbopump and the outlet pressure in order to get an idea of the predictiove capability.
 
 
-% TWO PLOTS SIDE BY SIDE (LEFT: FUEL | RIGHT: OXIDIZER)
+% TWO PLOTS SIDE BY SIDE (LEFT: OXIDIZER | RIGHT: FUEL)
 % Y-axis: Shaft Speed
 % X-axis: Time
 
 \begin{figure}[H]
 	\centering
 	
-	% LEFT: Fuel Turbopump
+	% LEFT: Oxidizer Turbopump
 	% Y-axis: Shaft Speed
 	% X-axis: Time
 	\begin{minipage}[c]{0.48\linewidth}
 		\centering
 		\includegraphics[
-		width=\linewidth,
-		height=0.75\textheight,
-		keepaspectratio
-		]{Images/4_EcoSim Model/4.3/4.3.2_Powerpack_spin_start/fuel_shaft_speed.pdf}
+		width=\linewidth
+		]{Images/4_Sub_Model_Assessments/4.2_Spin_Start/oxidizer_shaft_speed__w048pct_76p8mm.pdf}
 		
-		\small (a) Fuel Turbopump
+		\small (a) Oxidizer Turbopump
 	\end{minipage}
 	\hfill
-	% RIGHT: Oxidizer Turbopump
+	% RIGHT: Fuel Turbopump
 	% Y-axis: Shaft Speed
 	% X-axis: Time
 	\begin{minipage}[c]{0.48\linewidth}
 		\centering
 		\includegraphics[
-		width=\linewidth,
-		height=0.75\textheight,
-		keepaspectratio
-		]{Images/4_EcoSim Model/4.3/4.3.2_Powerpack_spin_start/oxidizer_shaft_speed.pdf}
+		width=\linewidth
+		]{Images/4_Sub_Model_Assessments/4.2_Spin_Start/fuel_shaft_speed__w048pct_76p8mm.pdf}
 		
-		\small (b) Oxidizer Turbopump
+		\small (b) Fuel Turbopump
 	\end{minipage}
 	
 	\caption{Shaft speed over time for the turbopumps}
@@ -79,42 +74,38 @@ The analysis of the pumps bevorehand showed that all simulations predict the out
 
 
 
-% TWO PLOTS SIDE BY SIDE (LEFT: FUEL | RIGHT: OXIDIZER)
+% TWO PLOTS SIDE BY SIDE (LEFT: OXIDIZER | RIGHT: FUEL)
 % Y-axis: Outlet Pressure
 % X-axis: Time
 
 \begin{figure}[H]
 	\centering
 	
-	% LEFT: Fuel Turbopump
+	% LEFT: Oxidizer Turbopump
 	% Y-axis: Outlet Pressure
 	% X-axis: Time
 	\begin{minipage}[c]{0.48\linewidth}
 		\centering
 		\includegraphics[
-		width=\linewidth,
-		height=0.75\textheight,
-		keepaspectratio
-		]{Images/4_EcoSim Model/4.3/4.3.2_Powerpack_spin_start/fuel_pump_outlet_pressure.pdf}
+		width=\linewidth
+		]{Images/4_Sub_Model_Assessments/4.2_Spin_Start/oxidizer_pump_outlet_pressure__w048pct_76p8mm.pdf}
 		
-		\small (a) Fuel Turbopump
+		\small (a) Oxidizer Turbopump
 	\end{minipage}
 	\hfill
-	% RIGHT: Oxidizer Turbopump
+	% RIGHT: Fuel Turbopump
 	% Y-axis: Outlet Pressure
 	% X-axis: Time
 	\begin{minipage}[c]{0.48\linewidth}
 		\centering
 		\includegraphics[
-		width=\linewidth,
-		height=0.75\textheight,
-		keepaspectratio
-		]{Images/4_EcoSim Model/4.3/4.3.2_Powerpack_spin_start/oxidizer_pump_outlet_pressure.pdf}
+		width=\linewidth
+		]{Images/4_Sub_Model_Assessments/4.2_Spin_Start/fuel_pump_outlet_pressure__w048pct_76p8mm.pdf}
 		
-		\small (b) Oxidizer Turbopump
+		\small (b) Fuel Turbopump
 	\end{minipage}
 	
-	\caption{Outlet pressure over time for the turbopumps}
+	\caption{Outlet pressure over time for the turbopumps. The oxidizer error envelope extends below the displayed lower limit.}
 	\label{plot:turbopump_outlet_pressure_spin_start_submodel}
 \end{figure}
 
