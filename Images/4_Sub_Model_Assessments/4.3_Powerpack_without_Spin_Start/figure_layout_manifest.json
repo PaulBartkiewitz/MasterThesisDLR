@@ -1,0 +1,617 @@
+{
+  "chapter_version": "1.4.0",
+  "shared_version": "4.4.4",
+  "render_signature": {
+    "script_sha256": "3bdbb01e887146f16906b044556cd475bd55d430d2c235f211e3375fcf9dfec7",
+    "shared_sha256": "9e66c527ebfa23f4cce6dc93a4172d3040b2b2a373e4916755254ee2b652ee08",
+    "stylesheets": {
+      "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\3 - Tp no spin start\\SAR-style.mplstyle": "28c0b00b389798d3a9488af0f36a2a0cba890e7a3d46e4b7c374ebe5c51b2ed0",
+      "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\3 - Tp no spin start\\LUMEN-thesis-override.mplstyle": "8a5255b9cf695fd674649c57402b7819276dfee2601cbb0ccdc7c005578e981a"
+    },
+    "python": "3.7.4 (tags/v3.7.4:e09359112e, Jul  8 2019, 20:34:20) [MSC v.1916 64 bit (AMD64)]",
+    "platform": "win32",
+    "matplotlib": "3.5.3",
+    "numpy": "1.21.6",
+    "pandas": "1.3.5",
+    "tex": [
+      "C:\\Users\\bart_pu\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.EXE",
+      1767019087000000000,
+      "MiKTeX-pdfTeX 4.23 (MiKTeX 25.12)"
+    ],
+    "pdf_backend": "pgf"
+  },
+  "settings_sha256": "9e66c527ebfa23f4cce6dc93a4172d3040b2b2a373e4916755254ee2b652ee08",
+  "destination": "G:\\Meine Ablage\\Arbeit\\Uni\\Semester\\Master\\Masterarbeit\\03 - Overleaf\\02 - Local Latex Files\\Masterarbeit DLR\\Images\\4_Sub_Model_Assessments\\4.3_Powerpack_without_Spin_Start",
+  "figures": [
+    {
+      "filename": "fuel_shaft_speed.pdf",
+      "source": "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\3 - Tp no spin start\\output\\normalized\\focus_group\\fuel_shaft_speed.pdf",
+      "pump": "fuel",
+      "quantity": "speed",
+      "normalized": true,
+      "selected_runs": [
+        "Run4",
+        "Run6"
+      ],
+      "envelope_runs": [
+        "Run1",
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ],
+      "error_limits_percent": [
+        -10,
+        40
+      ],
+      "axis_limits": {
+        "time": [
+          0.02661290322580645,
+          0.5056451612903226
+        ],
+        "comparison": [
+          0.7505655528830681,
+          1.148452566263251
+        ],
+        "relative_error_percent": [
+          -10.0,
+          40.0
+        ]
+      },
+      "legends": {
+        "0": {
+          "split": false,
+          "overlap_score": 0.0,
+          "boxes_axes": [
+            [
+              0.5488808809523809,
+              0.32369247642052035,
+              0.4259207063492063,
+              0.3526150471589602
+            ]
+          ]
+        },
+        "1": {
+          "position": "centered between panels",
+          "gap_fraction": 0.22,
+          "clearance_pt": 1.7640054724409366
+        }
+      },
+      "model": "post-spin-start comparison",
+      "font_targets_pt": {
+        "axis_labels": 12,
+        "ticks": 10,
+        "legends": 10,
+        "titles": 12,
+        "annotations": 10
+      },
+      "layout": {
+        "width_fraction": 0.48,
+        "text_width_mm": 160.0,
+        "intended_width_mm": 76.8,
+        "intended_height_mm": 95.8,
+        "axes_rectangles_mm": [
+          [
+            17.6,
+            44.0,
+            55.99999999999999,
+            48.3
+          ],
+          [
+            17.6,
+            13.0,
+            55.99999999999999,
+            21.0
+          ]
+        ]
+      },
+      "verification": {
+        "pdf_integrity": "verified",
+        "actual_dimensions_mm": [
+          76.80007499999999,
+          95.79998055555556
+        ],
+        "text_bounds": "verified (all extracted text boxes inside PDF page)",
+        "dimension_status": "verified",
+        "fonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nNQWQKR+LMRoman10-Regular             Type 1            Custom           yes yes yes     10  0\nDGEJQT+LMMathItalic10-Regular        Type 1            Custom           yes yes yes     11  0\nYRDQCZ+LMRoman12-Regular             Type 1            Custom           yes yes yes     12  0\nNQWQKR+LMRoman10-Regular             Type 1            Custom           yes yes yes     13  0",
+        "visual_status": "requires inspection with actual run data"
+      },
+      "sha256": "d35016967e32f9e838430a75b17f5d8a882ab33cc055771ce809544ba32b6689"
+    },
+    {
+      "filename": "oxidizer_shaft_speed.pdf",
+      "source": "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\3 - Tp no spin start\\output\\normalized\\focus_group\\oxidizer_shaft_speed.pdf",
+      "pump": "oxidizer",
+      "quantity": "speed",
+      "normalized": true,
+      "selected_runs": [
+        "Run4",
+        "Run6"
+      ],
+      "envelope_runs": [
+        "Run1",
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ],
+      "error_limits_percent": [
+        -10,
+        40
+      ],
+      "axis_limits": {
+        "time": [
+          0.02661290322580645,
+          0.5056451612903226
+        ],
+        "comparison": [
+          0.6949789497008643,
+          1.1929891424772878
+        ],
+        "relative_error_percent": [
+          -10.0,
+          40.0
+        ]
+      },
+      "legends": {
+        "0": {
+          "split": false,
+          "overlap_score": 0.0,
+          "boxes_axes": [
+            [
+              0.5488808809523809,
+              0.32369247642052035,
+              0.4259207063492063,
+              0.3526150471589602
+            ]
+          ]
+        },
+        "1": {
+          "position": "centered between panels",
+          "gap_fraction": 0.22,
+          "clearance_pt": 1.7640054724409366
+        }
+      },
+      "model": "post-spin-start comparison",
+      "font_targets_pt": {
+        "axis_labels": 12,
+        "ticks": 10,
+        "legends": 10,
+        "titles": 12,
+        "annotations": 10
+      },
+      "layout": {
+        "width_fraction": 0.48,
+        "text_width_mm": 160.0,
+        "intended_width_mm": 76.8,
+        "intended_height_mm": 95.8,
+        "axes_rectangles_mm": [
+          [
+            17.6,
+            44.0,
+            55.99999999999999,
+            48.3
+          ],
+          [
+            17.6,
+            13.0,
+            55.99999999999999,
+            21.0
+          ]
+        ]
+      },
+      "verification": {
+        "pdf_integrity": "verified",
+        "actual_dimensions_mm": [
+          76.80007499999999,
+          95.79998055555556
+        ],
+        "text_bounds": "verified (all extracted text boxes inside PDF page)",
+        "dimension_status": "verified",
+        "fonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nPWHIJN+LMRoman10-Regular             Type 1            Custom           yes yes yes     10  0\nDGEJQT+LMMathItalic10-Regular        Type 1            Custom           yes yes yes     11  0\nYRDQCZ+LMRoman12-Regular             Type 1            Custom           yes yes yes     12  0\nPWHIJN+LMRoman10-Regular             Type 1            Custom           yes yes yes     13  0",
+        "visual_status": "requires inspection with actual run data"
+      },
+      "sha256": "01da8fe63837794e3ce34ae0fb9d2285c0aaed3f48286aa8583b27c626b845c0"
+    },
+    {
+      "filename": "fuel_pump_outlet_pressure.pdf",
+      "source": "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\3 - Tp no spin start\\output\\normalized\\focus_group\\fuel_pump_outlet_pressure.pdf",
+      "pump": "fuel",
+      "quantity": "pressure",
+      "normalized": true,
+      "selected_runs": [
+        "Run4",
+        "Run6"
+      ],
+      "envelope_runs": [
+        "Run1",
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ],
+      "error_limits_percent": [
+        -10,
+        40
+      ],
+      "axis_limits": {
+        "time": [
+          0.02661290322580645,
+          0.5056451612903226
+        ],
+        "comparison": [
+          0.6147594217958471,
+          1.2536416099163123
+        ],
+        "relative_error_percent": [
+          -10.0,
+          40.0
+        ]
+      },
+      "legends": {
+        "0": {
+          "split": false,
+          "overlap_score": 0.0,
+          "boxes_axes": [
+            [
+              0.5488808809523809,
+              0.32369247642052035,
+              0.4259207063492063,
+              0.3526150471589602
+            ]
+          ]
+        },
+        "1": {
+          "position": "centered between panels",
+          "gap_fraction": 0.22,
+          "clearance_pt": 1.7640054724409366
+        }
+      },
+      "model": "post-spin-start comparison",
+      "font_targets_pt": {
+        "axis_labels": 12,
+        "ticks": 10,
+        "legends": 10,
+        "titles": 12,
+        "annotations": 10
+      },
+      "layout": {
+        "width_fraction": 0.48,
+        "text_width_mm": 160.0,
+        "intended_width_mm": 76.8,
+        "intended_height_mm": 95.8,
+        "axes_rectangles_mm": [
+          [
+            17.6,
+            44.0,
+            55.99999999999999,
+            48.3
+          ],
+          [
+            17.6,
+            13.0,
+            55.99999999999999,
+            21.0
+          ]
+        ]
+      },
+      "verification": {
+        "pdf_integrity": "verified",
+        "actual_dimensions_mm": [
+          76.80007499999999,
+          95.79998055555556
+        ],
+        "text_bounds": "verified (all extracted text boxes inside PDF page)",
+        "dimension_status": "verified",
+        "fonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nLADZPL+LMRoman10-Regular             Type 1            Custom           yes yes yes     10  0\nDGEJQT+LMMathItalic10-Regular        Type 1            Custom           yes yes yes     11  0\nTOAMGE+LMRoman12-Regular             Type 1            Custom           yes yes yes     12  0\nLADZPL+LMRoman10-Regular             Type 1            Custom           yes yes yes     13  0",
+        "visual_status": "requires inspection with actual run data"
+      },
+      "sha256": "cd47c1afdada45140a202edad2a331e5d4de115c1fbeed27836fb5a4941f961a"
+    },
+    {
+      "filename": "oxidizer_pump_outlet_pressure.pdf",
+      "source": "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\3 - Tp no spin start\\output\\normalized\\focus_group\\oxidizer_pump_outlet_pressure.pdf",
+      "pump": "oxidizer",
+      "quantity": "pressure",
+      "normalized": true,
+      "selected_runs": [
+        "Run4",
+        "Run6"
+      ],
+      "envelope_runs": [
+        "Run1",
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ],
+      "error_limits_percent": [
+        -10,
+        40
+      ],
+      "axis_limits": {
+        "time": [
+          0.02661290322580645,
+          0.5056451612903226
+        ],
+        "comparison": [
+          0.5568376788525103,
+          1.3272149643354905
+        ],
+        "relative_error_percent": [
+          -10.0,
+          40.0
+        ]
+      },
+      "legends": {
+        "0": {
+          "split": false,
+          "overlap_score": 0.0,
+          "boxes_axes": [
+            [
+              0.5488808809523809,
+              0.32369247642052035,
+              0.4259207063492063,
+              0.3526150471589602
+            ]
+          ]
+        },
+        "1": {
+          "position": "centered between panels",
+          "gap_fraction": 0.22,
+          "clearance_pt": 1.7640054724409366
+        }
+      },
+      "model": "post-spin-start comparison",
+      "font_targets_pt": {
+        "axis_labels": 12,
+        "ticks": 10,
+        "legends": 10,
+        "titles": 12,
+        "annotations": 10
+      },
+      "layout": {
+        "width_fraction": 0.48,
+        "text_width_mm": 160.0,
+        "intended_width_mm": 76.8,
+        "intended_height_mm": 95.8,
+        "axes_rectangles_mm": [
+          [
+            17.6,
+            44.0,
+            55.99999999999999,
+            48.3
+          ],
+          [
+            17.6,
+            13.0,
+            55.99999999999999,
+            21.0
+          ]
+        ]
+      },
+      "verification": {
+        "pdf_integrity": "verified",
+        "actual_dimensions_mm": [
+          76.80007499999999,
+          95.79998055555556
+        ],
+        "text_bounds": "verified (all extracted text boxes inside PDF page)",
+        "dimension_status": "verified",
+        "fonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nLADZPL+LMRoman10-Regular             Type 1            Custom           yes yes yes     10  0\nDGEJQT+LMMathItalic10-Regular        Type 1            Custom           yes yes yes     11  0\nTOAMGE+LMRoman12-Regular             Type 1            Custom           yes yes yes     12  0\nLADZPL+LMRoman10-Regular             Type 1            Custom           yes yes yes     13  0",
+        "visual_status": "requires inspection with actual run data"
+      },
+      "sha256": "74f654f7fa060689d19b650d63afd35e85faeef2172ba80d5fd5064fba390319"
+    },
+    {
+      "filename": "fuel_power.pdf",
+      "source": "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\3 - Tp no spin start\\output\\normalized\\focus_group\\fuel_power.pdf",
+      "pump": "fuel",
+      "quantity": "power",
+      "normalized": true,
+      "selected_runs": [
+        "Run4",
+        "Run6"
+      ],
+      "envelope_runs": [
+        "Run1",
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ],
+      "error_limits_percent": [
+        -10,
+        40
+      ],
+      "axis_limits": {
+        "time": [
+          0.02661290322580645,
+          0.5056451612903226
+        ],
+        "comparison": [
+          36.5548,
+          152.3012
+        ],
+        "relative_error_percent": [
+          -10.0,
+          40.0
+        ]
+      },
+      "legends": {
+        "0": {
+          "split": false,
+          "overlap_score": 0.0,
+          "boxes_axes": [
+            [
+              0.5488808809523809,
+              0.32369247642052035,
+              0.4259207063492063,
+              0.3526150471589602
+            ]
+          ]
+        },
+        "1": {
+          "position": "centered between panels",
+          "gap_fraction": 0.22,
+          "clearance_pt": 1.7640054724409366
+        }
+      },
+      "model": "post-spin-start comparison",
+      "font_targets_pt": {
+        "axis_labels": 12,
+        "ticks": 10,
+        "legends": 10,
+        "titles": 12,
+        "annotations": 10
+      },
+      "layout": {
+        "width_fraction": 0.48,
+        "text_width_mm": 160.0,
+        "intended_width_mm": 76.8,
+        "intended_height_mm": 95.8,
+        "axes_rectangles_mm": [
+          [
+            17.6,
+            44.0,
+            55.99999999999999,
+            48.3
+          ],
+          [
+            17.6,
+            13.0,
+            55.99999999999999,
+            21.0
+          ]
+        ]
+      },
+      "verification": {
+        "pdf_integrity": "verified",
+        "actual_dimensions_mm": [
+          76.80007499999999,
+          95.79998055555556
+        ],
+        "text_bounds": "verified (all extracted text boxes inside PDF page)",
+        "dimension_status": "verified",
+        "fonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nNQLSUX+LMRoman10-Regular             Type 1            Custom           yes yes yes     10  0\nWJOTDC+LMRoman12-Regular             Type 1            Custom           yes yes yes     11  0\nNQLSUX+LMRoman10-Regular             Type 1            Custom           yes yes yes     12  0\nDGEJQT+LMMathItalic10-Regular        Type 1            Custom           yes yes yes     13  0",
+        "visual_status": "requires inspection with actual run data"
+      },
+      "sha256": "2ec87de6758b4209df4a2cca7e7cd68833fbf3222815e02bd52de09d5c7c24f8"
+    },
+    {
+      "filename": "oxidizer_power.pdf",
+      "source": "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\3 - Tp no spin start\\output\\normalized\\focus_group\\oxidizer_power.pdf",
+      "pump": "oxidizer",
+      "quantity": "power",
+      "normalized": true,
+      "selected_runs": [
+        "Run4",
+        "Run6"
+      ],
+      "envelope_runs": [
+        "Run1",
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ],
+      "error_limits_percent": [
+        -10,
+        40
+      ],
+      "axis_limits": {
+        "time": [
+          0.02661290322580645,
+          0.5056451612903226
+        ],
+        "comparison": [
+          20.4449,
+          107.1931
+        ],
+        "relative_error_percent": [
+          -10.0,
+          40.0
+        ]
+      },
+      "legends": {
+        "0": {
+          "split": false,
+          "overlap_score": 0.0,
+          "boxes_axes": [
+            [
+              0.5488808809523809,
+              0.32369247642052035,
+              0.4259207063492063,
+              0.3526150471589602
+            ]
+          ]
+        },
+        "1": {
+          "position": "centered between panels",
+          "gap_fraction": 0.22,
+          "clearance_pt": 1.7640054724409366
+        }
+      },
+      "model": "post-spin-start comparison",
+      "font_targets_pt": {
+        "axis_labels": 12,
+        "ticks": 10,
+        "legends": 10,
+        "titles": 12,
+        "annotations": 10
+      },
+      "layout": {
+        "width_fraction": 0.48,
+        "text_width_mm": 160.0,
+        "intended_width_mm": 76.8,
+        "intended_height_mm": 95.8,
+        "axes_rectangles_mm": [
+          [
+            17.6,
+            44.0,
+            55.99999999999999,
+            48.3
+          ],
+          [
+            17.6,
+            13.0,
+            55.99999999999999,
+            21.0
+          ]
+        ]
+      },
+      "verification": {
+        "pdf_integrity": "verified",
+        "actual_dimensions_mm": [
+          76.80007499999999,
+          95.79998055555556
+        ],
+        "text_bounds": "verified (all extracted text boxes inside PDF page)",
+        "dimension_status": "verified",
+        "fonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nFOHDWJ+LMRoman10-Regular             Type 1            Custom           yes yes yes     10  0\nWJOTDC+LMRoman12-Regular             Type 1            Custom           yes yes yes     11  0\nFOHDWJ+LMRoman10-Regular             Type 1            Custom           yes yes yes     12  0\nDGEJQT+LMMathItalic10-Regular        Type 1            Custom           yes yes yes     13  0",
+        "visual_status": "requires inspection with actual run data"
+      },
+      "sha256": "7cc5813c4c164edb181511ada548bedb2d391a099d577aafdce07f5bb589e7f3"
+    }
+  ],
+  "insertion_fraction": 0.48,
+  "status": "exported"
+}

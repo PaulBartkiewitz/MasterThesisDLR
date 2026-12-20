@@ -2,3 +2,456 @@
 \chapter{Appendix}
 
 \input{Content/Appendix/A.2 - Boundary Conditions and Data Comp/A_2_boundary_conditions_and_data_comp}
+
+\clearpage
+\section{Mass Flow Rate Comparison}
+\label{app:mass_flow_comparison}
+\begin{figure}[H]
+	\centering
+
+	% First row
+	\subfigure[Mass flow rate MOV]{%
+		\begin{minipage}[t]{0.47\textwidth}
+			\centering
+			\includegraphics[width=\linewidth]
+			{Images/Appendix/A.2_Mass_Flow_Comparison/mass_flow_1.pdf}
+			\label{fig:validation_massflow_1}
+		\end{minipage}
+	}
+	\hfill
+	\subfigure[Mass flow rate MFV]{%
+		\begin{minipage}[t]{0.47\textwidth}
+			\centering
+			\includegraphics[width=\linewidth]
+			{Images/Appendix/A.2_Mass_Flow_Comparison/mass_flow_2.pdf}
+			\label{fig:validation_massflow_2}
+		\end{minipage}
+	}
+
+	\par\vspace{0.5cm}
+
+	% Second row
+	\subfigure[Mass flow rate RAV]{%
+		\begin{minipage}[t]{0.47\textwidth}
+			\centering
+			\includegraphics[width=\linewidth]
+			{Images/Appendix/A.2_Mass_Flow_Comparison/mass_flow_3.pdf}
+			\label{fig:validation_massflow_3}
+		\end{minipage}
+	}
+	\hfill
+	\subfigure[Mass flow rate FCV]{%
+		\begin{minipage}[t]{0.47\textwidth}
+			\centering
+			\includegraphics[width=\linewidth]
+			{Images/Appendix/A.2_Mass_Flow_Comparison/mass_flow_4.pdf}
+			\label{fig:validation_massflow_4}
+		\end{minipage}
+	}
+
+	\par\vspace{0.5cm}
+
+	% Third row
+	\subfigure[Mass flow rate TFV]{%
+		\begin{minipage}[t]{0.47\textwidth}
+			\centering
+			\includegraphics[width=\linewidth]
+			{Images/Appendix/A.2_Mass_Flow_Comparison/mass_flow_5.pdf}
+			\label{fig:validation_massflow_5}
+		\end{minipage}
+	}
+	\hfill
+	\subfigure[Mass flow rate TOV]{%
+		\begin{minipage}[t]{0.47\textwidth}
+			\centering
+			\includegraphics[width=\linewidth]
+			{Images/Appendix/A.2_Mass_Flow_Comparison/mass_flow_6.pdf}
+			\label{fig:validation_massflow_6}
+		\end{minipage}
+	}
+
+	\caption{Comparison of mass flow rates between simulation
+		and experimental measurements, including the
+		corresponding deviations.}
+	\label{fig:validation_massflow_overview}
+\end{figure}
+
+\chapter{Supplementary Turbine Analyses}
+% Include after \appendix in your thesis main file.
+\section{Detailed Results of the Turbine Correction Identification}
+\label{app:turbine_identification_details}
+
+\subsection{Identification Configuration}
+The evaluation begins at \(t=\SI{3}{\second}\). Turbine power is evaluated in SI units, using positive power magnitudes according to Eq.~\eqref{eq:turbine_power_magnitudes}. The input data for each run consist of the original simulated turbine power, experimental turbine power, and turbine inlet temperature. The experimental and simulated files are aligned on their common time interval without extrapolation. The lower temperature threshold and the initial-factor policy are prescribed consistently within each comparison. Two strategies are used for the upper temperature threshold: measured maximum temperature of each run and fixed \(\SI{500}{\kelvin}\).
+
+\begin{table}[htbp]
+\centering
+\caption{Parameters of the identification procedure. Complete with the settings used for the final runs.}
+\label{tab:appendix_identification_settings}
+\begin{tabular}{ll}
+\toprule
+Setting & Value\\
+\midrule
+Evaluation start & \SI{3}{\second}\\
+Evaluation end & [time or end of valid run]\\
+Minimum temperature policy & [global minimum / fixed]\\
+Maximum temperature scenarios & per-run maximum / \SI{500}{\kelvin}\\
+Initial factor policy & [minimum / fixed / fitted]\\
+Residual normalization & [implementation-specific]\\
+Parameter bounds & [bounds]\\
+Validation & Leave-one-run-out\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Temperature Bounds for Individual Runs}
+\begin{table}[htbp]
+\centering
+\caption{Measured turbine inlet temperature ranges for all investigated start-up runs.}
+\label{tab:appendix_temperature_bounds}
+\begin{tabular}{lrrrr}
+\toprule
+Run & \multicolumn{2}{c}{Oxidizer / \si{\kelvin}} & \multicolumn{2}{c}{Fuel / \si{\kelvin}}\\
+& \(T_{\min}\) & \(T_{\max}\) & \(T_{\min}\) & \(T_{\max}\)\\
+\midrule
+{}[Run 1] & [ ] & [ ] & [ ] & [ ]\\
+{}[Run 2] & [ ] & [ ] & [ ] & [ ]\\
+{}[Additional runs] & [ ] & [ ] & [ ] & [ ]\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Global and Run-Specific Model Parameters}
+\begin{table}[htbp]
+\centering
+\caption{Run-specific PT1 parameters compared with the corresponding global parameter set.}
+\label{tab:appendix_tau_comparison}
+\resizebox{\linewidth}{!}{\begin{tabular}{llrrrr}
+\toprule
+Turbine & Run & \(f_{\min,j}\) & \(\tau_j\) / \si{\second} & \(\tau_{\mathrm{global}}\) / \si{\second} & \(\Delta\tau_j\) / \si{\second}\\
+\midrule
+Oxidizer & [Run 1] & [ ] & [ ] & [ ] & [ ]\\
+Oxidizer & [Run 2] & [ ] & [ ] & [ ] & [ ]\\
+Fuel & [Run 1] & [ ] & [ ] & [ ] & [ ]\\
+Fuel & [Run 2] & [ ] & [ ] & [ ] & [ ]\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsection{Combined Correction-Factor and Power-Error Figures}
+\begin{figure}[htbp]
+\centering
+\IfFileExists{figures/combined_correction_factors.pdf}{\includegraphics[width=\linewidth]{figures/combined_correction_factors.pdf}}{\fbox{\parbox[c][45mm][c]{0.92\linewidth}{\centering Overlay correction factors for all runs\\Global: solid; run-specific: dashed}}}
+\caption{Global and run-specific turbine power correction factors for all evaluated start-up runs.}
+\label{fig:appendix_combined_correction_factors}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\IfFileExists{figures/combined_power_errors.pdf}{\includegraphics[width=\linewidth]{figures/combined_power_errors.pdf}}{\fbox{\parbox[c][45mm][c]{0.92\linewidth}{\centering Overlay power-error histories\\Baseline, global, run-specific}}}
+\caption{Time-resolved power residuals using the original, globally corrected, and run-specifically corrected turbine power.}
+\label{fig:appendix_combined_power_errors}
+\end{figure}
+
+\subsection{Model Comparison and Temperature Sensitivity}
+\begin{table}[htbp]
+\centering
+\caption{Comparison of PT1, critically damped PT2, and two-stage PT2 under the two maximum-temperature assumptions. Duplicate rows for oxidizer and fuel.}
+\label{tab:appendix_model_comparison}
+\resizebox{\linewidth}{!}{\begin{tabular}{lllrrr}
+\toprule
+Turbine & Model & \(T_{\max}\) rule & Global RMSE & Run-specific RMSE & LOOCV RMSE\\
+& & & \multicolumn{3}{c}{\si{\kilo\watt}}\\
+\midrule
+Oxidizer & PT1 & per-run & [ ] & [ ] & [ ]\\
+Oxidizer & PT1 & 500 K & [ ] & [ ] & [ ]\\
+Oxidizer & PT2 (critical) & per-run & [ ] & [ ] & [ ]\\
+Oxidizer & PT2 (critical) & 500 K & [ ] & [ ] & [ ]\\
+Oxidizer & PT2 (cascade) & per-run & [ ] & [ ] & [ ]\\
+Oxidizer & PT2 (cascade) & 500 K & [ ] & [ ] & [ ]\\
+Fuel & [repeat models] & [ ] & [ ] & [ ] & [ ]\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsection{Data Availability and Reproducibility}
+The full time-resolved values and optimization results are retained in run-specific CSV files and machine-readable JSON result summaries produced by the identification script. These files document the original experimental power, baseline simulated power, applied correction factor, corrected power and residual for each run. Exact file identifiers and analysis-script revision: \textbf{[INSERT VERSION / DATASET LIST]}. Plots should be regenerated with the same plotting configuration used for the thesis figures.
+
+\clearpage
+\section{Reduced-Order Turbine Thermal Model}
+\label{app:turbine_thermal_model}
+
+\subsection{Governing Equations and Modelling Assumptions}
+
+For a control volume enclosing the turbine fluid, the first law relates
+the decrease in stagnation enthalpy to shaft work and heat transfer
+\cite[Ch.~1]{Bergman2011HeatTransfer}. Assuming equal inlet and outlet
+mass flow rates and neglecting changes in potential energy and energy
+accumulation in the fluid gives
+\begin{equation}
+ P_{\mathrm{turb}}=\dot m (h_{0,0}-h_{0,2})-\dot Q_{\mathrm{th}} .
+ \label{eq:turbine_thermal_energy_balance}
+\end{equation}
+Here, \(P_{\mathrm{turb}}\) is positive for shaft power delivered by the
+turbine, \(\dot m\) is the mass flow rate in the direction of expansion
+and \(\dot Q_{\mathrm{th}}\) is the rate of heat transfer from the fluid
+to the metal. In the specific enthalpy \(h_{0,i}\), the first zero
+denotes a stagnation quantity and \(i\) identifies the stator inlet
+(plane~0) or rotor outlet (plane~2). The quasi-steady approximation
+applies only to the fluid.
+
+The metal participating in the transient is represented by a single
+temperature \(T_m(t)\), where \(t\) denotes time. This lumped-capacitance
+approximation neglects internal temperature gradients
+\cite[Ch.~5]{Bergman2011HeatTransfer}. It reduces the thermal description
+to one effective mass for each turbine. A more detailed treatment of the
+LUMEN oxidizer turbopump is given by \cite{Saraf2022ThermalModel}.
+Applying conservation of energy to the metal and expressing each heat
+flow as a conductance times a temperature difference gives
+\begin{equation}
+ C_{\mathrm{th}}\frac{\mathrm d T_m}{\mathrm d t}
+ = H(T_f-T_m)-K(T_m-T_{\mathrm{amb}}).
+ \label{eq:turbine_thermal_metal_balance}
+\end{equation}
+The turbine inlet temperature \(T_f\) represents the fluid temperature
+driving heat transfer. The ambient temperature \(T_{\mathrm{amb}}\)
+represents the external thermal boundary. The fluid-to-metal conductance
+\(H\) varies with time, while the external conductance \(K\) is constant.
+Both have units of \(\mathrm{W\,K^{-1}}\). The effective thermal capacity
+\(C_{\mathrm{th}}\) in \(\mathrm{J\,K^{-1}}\) and \(H\) are defined by
+\begin{equation}
+ C_{\mathrm{th}}=m_{\mathrm{eff}}c_p,\qquad
+ H=H_{\mathrm{ref}}
+ \left(\frac{|\dot m|}{\dot m_{\mathrm{ref}}}\right)^n .
+ \label{eq:turbine_thermal_parameters}
+\end{equation}
+Here, \(m_{\mathrm{eff}}\) is the effective metal mass and \(c_p\) its
+constant specific heat capacity at constant pressure. The subscript
+\(\mathrm{ref}\) denotes the conductance at the positive reference mass
+flow rate \(\dot m_{\mathrm{ref}}\). The dimensionless exponent \(n\)
+describes the sensitivity to mass flow. The power law follows the form
+of forced-convection correlations in which the Nusselt number scales
+with a power of the Reynolds number \cite[Ch.~8]{Bergman2011HeatTransfer}.
+For fixed geometry and fluid properties, these numbers are proportional
+to the heat transfer coefficient and mass flow magnitude, respectively.
+Applying this scaling to the entire turbine is an empirical approximation.
+The implementation limits the dimensionless flow ratio from below by
+\(10^{-8}\) before exponentiation.
+
+\subsection{Reference Heat Transfer and Power Correction}
+
+Holding the instantaneous boundary conditions fixed and setting the
+left-hand side of Eq.~\eqref{eq:turbine_thermal_metal_balance} to zero
+gives the equilibrium metal temperature
+\begin{equation}
+ T_{m,\mathrm{eq}}=\frac{H T_f+K T_{\mathrm{amb}}}{H+K}.
+ \label{eq:turbine_thermal_equilibrium}
+\end{equation}
+The index \(\mathrm{eq}\) denotes equilibrium at the current operating
+point. Evaluating the fluid-side heat flow at the transient and
+equilibrium temperatures gives
+\begin{equation}
+ \dot Q_{\mathrm{actual}}=H(T_f-T_m),\qquad
+ \dot Q_{\mathrm{ref}}=H(T_f-T_{m,\mathrm{eq}}).
+ \label{eq:turbine_thermal_heat_flows}
+\end{equation}
+Both rates are model predictions. The reference rate varies throughout
+the run even though \(H_{\mathrm{ref}}\) is constant.
+
+Heat transfer can affect performance characteristics inferred from
+turbomachinery measurements
+\cite{Sirakov2011HeatTransfer,KazemiBakhshmand2021Turbocharger}.
+The present model assumes that the original turbine map already
+accounts for the equilibrium heat transfer. Replacing that contribution
+in Eq.~\eqref{eq:turbine_thermal_energy_balance} by the transient heat
+flow and introducing a dimensionless weighting factor \(\beta\geq0\)
+gives the corrected shaft power
+\begin{equation}
+ P_{\mathrm{corr}}=P_{\mathrm{orig}}
+ +\beta(\dot Q_{\mathrm{ref}}-\dot Q_{\mathrm{actual}}).
+ \label{eq:turbine_thermal_power_correction}
+\end{equation}
+The indices \(\mathrm{orig}\) and \(\mathrm{corr}\) denote the original
+and corrected predictions. The map assumption and the prescribed
+weighting are specific to this model. At equilibrium the two heat
+flows coincide and the correction vanishes.
+
+\subsection{Parameter Identification}
+
+For each turbine, \(C_{\mathrm{th}}\) and \(K\) are prescribed.
+A single positive \(H_{\mathrm{ref}}\) is calibrated across the selected
+runs for that turbine. The archived script does not document the numerical settings used
+for the reported runs.
+
+For each trial conductance, Eq.~\eqref{eq:turbine_thermal_metal_balance}
+is integrated from the prescribed initial metal temperature at the
+first available sample. Samples preceding the evaluation interval
+therefore influence the thermal state. The bounded least-squares fit
+uses a logarithmic parametrisation of the conductance and the residuals
+\begin{equation}
+ r_{j,i}=
+ \frac{P_{\mathrm{corr},j}(t_{j,i})-P_{\mathrm{exp},j}(t_{j,i})}
+      {\sqrt{N_j}\,(1\,\mathrm{kW})}.
+ \label{eq:turbine_thermal_fit_residual}
+\end{equation}
+The index \(j\) identifies the run, \(i\) the sample within its
+evaluation interval, \(t_{j,i}\) the sample time and \(N_j\) the number
+of evaluated samples in that run. \(P_{\mathrm{exp},j}\) denotes the
+experimental shaft power. The solver applies the configured loss
+function to the combined residual vector. For a quadratic loss, the
+factor \(1/\sqrt{N_j}\) gives each run equal weight in the sum of
+run-wise mean squared errors. The fit uses shaft power, so the inferred
+conductance can also reflect discrepancies unrelated to heat transfer.
+
+\subsection{Energetic Feasibility Assessment}
+
+Subtracting the two rates in Eq.~\eqref{eq:turbine_thermal_heat_flows}
+gives \(H(T_m-T_{m,\mathrm{eq}})\) for the reference rate minus the
+actual rate. Equation~\eqref{eq:turbine_thermal_metal_balance} gives
+\(C_{\mathrm{th}}\,\mathrm dT_m/\mathrm dt
+=(H+K)(T_{m,\mathrm{eq}}-T_m)\). Combining these expressions yields
+\begin{equation}
+ P_{\mathrm{corr}}-P_{\mathrm{orig}}
+ =-\beta\frac{H}{H+K}C_{\mathrm{th}}\frac{\mathrm dT_m}{\mathrm dt}.
+ \label{eq:turbine_thermal_storage_dependency}
+\end{equation}
+Only heating can reduce the predicted power. For a single run, the
+energy reduction required to remove positive power errors between
+the first and last evaluated times \(t_1\) and \(t_2\) is
+\begin{equation}
+ E_{\mathrm{req}}=\int_{t_1}^{t_2}
+ \max\!\left(P_{\mathrm{orig}}-P_{\mathrm{exp}},0\right)\,\mathrm dt .
+ \label{eq:turbine_thermal_required_energy}
+\end{equation}
+Since \(0\leq H/(H+K)\leq1\), omitting this factor bounds the attainable
+reduction from above for the calculated metal temperature history,
+\begin{equation}
+ E_{\mathrm{storage}}=\beta\int_{t_1}^{t_2}
+ \max\!\left(C_{\mathrm{th}}\frac{\mathrm dT_m}{\mathrm dt},0\right)
+ \,\mathrm dt .
+ \label{eq:turbine_thermal_storage_energy}
+\end{equation}
+The positive part counts each heating interval separately. Subsequent
+cooling does not reduce the accumulated heating energy. Both integrals
+are evaluated using the trapezoidal rule on the same time grid.
+Their common normalisation cancels in the dimensionless energy ratio
+\begin{equation}
+ R_E=\frac{E_{\mathrm{req}}}{E_{\mathrm{storage}}},
+ \qquad E_{\mathrm{storage}}>0 .
+ \label{eq:turbine_thermal_energy_ratio}
+\end{equation}
+A ratio above unity rules out complete compensation for the calculated
+thermal history. The reporting routine allows a relative tolerance of
+\(2\,\%\) when flagging an exceedance. A ratio at or below unity is
+only a necessary condition because the available reduction must also
+coincide in time with the overprediction. If the bound vanishes, any
+positive demand is infeasible. If both energies vanish, the ratio is
+undefined.
+
+
+During early start-up, the small modelled temperature difference
+\(T_f-T_m\) limits heat absorption precisely when the turbine power
+overprediction is most pronounced. The calculated power reduction
+therefore follows a different time history from the required reduction.
+Across both turbines and all eight runs, the required energy exceeds
+the modelled storage budget by a factor of \(2.38\) to \(12.64\)
+(Table~\ref{tab:turbine_thermal_assessment}).
+
+For each turbine and run, the normalised root mean square error (NRMSE)
+is the root mean square power error divided by \(P_{\mathrm{ref}}\),
+the median absolute experimental power in the late reference window
+for the calibration runs. For the holdout run, both turbines use the
+95th percentile of absolute experimental power over the display window
+as the fallback reference.
+The relative RMSE reduction \(\delta\) is calculated from unrounded
+errors as \(100(1-\mathrm{RMSE}_{\mathrm{corr}}/
+\mathrm{RMSE}_{\mathrm{orig}})\) in percent. The mean reduction over
+the seven calibration runs is \(7.2\,\%\) for the OTP and \(4.6\,\%\)
+for the FTP. On the holdout run, the OTP error decreases by
+\(5.5\,\%\), while the FTP error increases by \(1.3\,\%\).
+
+\begin{table}[htbp]
+ \centering
+ \caption{Normalised turbine power errors before and after the thermal
+ correction, relative RMSE reduction and energy ratio by run.
+ The asterisk marks the holdout run.}
+ \label{tab:turbine_thermal_assessment}
+ \small
+ \setlength{\tabcolsep}{3.5pt}
+ \begin{tabular}{@{}lrrrrrrrr@{}}
+ \toprule
+ & \multicolumn{4}{c}{OTP} & \multicolumn{4}{c}{FTP} \\
+ \cmidrule(lr){2-5}\cmidrule(lr){6-9}
+ & \multicolumn{2}{c}{NRMSE} & & &
+   \multicolumn{2}{c}{NRMSE} & & \\
+ Run & Orig. & Corr. & \(\delta\) [\%] & \(R_E\)
+     & Orig. & Corr. & \(\delta\) [\%] & \(R_E\) \\
+ \midrule
+25-03run5 & 0.050 & 0.044 & \(+10.3\) & 4.43 & 0.057 & 0.053 & \(+6.6\) & 7.20 \\
+25-04run3 & 0.039 & 0.037 & \(+6.5\) & 3.03 & 0.048 & 0.047 & \(+3.2\) & 4.44 \\
+25-04run4 & 0.033 & 0.033 & \(+1.0\) & 2.38 & 0.046 & 0.045 & \(+3.9\) & 4.83 \\
+25-04run8 & 0.040 & 0.035 & \(+10.4\) & 3.92 & 0.037 & 0.036 & \(+3.3\) & 3.84 \\
+25-04run14 & 0.139 & 0.129 & \(+7.2\) & 7.76 & 0.147 & 0.140 & \(+4.8\) & 12.64 \\
+25-04run16 & 0.105 & 0.097 & \(+7.8\) & 5.44 & 0.106 & 0.101 & \(+5.0\) & 7.67 \\
+25-04run17 & 0.041 & 0.038 & \(+7.5\) & 3.01 & 0.045 & 0.043 & \(+5.6\) & 4.42 \\
+25-04run20\(^{*}\) & 0.079 & 0.075 & \(+5.5\) & 10.69 & 0.043 & 0.044 & \(-1.3\) & 5.72 \\
+ \bottomrule
+ \end{tabular}
+\end{table}
+
+For Figure~\ref{fig:turbine_thermal_assessment}, the required and
+calculated reductions are the positive parts of
+\(P_{\mathrm{orig}}-P_{\mathrm{exp}}\) and
+\(P_{\mathrm{orig}}-P_{\mathrm{corr}}\), respectively.
+Both are divided by \(P_{\mathrm{ref}}\). For a display window
+\([a,b]\), normalised time is \((t-a)/(b-a)\). All three cumulative
+energies start at zero at \(t_1\), use the same evaluation interval
+\([t_1,t_2]\) as the power errors and are divided by
+\(P_{\mathrm{ref}}(b-a)\).
+
+\begin{figure}[htbp]
+ \centering
+ % TODO: Replace the four boxes with the combined plot generated by
+ % lumen_thermal_report(1).py. Use the report windows and evaluation masks.
+ % Preserve the holdout reference (95th percentile of absolute power).
+ % Integrate positive reductions and the storage bound on each native
+ % time grid before resampling. Use the common evaluated time range
+ % without extrapolation. Plot equal-weight means and min--max bands
+ % across all eight runs (including the holdout) for each turbine.
+ \newcommand{\thermalpanel}[2]{%
+   \fbox{\parbox[c][0.125\textheight][c]{0.45\linewidth}{%
+     \centering\small\textbf{#1}\par\smallskip #2}}}
+ \thermalpanel{(a) OTP}{Required and calculated\\power reduction}\hfill
+ \thermalpanel{(b) FTP}{Required and calculated\\power reduction}
+ \par\medskip
+ \thermalpanel{(c) OTP}{Cumulative required and calculated correction
+ energy and thermal storage budget}\hfill
+ \thermalpanel{(d) FTP}{Cumulative required and calculated correction
+ energy and thermal storage budget}
+ \caption{Normalised thermal assessment of the OTP (left) and FTP
+ (right) over eight start-up runs. The upper panels compare required
+ and calculated power reductions. The lower panels compare their
+ cumulative energies with the thermal storage budget. Lines denote
+ run means and shaded bands span the minimum and maximum.}
+ \label{fig:turbine_thermal_assessment}
+\end{figure}
+
+\clearpage
+\section{Post-Ramp-Up Shaft Speed Assessment}
+\label{app:post_ramp_up_assessment}
+
+Figure~\ref{fig:turbine_power_assessment_individual}
+provides a detailed comparison of the relative shaft
+speed errors of the Original Model and the Improved
+Model for the individual runs considered in
+Section~\ref{subsec:turbine_power_assessment}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]
+    {Images/Appendix/B_Supplementary_Turbine_Analyses/combined_shaft_speed_post_ramp_up_comparison_individual.pdf}
+    \caption{Relative shaft speed errors of the Original
+        Model and the Improved Model for the individual
+        runs during the post-ramp-up phase.}
+    \label{fig:turbine_power_assessment_individual}
+\end{figure}

@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "requested_destination": "G:\\Meine Ablage\\Arbeit\\Uni\\Semester\\Master\\Masterarbeit\\03 - Overleaf\\02 - Local Latex Files\\Masterarbeit DLR\\Images\\4_Sub_Model_Assessments\\4.1_Pumps",
+  "actual_destination": "G:\\Meine Ablage\\Arbeit\\Uni\\Semester\\Master\\Masterarbeit\\03 - Overleaf\\02 - Local Latex Files\\Masterarbeit DLR\\Images\\4_Sub_Model_Assessments\\4.1_Pumps",
+  "text_width_mm": 160.0,
+  "text_width_tex_pt": null,
+  "font_targets_tex_pt": {
+    "axis_labels": 12,
+    "ticks": 10,
+    "legends": 10,
+    "titles": 12,
+    "annotations": 10
+  },
+  "backend": "Matplotlib PGF / pdfLaTeX",
+  "shared_style": {
+    "file": "thesis_plot_settings.py",
+    "sha256": "9e66c527ebfa23f4cce6dc93a4172d3040b2b2a373e4916755254ee2b652ee08",
+    "rc": {
+      "lines.linewidth": 0.9,
+      "axes.linewidth": 0.6,
+      "grid.linewidth": 0.35,
+      "grid.linestyle": "--",
+      "grid.color": "k",
+      "axes.grid": true,
+      "axes.axisbelow": true,
+      "xtick.direction": "in",
+      "ytick.direction": "in",
+      "xtick.top": true,
+      "ytick.right": true,
+      "xtick.minor.visible": true,
+      "ytick.minor.visible": true,
+      "xtick.major.width": 0.6,
+      "ytick.major.width": 0.6,
+      "xtick.minor.width": 0.4,
+      "ytick.minor.width": 0.4,
+      "xtick.major.size": 3.0,
+      "ytick.major.size": 3.0,
+      "xtick.minor.size": 1.5,
+      "ytick.minor.size": 1.5,
+      "xtick.major.pad": 2.0,
+      "axes.labelpad": 3.0,
+      "legend.frameon": true,
+      "legend.fancybox": true,
+      "legend.edgecolor": "k",
+      "figure.autolayout": false,
+      "figure.constrained_layout.use": false,
+      "axes.formatter.limits": [
+        -12,
+        12
+      ]
+    },
+    "mean_width_pt": 0.85,
+    "comparison_legend": {
+      "loc": "best",
+      "ncol": 2
+    },
+    "error_legend": {
+      "loc": "best",
+      "ncol": 1
+    },
+    "smart_legend": {
+      "enabled": true,
+      "grid_step": 0.08,
+      "refinement_step": 0.025,
+      "max_overlap_fraction": 0.05,
+      "safety_margin_pt": 2.0,
+      "axes_gap_pt": 4.0,
+      "compact_axes_gap_pt": 3.0,
+      "split": true,
+      "allow_outside": false,
+      "warn_if_unresolved": true
+    }
+  },
+  "physical_time_limit_s": 35.0,
+  "time_window_s": [
+    null,
+    null
+  ],
+  "figures": [
+    {
+      "plot_id": "oxidizer_pump_outlet_pressure",
+      "dataset": "normalized",
+      "width_fraction": 0.48,
+      "alignment_group": "pump_pressure_normalized",
+      "relative_error_limits": [
+        -20,
+        10
+      ],
+      "pump": "oxidizer",
+      "filename": "oxidizer_pump_outlet_pressure_normalized__w48pct_76p8mm.pdf",
+      "intended_width_mm": 76.8,
+      "intended_height_mm": 95.8,
+      "axes_rectangles_mm": [
+        [
+          17.6,
+          44.0,
+          55.99999999999999,
+          48.3
+        ],
+        [
+          17.6,
+          13.0,
+          55.99999999999999,
+          21.0
+        ]
+      ],
+      "panels": [
+        "comparison",
+        "relative_error"
+      ],
+      "text_width_mm": 160.0,
+      "status": "verified",
+      "path": "G:\\Meine Ablage\\Arbeit\\Uni\\Semester\\Master\\Masterarbeit\\03 - Overleaf\\02 - Local Latex Files\\Masterarbeit DLR\\Images\\4_Sub_Model_Assessments\\4.1_Pumps\\oxidizer_pump_outlet_pressure_normalized__w48pct_76p8mm.pdf",
+      "selected_run_numbers": [
+        4,
+        6
+      ],
+      "selected_run_aliases": [
+        "Run4",
+        "Run6"
+      ],
+      "error_definition": "100 * (simulated - measured) / abs(measured)",
+      "error_band": "pointwise all-valid-run min/max; signed arithmetic mean; existing interpolation without extrapolation",
+      "display_limits_only": true,
+      "font_targets_tex_pt": {
+        "axis_labels": 12,
+        "ticks": 10,
+        "legends": 10,
+        "titles": 12,
+        "annotations": 10
+      },
+      "all_available_run_aliases": [
+        "Run1",
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ],
+      "missing_focus_runs": [],
+      "relative_error_envelope_range_percent": [
+        -58.54294600845359,
+        66.94385296424969
+      ],
+      "error_envelope_clipped_in_display": true,
+      "verified": true,
+      "sha256": "d7990a31da61059b1e279c0610648ba74f625eedffa314d8b79895756376e7bf",
+      "native_pdf_points": [
+        217.701,
+        271.559
+      ],
+      "native_pdf_mm": [
+        76.80007499999999,
+        95.79998055555556
+      ],
+      "pages": 1,
+      "fonts": [
+        {
+          "name": "LMRoman10-Regular",
+          "embedded": true,
+          "type": "Type 1"
+        },
+        {
+          "name": "LMMathItalic10-Regular",
+          "embedded": true,
+          "type": "Type 1"
+        },
+        {
+          "name": "LMRoman12-Regular",
+          "embedded": true,
+          "type": "Type 1"
+        },
+        {
+          "name": "LMRoman10-Regular",
+          "embedded": true,
+          "type": "Type 1"
+        },
+        {
+          "name": "LMMathSymbols10-Regular",
+          "embedded": true,
+          "type": "Type 1"
+        }
+      ],
+      "layout_verified": true,
+      "legend_layout": {
+        "mode": "interpanel_error",
+        "panels": [
+          {
+            "panel": 0,
+            "labels": [
+              "Measured",
+              "Simulated",
+              "Run4",
+              "Run6"
+            ],
+            "columns": 1,
+            "outside_axes": false
+          },
+          {
+            "panel": 1,
+            "labels": [
+              "Error band",
+              "Mean error"
+            ],
+            "columns": 1,
+            "outside_axes": false
+          }
+        ],
+        "outside_fallback": false,
+        "unresolved_overlap": "not independently quantified; shared Smart Legend scoring used"
+      },
+      "actual_axes_rectangles_mm": [
+        [
+          17.6,
+          44.0,
+          55.999999999999986,
+          48.3
+        ],
+        [
+          17.6,
+          13.0,
+          55.999999999999986,
+          21.0
+        ]
+      ],
+      "verification": "Embedded LM fonts, native PDF dimensions, fixed axes geometry, axis text and all inside legend bounding boxes checked"
+    },
+    {
+      "plot_id": "fuel_pump_outlet_pressure",
+      "dataset": "normalized",
+      "width_fraction": 0.48,
+      "alignment_group": "pump_pressure_normalized",
+      "relative_error_limits": [
+        -20,
+        10
+      ],
+      "pump": "fuel",
+      "filename": "fuel_pump_outlet_pressure_normalized__w48pct_76p8mm.pdf",
+      "intended_width_mm": 76.8,
+      "intended_height_mm": 95.8,
+      "axes_rectangles_mm": [
+        [
+          17.6,
+          44.0,
+          55.99999999999999,
+          48.3
+        ],
+        [
+          17.6,
+          13.0,
+          55.99999999999999,
+          21.0
+        ]
+      ],
+      "panels": [
+        "comparison",
+        "relative_error"
+      ],
+      "text_width_mm": 160.0,
+      "status": "verified",
+      "path": "G:\\Meine Ablage\\Arbeit\\Uni\\Semester\\Master\\Masterarbeit\\03 - Overleaf\\02 - Local Latex Files\\Masterarbeit DLR\\Images\\4_Sub_Model_Assessments\\4.1_Pumps\\fuel_pump_outlet_pressure_normalized__w48pct_76p8mm.pdf",
+      "selected_run_numbers": [
+        4,
+        6
+      ],
+      "selected_run_aliases": [
+        "Run4",
+        "Run6"
+      ],
+      "error_definition": "100 * (simulated - measured) / abs(measured)",
+      "error_band": "pointwise all-valid-run min/max; signed arithmetic mean; existing interpolation without extrapolation",
+      "display_limits_only": true,
+      "font_targets_tex_pt": {
+        "axis_labels": 12,
+        "ticks": 10,
+        "legends": 10,
+        "titles": 12,
+        "annotations": 10
+      },
+      "all_available_run_aliases": [
+        "Run1",
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ],
+      "missing_focus_runs": [],
+      "relative_error_envelope_range_percent": [
+        -23.891369047619037,
+        18.529066845367744
+      ],
+      "error_envelope_clipped_in_display": true,
+      "verified": true,
+      "sha256": "c59c96a8a0d8d63d378d988e985750984ca106aeb6015e33d3e134372e23fcca",
+      "native_pdf_points": [
+        217.701,
+        271.559
+      ],
+      "native_pdf_mm": [
+        76.80007499999999,
+        95.79998055555556
+      ],
+      "pages": 1,
+      "fonts": [
+        {
+          "name": "LMRoman10-Regular",
+          "embedded": true,
+          "type": "Type 1"
+        },
+        {
+          "name": "LMMathItalic10-Regular",
+          "embedded": true,
+          "type": "Type 1"
+        },
+        {
+          "name": "LMRoman12-Regular",
+          "embedded": true,
+          "type": "Type 1"
+        },
+        {
+          "name": "LMRoman10-Regular",
+          "embedded": true,
+          "type": "Type 1"
+        },
+        {
+          "name": "LMMathSymbols10-Regular",
+          "embedded": true,
+          "type": "Type 1"
+        }
+      ],
+      "layout_verified": true,
+      "legend_layout": {
+        "mode": "interpanel_error",
+        "panels": [
+          {
+            "panel": 0,
+            "labels": [
+              "Measured",
+              "Simulated",
+              "Run4",
+              "Run6"
+            ],
+            "columns": 1,
+            "outside_axes": false
+          },
+          {
+            "panel": 1,
+            "labels": [
+              "Error band",
+              "Mean error"
+            ],
+            "columns": 1,
+            "outside_axes": false
+          }
+        ],
+        "outside_fallback": false,
+        "unresolved_overlap": "not independently quantified; shared Smart Legend scoring used"
+      },
+      "actual_axes_rectangles_mm": [
+        [
+          17.6,
+          44.0,
+          55.999999999999986,
+          48.3
+        ],
+        [
+          17.6,
+          13.0,
+          55.999999999999986,
+          21.0
+        ]
+      ],
+      "verification": "Embedded LM fonts, native PDF dimensions, fixed axes geometry, axis text and all inside legend bounding boxes checked"
+    }
+  ],
+  "stale": [
+    {
+      "dataset": "original",
+      "sha256": "f7160c21ff56d60590981f10bf8eca41bd910e0063d1fc0980a480938c5bf8eb",
+      "archived_to": "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\1 - Pumps\\output\\retired_thesis_exports\\f7160c21ff56d605\\fuel_pump_outlet_pressure_original__w48pct_76p8mm.pdf",
+      "filename": "fuel_pump_outlet_pressure_original__w48pct_76p8mm.pdf",
+      "reason": "No longer selected; original PDF not present in thesis directory"
+    },
+    {
+      "dataset": "original",
+      "sha256": "3484e8ce715ca09ad3b4dc96572cb7603df3379a4bb21f20ae9d2850fe95d4e2",
+      "archived_to": "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\1 - Pumps\\output\\retired_thesis_exports\\3484e8ce715ca09a\\oxidizer_pump_outlet_pressure_original__w48pct_76p8mm.pdf",
+      "filename": "oxidizer_pump_outlet_pressure_original__w48pct_76p8mm.pdf",
+      "reason": "No longer selected; original PDF not present in thesis directory"
+    }
+  ]
+}

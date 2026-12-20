@@ -1,11 +1,46 @@
-\section{Sub Model Data summarization}
+\section{Summary of Submodel Assessment}
 
+The subsystem assessments distinguish discrepancies in the coupled
+turbopump response from those associated with the thermal behaviour
+of the cooling channels and piping. Table~\ref{tab:submodel_assessment_summary}
+summarises the findings that guide the subsequent model development.
 
-The oxidizer pump compares really well with the experimental data. The fuel pump on the other hand seems to be off with the mass flow. When looking at the combined turbines and pumps, the 
+\begin{table}[htbp]
+    \centering
+    \caption{Summary of the submodel assessments and subsequent investigations.}
+    \label{tab:submodel_assessment_summary}
+    \small
+    \begin{tabular}{@{}p{0.20\linewidth}p{0.53\linewidth}p{0.20\linewidth}@{}}
+        \hline
+        Subsystem & Principal finding and relevant phase & Follow-up \\
+        \hline
+        \raggedright Pumps & Initial outlet pressure residuals decrease during start-up;
+        subsequent agreement under prescribed boundary conditions supports
+        retaining the pump submodels. & No adjustment prioritised. \\[0.5em]
+        \raggedright Turbopumps during ramp-up & Shaft speeds and pump outlet pressures
+        are overpredicted during the initial acceleration. &
+        Section~\ref{sec:ramp_up} \\[0.5em]
+        \raggedright Turbopumps after ramp-up & Transient shaft speed and outlet pressure
+        discrepancies persist; simulated turbine powers exceed the
+        reference powers inferred using the pump submodels. &
+        Section~\ref{sec:turbine_power_overprediction} \\[0.5em]
+        \raggedright Chamber cooling channels & Outlet temperature deviations during
+        early start-up motivate investigation of the initial thermal
+        conditions. &
+        Section~\ref{sec:cooling_channel_temperature_correction} \\[0.5em]
+        \raggedright Turbine inlet piping & The transient temperature evolution requires
+        further assessment; the piping assessment in this chapter remains
+        incomplete. &
+        Section~\ref{sec:piping_thermal_inertia} \\
+        \hline
+    \end{tabular}
+\end{table}
 
- 
- 
-- Oxidizer Pump Outlet Pressure Overshoot [2, 14] sec.
-- Fuel Pump Outlet Pressure Overshoot [1, 19] sec.
-- 
-TABLE WITH ALL OFF NOMINAL BEHAVIOR to finally summarize
+The following chapter therefore prioritises the turbopump response during
+ramp-up and post-ramp-up, followed by the initial thermal state of the
+chamber cooling channels and the thermal response of the turbine inlet
+piping. These discrepancies do not uniquely identify their physical
+causes: the turbine reference powers depend on the pump submodels,
+and uncertainties in boundary conditions and individual measurements
+remain relevant. Proposed mechanisms and model adjustments are therefore
+examined separately from the observed residuals.

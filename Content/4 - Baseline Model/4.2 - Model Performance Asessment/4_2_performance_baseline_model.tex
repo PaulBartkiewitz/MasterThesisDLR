@@ -1,4 +1,4 @@
-\section{Assessment of the Baseline Model}
+\section{Baseline Model Performance}
 
 To assess the predictive capabilities of the baseline model during start-up,
 simulation results are systematically compared with experimental data from
@@ -9,13 +9,9 @@ The most significant deviations are identified and subsequently investigated
 at subsystem level to determine their potential origins.
 
 
-The anlysis displays the
-experimental and simulated values of Runs 4 and 6, since they represent both a lower thurst level and a higher one as well, more data is shown in the appedix. The corresponding
-error bands represent the minimum and maximum deviations across all 8
-investigated runs, while the central lines indicate the arithmetic mean
-of the deviations. Throughout the analysis, the normalized absolute error between the simulated values
+The baseline assessment comprises eight investigated runs. Runs 4 and 6 span lower and higher thrust levels, and additional comparisons are provided in the appendix. The normalised absolute error and the relative error between the simulated values
 $x_{\mathrm{sim}}$ and the experimentally measured values
-$x_{\mathrm{exp}}$ is calculated as
+$x_{\mathrm{exp}}$ are calculated as
 
 \noindent
 \begin{minipage}{0.47\textwidth}
@@ -26,7 +22,7 @@ $x_{\mathrm{exp}}$ is calculated as
 		\label{eq:absolute_normalized_model_error}
 	\end{equation}
 \end{minipage}%
-\hfill
+\hfill%
 \begin{minipage}{0.47\textwidth}
 	\begin{equation}
 		\varepsilon_{\mathrm{rel}}(t)
@@ -38,10 +34,7 @@ $x_{\mathrm{exp}}$ is calculated as
 
 Relative errors are omitted for zero and near-zero experimental values
 to avoid misleading deviations resulting from division by small
-denominators. The shaded
-error bands represent the minimum and maximum deviations
-across all investigated runs, while the central lines
-indicate the corresponding mean deviations.
+denominators.
 
 
 % ================================================================
@@ -55,17 +48,19 @@ indicate the corresponding mean deviations.
 	\centering
 	
 	% First row: chamber pressure
-	\includegraphics[width=0.72\textwidth]
-	{Images/4_EcoSim Model/4_2/chamber_pressure.pdf}
+	\includegraphics[width=0.75\textwidth]
+	{Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/chamber_pressure__w075pct_120mm.pdf}
 	
 	\par\vspace{0.3cm}
 	
 	% Second row: turbopump shaft speeds
-	\includegraphics[width=0.47\textwidth]
-	{Images/4_EcoSim Model/4_2/fuel_shaft_speed.pdf}
-	\hfill
-	\includegraphics[width=0.47\textwidth]
-	{Images/4_EcoSim Model/4_2/oxidizer_shaft_speed.pdf}
+\makebox[\textwidth][s]{%
+	\includegraphics[width=0.48\textwidth]
+	{Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/fuel_shaft_speed__w048pct_76p8mm.pdf}%
+	\hfill%
+	\includegraphics[width=0.48\textwidth]
+	{Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/oxidizer_shaft_speed__w048pct_76p8mm.pdf}%
+}
 	
 	\caption{Comparison of normalized chamber pressure and
 		turbopump shaft speeds between experimental measurements
@@ -93,25 +88,25 @@ transient operation.
 	\centering
 	
 	\subfigure[Oxidizer pump outlet pressure]{%
-		\begin{minipage}[t]{0.47\textwidth}
+		\begin{minipage}[t]{0.48\textwidth}
 			\centering
 			\includegraphics[width=\linewidth]
-			{Images/4_EcoSim Model/4_2/oxidizer_pump_outlet_pressure.pdf}
+			{Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/oxidizer_pump_outlet_pressure__w048pct_76p8mm.pdf}
 			\label{fig:validation_oxidizer_pump_pressure}
 		\end{minipage}
 	}
-	\hfill
+	\hfill%
 	\subfigure[Fuel pump outlet pressure]{%
-		\begin{minipage}[t]{0.47\textwidth}
+		\begin{minipage}[t]{0.48\textwidth}
 			\centering
 			\includegraphics[width=\linewidth]
-			{Images/4_EcoSim Model/4_2/fuel_pump_outlet_pressure.pdf}
+			{Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/fuel_pump_outlet_pressure__w048pct_76p8mm.pdf}
 			\label{fig:validation_fuel_pump_pressure}
 		\end{minipage}
 	}
 	
 	\caption{Comparison of oxidizer and fuel pump outlet
-		pressures for all investigated runs, including the
+		pressures for Runs 4 and 6, including the
 		corresponding deviations between simulation and
 		experiment.}
 	\label{fig:validation_pump_outlet_pressures}
@@ -137,19 +132,19 @@ and experimental values during the start-up transient.
 	\centering
 	
 	\subfigure[Chamber cooling channel outlet]{%
-		\begin{minipage}[t]{0.47\textwidth}
+		\begin{minipage}[t]{0.48\textwidth}
 			\centering
 			\includegraphics[width=\linewidth]
-			{Images/4_EcoSim Model/4_2/chamber_cooling_outlet_temperature.pdf}
+			{Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/chamber_cooling_outlet_temperature__w048pct_76p8mm.pdf}
 			\label{fig:validation_chamber_cooling_temperature}
 		\end{minipage}
 	}
-	\hfill
+	\hfill%
 	\subfigure[Nozzle cooling channel outlet]{%
-		\begin{minipage}[t]{0.47\textwidth}
+		\begin{minipage}[t]{0.48\textwidth}
 			\centering
 			\includegraphics[width=\linewidth]
-			{Images/4_EcoSim Model/4_2/nozzle_cooling_outlet_temperature.pdf}
+			{Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/nozzle_cooling_outlet_temperature__w048pct_76p8mm.pdf}
 			\label{fig:validation_nozzle_cooling_temperature}
 		\end{minipage}
 	}
@@ -184,73 +179,13 @@ values.
 
 \begin{figure}[H]
 	\centering
-	
-	% First row
-	\subfigure[Mass flow rate MOV]{%
-		\begin{minipage}[t]{0.47\textwidth}
-			\centering
-			\includegraphics[width=\linewidth]
-			{Images/4_EcoSim Model/4_2/mass_flow_1.pdf}
-			\label{fig:validation_massflow_1}
-		\end{minipage}
-	}
-	\hfill
-	\subfigure[Mass flow rate MFV]{%
-		\begin{minipage}[t]{0.47\textwidth}
-			\centering
-			\includegraphics[width=\linewidth]
-			{Images/4_EcoSim Model/4_2/mass_flow_2.pdf}
-			\label{fig:validation_massflow_2}
-		\end{minipage}
-	}
-	
-	\par\vspace{0.5cm}
-	
-	% Second row
-	\subfigure[Mass flow rate RAV]{%
-		\begin{minipage}[t]{0.47\textwidth}
-			\centering
-			\includegraphics[width=\linewidth]
-			{Images/4_EcoSim Model/4_2/mass_flow_3.pdf}
-			\label{fig:validation_massflow_3}
-		\end{minipage}
-	}
-	\hfill
-	\subfigure[Mass flow rate FCV]{%
-		\begin{minipage}[t]{0.47\textwidth}
-			\centering
-			\includegraphics[width=\linewidth]
-			{Images/4_EcoSim Model/4_2/mass_flow_4.pdf}
-			\label{fig:validation_massflow_4}
-		\end{minipage}
-	}
-	
-	\par\vspace{0.5cm}
-	
-	% Third row
-	\subfigure[Mass flow rate TFV]{%
-		\begin{minipage}[t]{0.47\textwidth}
-			\centering
-			\includegraphics[width=\linewidth]
-			{Images/4_EcoSim Model/4_2/mass_flow_5.pdf}
-			\label{fig:validation_massflow_5}
-		\end{minipage}
-	}
-	\hfill
-	\subfigure[Mass flow rate TOV]{%
-		\begin{minipage}[t]{0.47\textwidth}
-			\centering
-			\includegraphics[width=\linewidth]
-			{Images/4_EcoSim Model/4_2/mass_flow_6.pdf}
-			\label{fig:validation_massflow_6}
-		\end{minipage}
-	}
-	
-	\caption{Comparison of mass flow rates between simulation
-		and experimental measurements, including the
-		corresponding deviations.}
-	\label{fig:validation_massflow_overview}
+	\includegraphics[width=\textwidth]{Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/mass_flows_combined_relative_error__w100pct_160mm.pdf}
+	\caption{Relative errors in the simulated mass flow rates at the six valves during start-up. Shaded bands indicate the minimum and maximum errors across all investigated runs; lines indicate the mean errors.}
+	\label{fig:validation_massflow_relative_errors}
 \end{figure}
+
+Figure~\ref{fig:validation_massflow_overview} in Appendix~\ref{app:mass_flow_comparison}
+shows the measured and simulated mass flow rates alongside the relative errors.
 
 
 The mass flow deviations exhibit similar trends at all investigated

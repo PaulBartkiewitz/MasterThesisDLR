@@ -5,26 +5,21 @@
 Control theory provides mathematical methods for describing, analysing, and predicting the dynamic behaviour of physical systems. Besides the design of feedback controllers, these methods are widely applied to system identification, where mathematical model structures and their parameters are determined from observed input-output relationships. System identification is particularly relevant for complex thermofluid systems, in which transient processes cannot always be adequately represented by stationary correlations or simplified physical models \cite{Ljung1999,Ljung2002}.
 
 A dynamic system can be described using a transfer function relating an input signal to an output signal in the Laplace domain:
-
 \begin{equation}
     G(s) = \frac{Y(s)}{U(s)},
     \label{eq:transfer_function}
 \end{equation}
-
 where $U(s)$ and $Y(s)$ represent the Laplace transforms of the input and output signals, respectively, and $s$ denotes the complex frequency variable. For linear time-invariant systems under zero initial conditions, transfer functions provide a compact representation of the dynamic response, including characteristic time constants and damping behaviour.
 
 \paragraph{First-Order Lag Elements (PT1)}
 
 First-order lag elements, commonly referred to as PT1 elements, represent one of the simplest dynamic model structures. Their transfer function is given by
-
 \begin{equation}
     G_{\mathrm{PT1}}(s) =
     \frac{K}{\tau s + 1},
     \label{eq:pt1_transfer_function}
 \end{equation}
-
 where $K$ denotes the stationary gain and $\tau$ represents the characteristic time constant. The corresponding differential equation is
-
 \begin{equation}
     \tau \frac{\mathrm{d}y(t)}{\mathrm{d}t}
     + y(t) = K u(t).
@@ -32,7 +27,6 @@ where $K$ denotes the stationary gain and $\tau$ represents the characteristic t
 \end{equation}
 
 For a constant input step and zero initial output, the response follows an exponential function:
-
 \begin{equation}
     y(t) = K u_0
     \left(1-e^{-t/\tau}\right).
@@ -44,7 +38,6 @@ After one time constant, approximately $63.2\,\%$ of the total response has been
 \paragraph{Second-Order Lag Elements (PT2)}
 
 Second-order lag elements extend the first-order representation by introducing an additional dynamic order. Their general transfer function can be expressed as
-
 \begin{equation}
     G_{\mathrm{PT2}}(s) =
     \frac{K}{
@@ -52,11 +45,9 @@ Second-order lag elements extend the first-order representation by introducing a
     },
     \label{eq:pt2_transfer_function}
 \end{equation}
-
 where $\zeta$ represents the damping ratio. Depending on the damping, second-order systems can exhibit oscillatory ($0<\zeta<1$), critically damped ($\zeta=1$), or overdamped ($\zeta>1$) behaviour.
 
 For non-oscillatory transient processes, a PT2 element can alternatively be represented by two first-order lag elements connected in series:
-
 \begin{equation}
     G_{\mathrm{PT2}}(s) =
     \frac{K}{
@@ -64,7 +55,6 @@ For non-oscillatory transient processes, a PT2 element can alternatively be repr
     },
     \label{eq:pt2_cascade}
 \end{equation}
-
 where $\tau_1$ and $\tau_2$ denote the time constants of the individual stages. The corresponding differential equations are
 
 \begin{align}
@@ -82,7 +72,6 @@ This formulation permits two distinct characteristic time scales and consequentl
 The unknown parameters of dynamic models can be estimated by minimizing the deviations between model predictions and experimental measurements. A widely established approach is nonlinear least-squares estimation \cite{Ljung1999,Ljung2002}.
 
 For a parameter vector $\boldsymbol{\theta}$, the optimization problem is formulated as
-
 \begin{equation}
     \boldsymbol{\theta}_{\mathrm{opt}}
     =

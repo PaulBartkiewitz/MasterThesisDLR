@@ -1,0 +1,450 @@
+{
+  "destination": "G:\\Meine Ablage\\Arbeit\\Uni\\Semester\\Master\\Masterarbeit\\03 - Overleaf\\02 - Local Latex Files\\Masterarbeit DLR\\Images\\4_Sub_Model_Assessments\\4.2_Spin_Start",
+  "dataset": "normalized",
+  "model": "Original Model",
+  "text_width_mm": 160.0,
+  "provisional": true,
+  "shared_settings_sha256": "9e66c527ebfa23f4cce6dc93a4172d3040b2b2a373e4916755254ee2b652ee08",
+  "sheet_hashes": {
+    "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\2 - Turbine Spin Start\\SAR-style.mplstyle": "28c0b00b389798d3a9488af0f36a2a0cba890e7a3d46e4b7c374ebe5c51b2ed0",
+    "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\2 - Turbine Spin Start\\LUMEN-thesis-override.mplstyle": "7c8226fd41de01cdc6a8b93ad2fe8a08a070cf69a64f263067dda88f4d60908d"
+  },
+  "fonts_tex_pt": {
+    "axes": 12,
+    "ticks": 10,
+    "legend": 10
+  },
+  "figures": [
+    {
+      "native_mm": [
+        159.9998914082845,
+        95.79997719658746
+      ],
+      "fonts": [
+        "LMMathItalic10-Regular",
+        "LMRoman10-Regular",
+        "LMRoman12-Regular",
+        "LMRoman7-Regular"
+      ],
+      "plot_id": "methane_mass_flow",
+      "filename": "n2_methane_mass_flow__w100pct_160mm.pdf",
+      "path": "G:\\Meine Ablage\\Arbeit\\Uni\\Semester\\Master\\Masterarbeit\\03 - Overleaf\\02 - Local Latex Files\\Masterarbeit DLR\\Images\\4_Sub_Model_Assessments\\4.2_Spin_Start\\n2_methane_mass_flow__w100pct_160mm.pdf",
+      "width_fraction": 1.0,
+      "intended_width_mm": 160.0,
+      "intended_height_mm": 95.8,
+      "alignment_group": "supply",
+      "axes_fraction": [
+        [
+          0.11000000000000001,
+          0.4592901878914405,
+          0.8700000000000001,
+          0.5041753653444676
+        ],
+        [
+          0.11000000000000001,
+          0.13569937369519833,
+          0.8700000000000001,
+          0.21920668058455114
+        ]
+      ],
+      "shared_settings_sha256": "9e66c527ebfa23f4cce6dc93a4172d3040b2b2a373e4916755254ee2b652ee08",
+      "sheet_hashes": {
+        "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\2 - Turbine Spin Start\\SAR-style.mplstyle": "28c0b00b389798d3a9488af0f36a2a0cba890e7a3d46e4b7c374ebe5c51b2ed0",
+        "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\2 - Turbine Spin Start\\LUMEN-thesis-override.mplstyle": "7c8226fd41de01cdc6a8b93ad2fe8a08a070cf69a64f263067dda88f4d60908d"
+      },
+      "panels": [
+        "comparison",
+        "signed absolute error (simulation minus measurement)"
+      ],
+      "comparison_runs": [
+        "Run4",
+        "Run6",
+        "Run8-Boot-Strap"
+      ],
+      "nitrogen_runs": [
+        "Run4",
+        "Run6",
+        "Run8-Boot-Strap"
+      ],
+      "error_runs": [
+        "Run8-Boot-Strap"
+      ],
+      "error_summary": "Run8 methane error",
+      "limits": [
+        {
+          "x": [
+            -0.0024193548387096775,
+            0.050806451612903224
+          ],
+          "y": [
+            -0.06340270301567001,
+            1.3314567633290704
+          ]
+        },
+        {
+          "x": [
+            -0.0024193548387096775,
+            0.050806451612903224
+          ],
+          "y": [
+            -0.1,
+            0.4
+          ]
+        }
+      ],
+      "error_range": [
+        -0.053609572567264126,
+        0.06268664316389812
+      ],
+      "sha256": "5bac5dc74e5762d7b62e74ca60da8e0e8189d94e40e61563b6fedc358b6bb742",
+      "verified": true,
+      "clipped": false
+    },
+    {
+      "native_mm": [
+        76.80007642110189,
+        95.79997719658746
+      ],
+      "fonts": [
+        "LMMathItalic10-Regular",
+        "LMRoman10-Regular",
+        "LMRoman12-Regular"
+      ],
+      "plot_id": "oxidizer_shaft_speed",
+      "filename": "oxidizer_shaft_speed__w048pct_76p8mm.pdf",
+      "path": "G:\\Meine Ablage\\Arbeit\\Uni\\Semester\\Master\\Masterarbeit\\03 - Overleaf\\02 - Local Latex Files\\Masterarbeit DLR\\Images\\4_Sub_Model_Assessments\\4.2_Spin_Start\\oxidizer_shaft_speed__w048pct_76p8mm.pdf",
+      "width_fraction": 0.48,
+      "intended_width_mm": 76.8,
+      "intended_height_mm": 95.8,
+      "alignment_group": "speed",
+      "axes_fraction": [
+        [
+          0.22916666666666669,
+          0.4592901878914405,
+          0.7291666666666666,
+          0.5041753653444676
+        ],
+        [
+          0.22916666666666669,
+          0.13569937369519833,
+          0.7291666666666666,
+          0.21920668058455114
+        ]
+      ],
+      "shared_settings_sha256": "9e66c527ebfa23f4cce6dc93a4172d3040b2b2a373e4916755254ee2b652ee08",
+      "sheet_hashes": {
+        "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\2 - Turbine Spin Start\\SAR-style.mplstyle": "28c0b00b389798d3a9488af0f36a2a0cba890e7a3d46e4b7c374ebe5c51b2ed0",
+        "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\2 - Turbine Spin Start\\LUMEN-thesis-override.mplstyle": "7c8226fd41de01cdc6a8b93ad2fe8a08a070cf69a64f263067dda88f4d60908d"
+      },
+      "panels": [
+        "comparison",
+        "signed absolute error (simulation minus measurement)"
+      ],
+      "comparison_runs": [
+        "Run4",
+        "Run6"
+      ],
+      "nitrogen_runs": [],
+      "error_runs": [
+        "Run1",
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ],
+      "error_summary": "min-max and mean",
+      "limits": [
+        {
+          "x": [
+            -0.0024193548387096775,
+            0.050806451612903224
+          ],
+          "y": [
+            -0.05784564591181033,
+            0.816057921559938
+          ]
+        },
+        {
+          "x": [
+            -0.0024193548387096775,
+            0.050806451612903224
+          ],
+          "y": [
+            -0.1,
+            0.4
+          ]
+        }
+      ],
+      "error_range": [
+        -0.011167737646798138,
+        0.17291823620651453
+      ],
+      "sha256": "d8042f1b55733127420c550f2213d89438ac5d552ac5fa0c9d73df366ddb7f25",
+      "verified": true,
+      "clipped": false
+    },
+    {
+      "native_mm": [
+        76.80007642110189,
+        95.79997719658746
+      ],
+      "fonts": [
+        "LMMathItalic10-Regular",
+        "LMRoman10-Regular",
+        "LMRoman12-Regular"
+      ],
+      "plot_id": "fuel_shaft_speed",
+      "filename": "fuel_shaft_speed__w048pct_76p8mm.pdf",
+      "path": "G:\\Meine Ablage\\Arbeit\\Uni\\Semester\\Master\\Masterarbeit\\03 - Overleaf\\02 - Local Latex Files\\Masterarbeit DLR\\Images\\4_Sub_Model_Assessments\\4.2_Spin_Start\\fuel_shaft_speed__w048pct_76p8mm.pdf",
+      "width_fraction": 0.48,
+      "intended_width_mm": 76.8,
+      "intended_height_mm": 95.8,
+      "alignment_group": "speed",
+      "axes_fraction": [
+        [
+          0.22916666666666669,
+          0.4592901878914405,
+          0.7291666666666666,
+          0.5041753653444676
+        ],
+        [
+          0.22916666666666669,
+          0.13569937369519833,
+          0.7291666666666666,
+          0.21920668058455114
+        ]
+      ],
+      "shared_settings_sha256": "9e66c527ebfa23f4cce6dc93a4172d3040b2b2a373e4916755254ee2b652ee08",
+      "sheet_hashes": {
+        "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\2 - Turbine Spin Start\\SAR-style.mplstyle": "28c0b00b389798d3a9488af0f36a2a0cba890e7a3d46e4b7c374ebe5c51b2ed0",
+        "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\2 - Turbine Spin Start\\LUMEN-thesis-override.mplstyle": "7c8226fd41de01cdc6a8b93ad2fe8a08a070cf69a64f263067dda88f4d60908d"
+      },
+      "panels": [
+        "comparison",
+        "signed absolute error (simulation minus measurement)"
+      ],
+      "comparison_runs": [
+        "Run4",
+        "Run6"
+      ],
+      "nitrogen_runs": [],
+      "error_runs": [
+        "Run1",
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ],
+      "error_summary": "min-max and mean",
+      "limits": [
+        {
+          "x": [
+            -0.0024193548387096775,
+            0.050806451612903224
+          ],
+          "y": [
+            -0.04265775290166173,
+            0.8606024061921187
+          ]
+        },
+        {
+          "x": [
+            -0.0024193548387096775,
+            0.050806451612903224
+          ],
+          "y": [
+            -0.1,
+            0.4
+          ]
+        }
+      ],
+      "error_range": [
+        -0.006960650868531899,
+        0.34286926610425245
+      ],
+      "sha256": "25a7ab0b75e807ee57cafb91f7030fdda269d932244cf13d1f7234933d5a9d60",
+      "verified": true,
+      "clipped": false
+    },
+    {
+      "native_mm": [
+        76.80007642110189,
+        95.79997719658746
+      ],
+      "fonts": [
+        "LMMathItalic10-Regular",
+        "LMRoman10-Regular",
+        "LMRoman12-Regular"
+      ],
+      "plot_id": "oxidizer_pump_outlet_pressure",
+      "filename": "oxidizer_pump_outlet_pressure__w048pct_76p8mm.pdf",
+      "path": "G:\\Meine Ablage\\Arbeit\\Uni\\Semester\\Master\\Masterarbeit\\03 - Overleaf\\02 - Local Latex Files\\Masterarbeit DLR\\Images\\4_Sub_Model_Assessments\\4.2_Spin_Start\\oxidizer_pump_outlet_pressure__w048pct_76p8mm.pdf",
+      "width_fraction": 0.48,
+      "intended_width_mm": 76.8,
+      "intended_height_mm": 95.8,
+      "alignment_group": "pressure",
+      "axes_fraction": [
+        [
+          0.22916666666666669,
+          0.4592901878914405,
+          0.7291666666666666,
+          0.5041753653444676
+        ],
+        [
+          0.22916666666666669,
+          0.13569937369519833,
+          0.7291666666666666,
+          0.21920668058455114
+        ]
+      ],
+      "shared_settings_sha256": "9e66c527ebfa23f4cce6dc93a4172d3040b2b2a373e4916755254ee2b652ee08",
+      "sheet_hashes": {
+        "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\2 - Turbine Spin Start\\SAR-style.mplstyle": "28c0b00b389798d3a9488af0f36a2a0cba890e7a3d46e4b7c374ebe5c51b2ed0",
+        "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\2 - Turbine Spin Start\\LUMEN-thesis-override.mplstyle": "7c8226fd41de01cdc6a8b93ad2fe8a08a070cf69a64f263067dda88f4d60908d"
+      },
+      "panels": [
+        "comparison",
+        "signed absolute error (simulation minus measurement)"
+      ],
+      "comparison_runs": [
+        "Run4",
+        "Run6"
+      ],
+      "nitrogen_runs": [],
+      "error_runs": [
+        "Run1",
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ],
+      "error_summary": "min-max and mean",
+      "limits": [
+        {
+          "x": [
+            -0.0024193548387096775,
+            0.050806451612903224
+          ],
+          "y": [
+            0.028289501577009414,
+            0.6953088061901845
+          ]
+        },
+        {
+          "x": [
+            -0.0024193548387096775,
+            0.050806451612903224
+          ],
+          "y": [
+            -0.1,
+            0.4
+          ]
+        }
+      ],
+      "error_range": [
+        -0.1046522985375163,
+        0.09214650919291573
+      ],
+      "sha256": "52c7934323436e4886a84ecd498b37d9fd066ad706748fd7566bc7a575a613ea",
+      "verified": true,
+      "clipped": true
+    },
+    {
+      "native_mm": [
+        76.80007642110189,
+        95.79997719658746
+      ],
+      "fonts": [
+        "LMMathItalic10-Regular",
+        "LMRoman10-Regular",
+        "LMRoman12-Regular"
+      ],
+      "plot_id": "fuel_pump_outlet_pressure",
+      "filename": "fuel_pump_outlet_pressure__w048pct_76p8mm.pdf",
+      "path": "G:\\Meine Ablage\\Arbeit\\Uni\\Semester\\Master\\Masterarbeit\\03 - Overleaf\\02 - Local Latex Files\\Masterarbeit DLR\\Images\\4_Sub_Model_Assessments\\4.2_Spin_Start\\fuel_pump_outlet_pressure__w048pct_76p8mm.pdf",
+      "width_fraction": 0.48,
+      "intended_width_mm": 76.8,
+      "intended_height_mm": 95.8,
+      "alignment_group": "pressure",
+      "axes_fraction": [
+        [
+          0.22916666666666669,
+          0.4592901878914405,
+          0.7291666666666666,
+          0.5041753653444676
+        ],
+        [
+          0.22916666666666669,
+          0.13569937369519833,
+          0.7291666666666666,
+          0.21920668058455114
+        ]
+      ],
+      "shared_settings_sha256": "9e66c527ebfa23f4cce6dc93a4172d3040b2b2a373e4916755254ee2b652ee08",
+      "sheet_hashes": {
+        "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\2 - Turbine Spin Start\\SAR-style.mplstyle": "28c0b00b389798d3a9488af0f36a2a0cba890e7a3d46e4b7c374ebe5c51b2ed0",
+        "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\2 - Turbine Spin Start\\LUMEN-thesis-override.mplstyle": "7c8226fd41de01cdc6a8b93ad2fe8a08a070cf69a64f263067dda88f4d60908d"
+      },
+      "panels": [
+        "comparison",
+        "signed absolute error (simulation minus measurement)"
+      ],
+      "comparison_runs": [
+        "Run4",
+        "Run6"
+      ],
+      "nitrogen_runs": [],
+      "error_runs": [
+        "Run1",
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ],
+      "error_summary": "min-max and mean",
+      "limits": [
+        {
+          "x": [
+            -0.0024193548387096775,
+            0.050806451612903224
+          ],
+          "y": [
+            0.06109740030802917,
+            0.748314189753391
+          ]
+        },
+        {
+          "x": [
+            -0.0024193548387096775,
+            0.050806451612903224
+          ],
+          "y": [
+            -0.1,
+            0.4
+          ]
+        }
+      ],
+      "error_range": [
+        -0.023361971386687944,
+        0.22206861999220648
+      ],
+      "sha256": "d74c13b132822b7ac9414720f98e92f166e66ef3192fdaac58d049a5496578df",
+      "verified": true,
+      "clipped": false
+    }
+  ],
+  "rejected": {},
+  "stale": "Any PDF absent from the verified list is stale or unselected."
+}

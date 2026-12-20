@@ -1,0 +1,497 @@
+﻿[
+    {
+        "old":  "Images/1_Praeambel/combined_logo.pdf",
+        "new":  "Images/Front_Matter/combined_logo.pdf",
+        "sha256":  "D3DCDB161622893571C70B6DC365AE0F5A48C7BEAFB97DB63C96B72A6DADDC6E"
+    },
+    {
+        "old":  "Images/1_Praeambel/combined_logo.svg",
+        "new":  "Images/Front_Matter/combined_logo.svg",
+        "sha256":  "A50A38B0B282294F13AAE78CE294CF1E54A23C7583A1B38A837AF6E640B9ACFA"
+    },
+    {
+        "old":  "Images/1_Praeambel/RWTH_IST_Logo.svg",
+        "new":  "Images/Front_Matter/RWTH_IST_Logo.svg",
+        "sha256":  "2379D0FA0C8621AA3ED56CCE9CDAFC774C2C13EFD44F934F7FC463AB131D64FA"
+    },
+    {
+        "old":  "Images/1_Praeambel/Old German Logo/rwth_ist_de_rgb.eps",
+        "new":  "Images/Front_Matter/Old German Logo/rwth_ist_de_rgb.eps",
+        "sha256":  "8C2B05493859FC7DC7CA1B9C18A17CB11D31AFBF7268AF9A8E945E70EC114A3E"
+    },
+    {
+        "old":  "Images/1_Praeambel/Old German Logo/RWTH_IST_Logo.pdf",
+        "new":  "Images/Front_Matter/Old German Logo/RWTH_IST_Logo.pdf",
+        "sha256":  "74E90005748F8DD7651E974F3F1B2390A200B211D54D9BABCACC5BD9A6C4C7BF"
+    },
+    {
+        "old":  "Images/2_Hauptteil/diesel-prozess-im-ts-diagramm-neu-ca.pdf",
+        "new":  "Images/Legacy_Unassigned/diesel-prozess-im-ts-diagramm-neu-ca.pdf",
+        "sha256":  "F95EEA054E0769033EFD9433C84A8A5C94C669302E4A5D6BFF46762CFAC9983E"
+    },
+    {
+        "old":  "Images/2_Hauptteil/diesel-prozess-im-ts-diagramm-neu-ca.pdf_tex",
+        "new":  "Images/Legacy_Unassigned/diesel-prozess-im-ts-diagramm-neu-ca.pdf_tex",
+        "sha256":  "1EFEE099E8E5FC81238577F9213108F9F95798949874B4C319C3BB8E9AB6C778"
+    },
+    {
+        "old":  "Images/2_Hauptteil/diesel-prozess-im-ts-diagramm-neu-ca.png",
+        "new":  "Images/Legacy_Unassigned/diesel-prozess-im-ts-diagramm-neu-ca.png",
+        "sha256":  "49A8DED66F5762A024C72B1AB781144BBAEC31E78321B6851D6B6C70C7D2F97A"
+    },
+    {
+        "old":  "Images/2_Hauptteil/diesel-prozess-im-ts-diagramm-neu-ca.svg",
+        "new":  "Images/Legacy_Unassigned/diesel-prozess-im-ts-diagramm-neu-ca.svg",
+        "sha256":  "89ADCA9BD401D06B5BFB9181177E773604AAFFEA45AE748C5FCDB616571AB101"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_2/mass_flow_5.pdf",
+        "new":  "Images/Appendix/A.2_Mass_Flow_Comparison/mass_flow_5.pdf",
+        "sha256":  "50CE973EF8B07A1D64E0A7931DEFD6B82C873770FC2386DEE9A5A9BB3B4437D4"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_2/fuel_pump_outlet_pressure.pdf",
+        "new":  "Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/fuel_pump_outlet_pressure.pdf",
+        "sha256":  "13190946ABCC96C45D08F7513109864FE967B5FB38176BA0FB4742C4592DA275"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_2/oxidizer_shaft_speed.pdf",
+        "new":  "Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/oxidizer_shaft_speed.pdf",
+        "sha256":  "27CB4EF57E418CC6CF0EB50BCD938401FB21F8BA11C1D8A65E2582EA3B4814E0"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_2/chamber_cooling_outlet_temperature.pdf",
+        "new":  "Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/chamber_cooling_outlet_temperature.pdf",
+        "sha256":  "CA4C21A9BBB98FE06069456BC7E448F9BCE7AB0ACB55BDED24DBB3359D7F7328"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_2/fuel_shaft_speed.pdf",
+        "new":  "Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/fuel_shaft_speed.pdf",
+        "sha256":  "185125DA460E341821E7C4F1413F3BCEB1C67FE913922F2D83C9BC00E27B8365"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_2/mass_flow_3.pdf",
+        "new":  "Images/Appendix/A.2_Mass_Flow_Comparison/mass_flow_3.pdf",
+        "sha256":  "C6AA2F35DC9509F6FE7310D523577415E4E30D43AAE0F810DC9410780925759F"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_2/mass_flow_2.pdf",
+        "new":  "Images/Appendix/A.2_Mass_Flow_Comparison/mass_flow_2.pdf",
+        "sha256":  "B019DB93943357F868F69AC1DFBA40CE94D8EB92B8E76C39BDC07F6ACB0C356B"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_2/oxidizer_pump_outlet_pressure.pdf",
+        "new":  "Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/oxidizer_pump_outlet_pressure.pdf",
+        "sha256":  "8BF067E429DB30E87B7FB01D165F68D298630460D6B6C3461FD7FA52FC1066C7"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_2/nozzle_cooling_outlet_temperature.pdf",
+        "new":  "Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/nozzle_cooling_outlet_temperature.pdf",
+        "sha256":  "2F99826CFE913483173BF128C713EC4890E777DF62A084195FC9B360BF9C82A4"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_2/mass_flow_4.pdf",
+        "new":  "Images/Appendix/A.2_Mass_Flow_Comparison/mass_flow_4.pdf",
+        "sha256":  "7856ECBD8A6C056B5AC9E6238685699A5B67969C84D937C19E64E179B3175301"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_2/mass_flow_6.pdf",
+        "new":  "Images/Appendix/A.2_Mass_Flow_Comparison/mass_flow_6.pdf",
+        "sha256":  "1FA376C37ED506DF7F0BF76B291C8722E0BAC6589DDE5B755A2DAD0B11446773"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_2/mass_flow_1.pdf",
+        "new":  "Images/Appendix/A.2_Mass_Flow_Comparison/mass_flow_1.pdf",
+        "sha256":  "E3E5033A2DBD54FFCC15CEB6B5B26429E82539461D3334D7F58629FCED3789A6"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_2/chamber_pressure.pdf",
+        "new":  "Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/chamber_pressure.pdf",
+        "sha256":  "0B75DB2DC326D4978984345C023050A2DA3018293753E177975A5BE03055254C"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_2/RUN_X_Comp/LUMEN_Val_RUN_X_RPM_comp.png",
+        "new":  "Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/RUN_X_Comp/LUMEN_Val_RUN_X_RPM_comp.png",
+        "sha256":  "D003B4B4AA03337C360F0E054EF95C2DAA6E9EF3031AC229D1248C7632FC9AD7"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_2/RUN_X_Comp/LUMEN_Val_RUN_X_Massflow_comp.png",
+        "new":  "Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/RUN_X_Comp/LUMEN_Val_RUN_X_Massflow_comp.png",
+        "sha256":  "80F72276582D2009F6801A061BA65DAD68C72762608C24A9F0CE60C2F8513972"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_2/RUN_X_Comp/LUMEN_Val_RUN_X_MixtureRatio_comp.png",
+        "new":  "Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/RUN_X_Comp/LUMEN_Val_RUN_X_MixtureRatio_comp.png",
+        "sha256":  "A13AF4D1357CC7F4578BF579780CB7CB1609A14BB43F5BBCE03CD73AA0FBAE94"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_2/RUN_X_Comp/LUMEN_Val_RUN_X_Pressure_comp.png",
+        "new":  "Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/RUN_X_Comp/LUMEN_Val_RUN_X_Pressure_comp.png",
+        "sha256":  "F83B5877B1FFDB59C036273AED122DE95F4BCE7C167C9DA90948247EF7CB0C51"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_2/RUN_X_Comp/LUMEN_Val_RUN_X_Temperature_comp.png",
+        "new":  "Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/RUN_X_Comp/LUMEN_Val_RUN_X_Temperature_comp.png",
+        "sha256":  "AD3E9ACEC20AE43193F028104162A19FC2D54E7ABA0FC6B6F1E1153A5892F9AF"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_2/RUN_X_Comp/LUMEN_Val_RUN_X_Massflow_comp_corr.png",
+        "new":  "Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/RUN_X_Comp/LUMEN_Val_RUN_X_Massflow_comp_corr.png",
+        "sha256":  "4917A46248FBDB8CA9E7E1618B1CB0C20FE44DB568B0686F687774412D59F961"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_2/Schematics/Sub_Schematic_Oxidizer_Pump_cutted.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/Schematics/Sub_Schematic_Oxidizer_Pump_cutted.pdf",
+        "sha256":  "5E8F3ABE73B8EA6822DCEB3E643C5ACDDC38FB65313BE1A7DBB2FF99595BAB74"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_2/Schematics/Sub_Schematic_Fuel_Pump_cutted.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/Schematics/Sub_Schematic_Fuel_Pump_cutted.pdf",
+        "sha256":  "4D5C787625B5EF3163EC9546532014922DE179FD0D63F5911438C9E4DB757288"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_1/Schematic_LUMEN_DEMO25_VAL.pdf",
+        "new":  "Images/3_Baseline_Model_and_Methodology/3.1_Model_Architecture/Schematic_LUMEN_DEMO25_VAL.pdf",
+        "sha256":  "080E895B6B173769D50DCE16930BDBB5BFCA2FFA139A56E766CBA8E18D73CB6E"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4_1/screenshot_lumen_cycle_eldin.png",
+        "new":  "Images/3_Baseline_Model_and_Methodology/3.1_Model_Architecture/screenshot_lumen_cycle_eldin.png",
+        "sha256":  "12DB05C69EA7DCC23086D7C7A9FC5E8DCB988D357AE27FBEA063F6451766E924"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.1/LUMEN_25_Pumps_schematic.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.1_Pumps/LUMEN_25_Pumps_schematic.pdf",
+        "sha256":  "374BA960402353A077995C62434802C0115BAA9E61496A5F097831A324A6CA33"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.1/oxidizer_pump_outlet_pressure.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.1_Pumps/oxidizer_pump_outlet_pressure.pdf",
+        "sha256":  "10577AAA769E928033D911B12379DE2D781D3FFEFFC1BF603F06D301CD2267F5"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.1/fuel_pump_outlet_pressure.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.1_Pumps/fuel_pump_outlet_pressure.pdf",
+        "sha256":  "FC7888E80B0DDE2300692D21DD7A1D038F7CC43EF78628C068F73092341BD612"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.2_Powerpack_spin_start/LUMEN_Powerpack_Spin_Start_schematic.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.2_Spin_Start/LUMEN_Powerpack_Spin_Start_schematic.pdf",
+        "sha256":  "376A0BD0797F10E1C840186DAE7838A49AA3EB2B5F92BE902BB28CB07778DD5D"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.2_Powerpack_spin_start/oxidizer_shaft_speed.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.2_Spin_Start/oxidizer_shaft_speed.pdf",
+        "sha256":  "AEB84A1A5D25C7F49C9F1B68CEC328AF62BE21476A282D1958AA2B1A60D46E99"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.2_Powerpack_spin_start/fuel_shaft_speed.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.2_Spin_Start/fuel_shaft_speed.pdf",
+        "sha256":  "F6D7072A6F6B7B13CAFB841CEAB4D3870D774153EF323F0A639DC12142C84067"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.2_Powerpack_spin_start/fuel_pump_outlet_pressure.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.2_Spin_Start/fuel_pump_outlet_pressure.pdf",
+        "sha256":  "D151488FC022D26BCE65DC882B98A18F4BEEBBDA6C69288C6FD36DFB9EEFB6AE"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.2_Powerpack_spin_start/oxidizer_pump_outlet_pressure.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.2_Spin_Start/oxidizer_pump_outlet_pressure.pdf",
+        "sha256":  "9A3A7114BD06DF4C36ADEF422E5C043DE0AB60FE8C94EC51B112D89DB25596D3"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.2_Powerpack_spin_start/methane_mass_flow.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.2_Spin_Start/methane_mass_flow.pdf",
+        "sha256":  "F5856941AA895A3FD6E0DD961D36A36F0B0605517B02F45BBEC3492022161677"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/LUMEN_Chamber_schematic.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/LUMEN_Chamber_schematic.pdf",
+        "sha256":  "9F9FCBCA9E782C0B099DC4D9FC987A52245A29D0C312F6496A937888CD506A5A"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/ch4_inlet_mass_flow.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/ch4_inlet_mass_flow.pdf",
+        "sha256":  "7B44B01FE50222152E42DF65538A7EB879E2423591380EE419E97B0DCFA4A1A4"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/nozzle_cooling_inlet_pressure.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/nozzle_cooling_inlet_pressure.pdf",
+        "sha256":  "7B48717C9CD146885C14F427E646656A52A9FF3D3508B38AFC7D921D32702060"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/combustion_chamber_pressure.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/combustion_chamber_pressure.pdf",
+        "sha256":  "F25D62672BB5DDF8D3436C2AD35521C74EBE96C714EEFBA4D0933A72F8A35399"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/chamber_cooling_outlet_temperature.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/chamber_cooling_outlet_temperature.pdf",
+        "sha256":  "E951DEDB072368B2C2805491569795B374267BD1314951BF696D1C6176C8FA0E"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/chamber_cooling_outlet_pressure.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/chamber_cooling_outlet_pressure.pdf",
+        "sha256":  "37BE8056EECD8F87000C682346838ABFAA5FF3B7DB970455917D4C42CF31752A"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/nozzle_cooling_outlet_temperature.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/nozzle_cooling_outlet_temperature.pdf",
+        "sha256":  "5208BBD3445562150DA442F28D5D93F63864684A763274762F8FF6886822B9F6"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/lox_inlet_mass_flow.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/lox_inlet_mass_flow.pdf",
+        "sha256":  "F0F0F18C921CF3AAF7BDF4DD85530799C75E83B1704F453F9B84AA894F1F89E1"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/nozzle_cooling_mass_flow.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/nozzle_cooling_mass_flow.pdf",
+        "sha256":  "DA8FEA884DDA3953380963C3EA71E40870BCA0EE5C2D9D660D0B0F56B1C320D1"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/chamber_cooling_inlet_temperature.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/chamber_cooling_inlet_temperature.pdf",
+        "sha256":  "3CF5B60538D8CB2AFA0E1E9CDA81D6781A5ACFAC3553CF3776B1722F75F42728"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/chamber_cooling_mass_flow.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/chamber_cooling_mass_flow.pdf",
+        "sha256":  "F882E52123709066C3F346A789DDED73810B4990AED10CFE49B56A65C1FE47AB"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/nozzle_cooling_inlet_temperature.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/nozzle_cooling_inlet_temperature.pdf",
+        "sha256":  "5FDB36C8FF510A0ED0D61D2D97EADA67D756AE68DFB1E6AB0DD4207BD5E1E819"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/chamber_cooling_inlet_pressure.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/chamber_cooling_inlet_pressure.pdf",
+        "sha256":  "815D64CB0F9CE074C3046CEF96E33E345060875DBBE683D8F6EC778E0F00BBCA"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/nozzle_cooling_outlet_pressure.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/nozzle_cooling_outlet_pressure.pdf",
+        "sha256":  "CEC6CFEAADFF6711495EE6E876DA9A61991C88F588AB55058956B3E275A7B016"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/thrust_chamber/DC-C_O_Mass_Flow.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Chamber/thrust_chamber/DC-C_O_Mass_Flow.pdf",
+        "sha256":  "9207F407A629025166B54CB8F89FBB66139F91245615540EB5D08A390C63188B"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/thrust_chamber/DC-C_F_Mass_Flow.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Chamber/thrust_chamber/DC-C_F_Mass_Flow.pdf",
+        "sha256":  "5C7F5C1E55931A21F78A658758652663C955293D410633D28C7AD578674B3117"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/thrust_chamber/DC-C_Combustion_Pressure.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Chamber/thrust_chamber/DC-C_Combustion_Pressure.pdf",
+        "sha256":  "EF105B63157867498936DD53FD0FB79C94BF9B2584AB8DD1F74D1707016ECE8C"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/thrust_chamber/BC-C_O_Inlet_Temperature.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Chamber/thrust_chamber/BC-C_O_Inlet_Temperature.pdf",
+        "sha256":  "29747FEA07052A181BC3AA3A2E55CF0451C77C0A9E997C55588CD0D6F7FF07E1"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/thrust_chamber/BC-C_O_Inlet_Pressure.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Chamber/thrust_chamber/BC-C_O_Inlet_Pressure.pdf",
+        "sha256":  "3949137450BD152F118B20DC45D8663806170E19C4303AFE6AC6CC7B24920323"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/thrust_chamber/BC-C_F_Inlet_Temperature.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Chamber/thrust_chamber/BC-C_F_Inlet_Temperature.pdf",
+        "sha256":  "B89F7C531130D58098869CB02C17CAC5537DA899726719CBCBB47BA366CC3159"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/thrust_chamber/BC-C_F_Inlet_Pressure.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Chamber/thrust_chamber/BC-C_F_Inlet_Pressure.pdf",
+        "sha256":  "DF6A3E954E3DACA66A1BA066DDCADC28BDB7DE578D5C34485528A3362F6932C2"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/old/LUMEN_Nozzle_Extension_CC_boundary_conditions.png",
+        "new":  "Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/old/LUMEN_Nozzle_Extension_CC_boundary_conditions.png",
+        "sha256":  "3135F9596FDE81F45ADEA5C3F5D0E1C82CB453F1E83702EABFE942F7B1951013"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/old/LUMEN_Nozzle_Extension_CC_data_comparison.png",
+        "new":  "Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/old/LUMEN_Nozzle_Extension_CC_data_comparison.png",
+        "sha256":  "3E4EFD773A12C50768B77528CB58883AEBD4E8687866132B34AC39D295F1A80C"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/old/LUMEN_Chamber_data_comparison.png",
+        "new":  "Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/old/LUMEN_Chamber_data_comparison.png",
+        "sha256":  "A8E36DF2A37B678D727E11CFAC60AEC0C57ABE76E8FA895A62AF8D8E50BB97D0"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/old/LUMEN_Chamber_CC_data_comparison.png",
+        "new":  "Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/old/LUMEN_Chamber_CC_data_comparison.png",
+        "sha256":  "0B2BEBCE68AA0A97979E268AC3985678BB8675077C2A58ED3F726B1633EB801E"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/old/LUMEN_Chamber_CC_boundary_conditions.png",
+        "new":  "Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/old/LUMEN_Chamber_CC_boundary_conditions.png",
+        "sha256":  "7DCED96913E395B68D0A2FB6EA17CCC8DB53879A7BE35A9DBCCD94B75E2AAE8A"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/old/LUMEN_Chamber_boundary_conditions.png",
+        "new":  "Images/4_Sub_Model_Assessments/4.4_Thrust_Chamber/old/LUMEN_Chamber_boundary_conditions.png",
+        "sha256":  "D04EF7F29AE2BCF9E0B34DC44756B9FAE271D53B634611CE422DDC0FCE65A359"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/chamber_cooling_channels/BC-CC_C_Mass_Flow.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Chamber/chamber_cooling_channels/BC-CC_C_Mass_Flow.pdf",
+        "sha256":  "85CBC6E1CF28F705EE70F67CCE7600D86CB9AF00C87C9BD912B953C7713CB0AF"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/chamber_cooling_channels/DC-CC_C_Inlet_Pressure.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Chamber/chamber_cooling_channels/DC-CC_C_Inlet_Pressure.pdf",
+        "sha256":  "8B7160807359AFFECF9728A71F14CE4DB4762AFBE45498A166C55F51810B74BF"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/chamber_cooling_channels/DC-CC_C_Outlet_Pressure.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Chamber/chamber_cooling_channels/DC-CC_C_Outlet_Pressure.pdf",
+        "sha256":  "8F13C2828084D47BFC6ACC5EB1431FE59DAF8517C0EDF100E5327EF87523BDFD"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/chamber_cooling_channels/DC-CC_C_Outlet_Temperature.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Chamber/chamber_cooling_channels/DC-CC_C_Outlet_Temperature.pdf",
+        "sha256":  "070AA54486A28887FC858CA97691D9C86CE08E293150FB71607E0CF468BB4027"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/nozzle_ext_cooling_channels/BC-CC_NE_Mass_Flow.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Chamber/nozzle_ext_cooling_channels/BC-CC_NE_Mass_Flow.pdf",
+        "sha256":  "7FC1C50C0DE9AA3456031C0EEE3941E9A2F855B3DBE2F8497A17B039A8CBADF7"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/nozzle_ext_cooling_channels/DC-CC_NE_Inlet_Pressure.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Chamber/nozzle_ext_cooling_channels/DC-CC_NE_Inlet_Pressure.pdf",
+        "sha256":  "85CB9D9AAC7BC701555C998F61CBDC519DEA99EC8D264BD786884C290C035778"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/nozzle_ext_cooling_channels/DC-CC_NE_Outlet_Pressure.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Chamber/nozzle_ext_cooling_channels/DC-CC_NE_Outlet_Pressure.pdf",
+        "sha256":  "478612B9FE90EC94C1C325A02549402B197D0ECE2DB3E4DE376D917FE1897A1A"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.4_Chamber/nozzle_ext_cooling_channels/DC-CC_NE_Outlet_Temperature.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Chamber/nozzle_ext_cooling_channels/DC-CC_NE_Outlet_Temperature.pdf",
+        "sha256":  "BE3981AD49C109E9E7D8C34C4EFA4F960C0344ABA1A962319E1246A75479F13A"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.5_Pipeing/schematic_with_pipes.png",
+        "new":  "Images/4_Sub_Model_Assessments/4.5_Piping/schematic_with_pipes.png",
+        "sha256":  "3CD270332BB8C3BAEAE2243740EAB7E07ABB7C1D20DA9D6DE8E592C659081D04"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.5_Pipeing/schematic_turbine_inlet_pipes.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.5_Piping/schematic_turbine_inlet_pipes.pdf",
+        "sha256":  "06EA4C3F156C14E47BF6033A93AC6CC94B2C8ECF8A1D828CE94B6D1F40D6B2B2"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.3_Powerpack_no_spin_start/LUMEN_25_TurboPumps_no_spin_start_schematic.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.3_Powerpack_without_Spin_Start/LUMEN_25_TurboPumps_no_spin_start_schematic.pdf",
+        "sha256":  "9B6B2DE573AE63926F659CC37C9FB6EA326F43E1A8E3192BD281105B74410D38"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.3_Powerpack_no_spin_start/oxidizer_power.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.3_Powerpack_without_Spin_Start/oxidizer_power.pdf",
+        "sha256":  "7B8AD849950D81E3F62784787FEA2C4227596E5813E417B6221DC669152FFF93"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.3_Powerpack_no_spin_start/fuel_pump_outlet_pressure.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.3_Powerpack_without_Spin_Start/fuel_pump_outlet_pressure.pdf",
+        "sha256":  "83BDA74BC8B22A27B5359FFB45ED30A9B40FA9D48E9A75C537AC9EA7E6EA91B5"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.3_Powerpack_no_spin_start/fuel_power.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.3_Powerpack_without_Spin_Start/fuel_power.pdf",
+        "sha256":  "807D8743B8DDC8225D95B1C4D5BA40BD56B782309E006A78D747A27B4C1DF31E"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.3_Powerpack_no_spin_start/oxidizer_shaft_speed.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.3_Powerpack_without_Spin_Start/oxidizer_shaft_speed.pdf",
+        "sha256":  "9B89D31096A480B5BD8CD445A215F06C68113849EB556DAECADFC880C5874855"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.3_Powerpack_no_spin_start/fuel_shaft_speed.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.3_Powerpack_without_Spin_Start/fuel_shaft_speed.pdf",
+        "sha256":  "499B6CFDB9FCE70A1569EC15F6B7E3C91C1CA9E08149B30E052BBED0A4CD332E"
+    },
+    {
+        "old":  "Images/4_EcoSim Model/4.3/4.3.3_Powerpack_no_spin_start/oxidizer_pump_outlet_pressure.pdf",
+        "new":  "Images/4_Sub_Model_Assessments/4.3_Powerpack_without_Spin_Start/oxidizer_pump_outlet_pressure.pdf",
+        "sha256":  "06F2B6A3704A12A71E6BE61A85799E3A98737060D29FEB15D5B051C64CC521D9"
+    },
+    {
+        "old":  "Images/Appendix/A.2/Boundary_Conditions/Pumps/BC-OP_Shaft_Speed.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Pumps/BC-OP_Shaft_Speed.pdf",
+        "sha256":  "2142D0FFA506A92DFDE17C9E6853DD541F3CA92A754B195CB849D9FC8D9911A0"
+    },
+    {
+        "old":  "Images/Appendix/A.2/Boundary_Conditions/Pumps/BC-OP_Mass_Flow.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Pumps/BC-OP_Mass_Flow.pdf",
+        "sha256":  "ABFF64ACE1C82ACA793EA8983ECD4A8B6B85F196CE532B7DE70E0E4E4D3A602B"
+    },
+    {
+        "old":  "Images/Appendix/A.2/Boundary_Conditions/Pumps/BC-OP_Inlet_Pressure.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Pumps/BC-OP_Inlet_Pressure.pdf",
+        "sha256":  "5DB629EE31B32423650F363C2BDB2924EA21039A8D2A839AC29071E3544E4664"
+    },
+    {
+        "old":  "Images/Appendix/A.2/Boundary_Conditions/Pumps/BC-FP_Shaft_Speed.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Pumps/BC-FP_Shaft_Speed.pdf",
+        "sha256":  "4496D25CC010DCF4DF1087D9E48C685A7DE003FC4844AD1C160B5EEA52DE8BD8"
+    },
+    {
+        "old":  "Images/Appendix/A.2/Boundary_Conditions/Pumps/BC-FP_Mass_Flow.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Pumps/BC-FP_Mass_Flow.pdf",
+        "sha256":  "3B299DE77A38D658C543CE188BAE803F4CCBC2BE6C670F73172FCA1A4900CDE6"
+    },
+    {
+        "old":  "Images/Appendix/A.2/Boundary_Conditions/Pumps/BC-FP_In_Pressure.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Pumps/BC-FP_In_Pressure.pdf",
+        "sha256":  "CEC0464B5610BEE6C8CF9491726B1DD45D99AF55E877988CCA52FC341B4B7D66"
+    },
+    {
+        "old":  "Images/Appendix/A.2/Boundary_Conditions/Powerpack/BC-OP_Mass_Flow.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Powerpack/BC-OP_Mass_Flow.pdf",
+        "sha256":  "6532478860BB8771293D47E503C33A0A52FFF0338181B0E6609877EA15B41F86"
+    },
+    {
+        "old":  "Images/Appendix/A.2/Boundary_Conditions/Powerpack/BC-FP_Mass_Flow.pdf",
+        "new":  "Images/Appendix/A.1_Boundary_Conditions/Powerpack/BC-FP_Mass_Flow.pdf",
+        "sha256":  "937785AA4F3312B7CDEEEFCDE5DF8FA0FA3EBAEB55802CB16F6EA81D5EE67E2A"
+    },
+    {
+        "old":  "Images/6_Physical_Effects_and_adjusted_models/6.1 Ramp Up Efficiency/Turbine_power_factors.png",
+        "new":  "Images/5_Physical_Effects_and_Model_Improvement/5.1_Ramp_Up/Turbine_power_factors.png",
+        "sha256":  "F51FB0B7A2E3B6349CC5B9A9B585365DC6C10E72C75E5DDEE1B6F18FD53AEC57"
+    },
+    {
+        "old":  "Images/6_Physical_Effects_and_adjusted_models/6.1 Ramp Up Efficiency/LUMEN_Fuel_Normalized_Thermal_Assessment.pdf",
+        "new":  "Images/5_Physical_Effects_and_Model_Improvement/5.1_Ramp_Up/LUMEN_Fuel_Normalized_Thermal_Assessment.pdf",
+        "sha256":  "DC284D137056E9CE1863121845114BDE4A036003CFA2596E03CA67168A8DA4E9"
+    },
+    {
+        "old":  "Images/6_Physical_Effects_and_adjusted_models/6.1 Ramp Up Efficiency/LUMEN_Oxidizer_Normalized_Thermal_Assessment.pdf",
+        "new":  "Images/5_Physical_Effects_and_Model_Improvement/5.1_Ramp_Up/LUMEN_Oxidizer_Normalized_Thermal_Assessment.pdf",
+        "sha256":  "FC57F3A1936500EB31A0D5E07CFCF42BF425E042DCDDFB67FE633BE8A893B0DE"
+    },
+    {
+        "old":  "Images/6_Physical_Effects_and_adjusted_models/6.1 Ramp Up Efficiency/combined_shaft_speed_ramp_up_comparison.pdf",
+        "new":  "Images/5_Physical_Effects_and_Model_Improvement/5.1_Ramp_Up/combined_shaft_speed_ramp_up_comparison.pdf",
+        "sha256":  "B5F803C7C5B3A7626C1C4DABD64AEA8D6AF27CC4BAD36B9A962CF923820B015B"
+    },
+    {
+        "old":  "Images/6_Physical_Effects_and_adjusted_models/6.2 After Ramp Up Efficiency/power_overprediction_vs_turbine_inlet_temperature_band_mean_combined.pdf",
+        "new":  "Images/5_Physical_Effects_and_Model_Improvement/5.2_Post_Ramp_Up/power_overprediction_vs_turbine_inlet_temperature_band_mean_combined.pdf",
+        "sha256":  "2748D99FD13CD8FFBC800962D899F107BA454ACC6B40A35C0A0EB4D574718AEB"
+    },
+    {
+        "old":  "Images/6_Physical_Effects_and_adjusted_models/6.2 After Ramp Up Efficiency/combined_shaft_speed_post_ramp_up_comparison.pdf",
+        "new":  "Images/5_Physical_Effects_and_Model_Improvement/5.2_Post_Ramp_Up/combined_shaft_speed_post_ramp_up_comparison.pdf",
+        "sha256":  "0E469EF77E58F508A37F8288FEFB4D683B5678DF4C3D741DCB9A347D5F69EF1F"
+    }
+]

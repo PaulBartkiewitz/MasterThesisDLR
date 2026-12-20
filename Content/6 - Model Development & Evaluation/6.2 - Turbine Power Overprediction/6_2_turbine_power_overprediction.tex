@@ -5,8 +5,6 @@
 \section{Post-Ramp-Up Model Improvement}
 \label{sec:turbine_power_overprediction}
 
-TEST
-
 The preceding assessment of the turbopump
 models in Section~\ref{sec:tp_without_spin_start} reveals
 a significant overprediction of the turbine shaft power
@@ -79,7 +77,6 @@ ratio and comparable expansion characteristics, both the
 absolute flow velocity at the stator outlet and the local
 speed of sound exhibit approximately the same temperature
 dependency:
-
 \begin{equation}
 	c_1 \propto \sqrt{T_{0,0}},
 	\qquad
@@ -94,7 +91,6 @@ relative inlet flow angle additionally depend on the
 circumferential blade velocity. Under comparable stator
 outlet flow conditions, their variation is therefore
 governed by the ratio
-
 \begin{equation}
 	\frac{u}{a_1}
 	\propto
@@ -137,7 +133,6 @@ Hahn et al.\ \cite{Hahn2019TurbineDesign} investigated
 this mechanism during the preliminary design of the
 LUMEN turbines. Their leakage correlation yields,
 under otherwise identical operating conditions,
-
 \begin{equation}
 	\dot{m}_{\mathrm{leak}} \propto \delta^{3/2},
 	\qquad
@@ -277,10 +272,10 @@ within the scope of the present work.
 
 
 %--------------------------------------------------------------------------
-% ---------------- Investigation of the Temperature Dependency ------------
+% ---------------- Correlation with the Turbine Inlet Temperature ------------
 %--------------------------------------------------------------------------
 
-\subsection{Investigation of the Temperature Dependency}
+\subsection{Correlation with the Turbine Inlet Temperature}
 \label{subsec:turbine_power_temperature_dependency}
 
 The preceding investigations identify several physical
@@ -340,7 +335,7 @@ respective turbine supply lines.
 \begin{figure}[H]
 	\centering
 	\includegraphics[width=\linewidth]
-	{Images/6_Physical_Effects_and_adjusted_models/6.2 After Ramp Up Efficiency/power_overprediction_vs_turbine_inlet_temperature_band_mean_combined.pdf}
+	{Images/5_Physical_Effects_and_Model_Improvement/5.2_Post_Ramp_Up/power_overprediction_vs_turbine_inlet_temperature_band_mean_combined.pdf}
 	\caption{Relative turbine power overprediction of
 		the OTP and FTP as a function of the normalized
 		FTP turbine inlet temperature, including the
@@ -348,19 +343,40 @@ respective turbine supply lines.
 	\label{fig:turbine_power_temperature_dependency}
 \end{figure}
 
-Both turbines exhibit a comparable dependency of the
-power overprediction on the normalized turbine inlet
-temperature. At the lower end of the investigated
-temperature range, the mean power overprediction
-amounts to approximately 17\% for the OTP and 21\%
-for the FTP, decreasing to approximately zero as the
-normalized temperature approaches unity. Despite
-local deviations and scatter between individual runs,
-the overall decreasing trend is evident for both
-turbines. The turbine inlet temperature is therefore
-selected as an indicator of the transient operating
-state rather than as an established cause of the
-observed power discrepancy.
+Both turbines exhibit a similar relationship between the power
+overprediction and the normalised turbine inlet temperature.
+At the lower end of the investigated temperature range, the mean
+power overprediction amounts to approximately 17\% for the OTP
+and 21\% for the FTP. For both turbines, it decreases approximately
+linearly to zero as the normalised temperature approaches unity,
+despite local deviations and scatter between individual runs.
+
+The observed correlation does not establish a direct effect of
+turbine inlet temperature on the power discrepancy. A transient
+physical process insufficiently represented in the Original Model
+may evolve on a time scale comparable to that of the rise in
+turbine inlet temperature. If the temperature rises and the power
+discrepancy decays with similar temporal profiles, plotting one
+quantity against the other can yield an approximately linear
+relationship even in the absence of a direct causal link.
+
+Kurudzija et al.\ \cite{KurudzijaHybridFaultDetection} identified
+a slowly decaying component of the modelling error during the
+initial transient of the LUMEN engine. They used a time-varying
+efficiency factor common to both turbines to compensate for
+systematic errors in the coupled engine model. They suggested
+heat absorption by unmodelled thermal masses and thermal expansion
+of the turbine blisk and casing as possible explanations.
+Section~\ref{subsec:turbine_power_physical_losses} discusses both
+mechanisms. Under the assumptions of the thermal model investigated
+in the present work, heat absorption alone cannot account for
+the observed power discrepancy. The contribution of other
+thermally induced effects remains uncertain.
+
+The present investigation cannot distinguish a direct temperature
+dependence from a correlation arising from similar temporal
+profiles. The turbine inlet temperature is therefore used as an
+empirical indicator of the transient operating state.
 
 
 %--------------------------------------------------------------------------
@@ -370,16 +386,21 @@ observed power discrepancy.
 \subsection{Model Adjustment}
 \label{subsec:turbine_power_model_adjustment}
 
-Based on the temperature dependency identified in
-Section~\ref{subsec:turbine_power_temperature_dependency},
-a semi-empirical correction is introduced to improve
-the turbine power prediction following the initial
-ramp-up phase. Neither the introduction of a dynamic
-response nor the use of a nonlinear correction map
-yielded better results. Consequently, the simpler
-linear temperature-dependent correction is retained
-and parameterised separately for both turbines.
+The correlation observed in
+Section~\ref{subsec:turbine_power_temperature_dependency}
+motivates a semi-empirical correction to the turbine power
+prediction following the initial ramp-up phase. The turbine
+inlet temperature is already available in the simulation model.
+Using it as the input to the correction avoids introducing an
+additional dynamic state or specifying the elapsed operating time.
 
+The approximately linear trend within the investigated temperature
+range motivates a piecewise linear correction characteristic.
+Alternative formulations incorporating first- and second-order
+dynamics (PT1 and PT2) or nonlinear correction characteristics
+did not improve prediction accuracy in the cases investigated.
+The piecewise linear formulation is therefore retained and
+parameterised separately for the OTP and FTP.
 
 \subsubsection{Temperature-Dependent Correction Characteristic}
 \label{subsubsec:turbine_power_temperature_correction}
@@ -569,7 +590,7 @@ shaft speed comparison.
 \begin{figure}[H]
 	\centering
 	\includegraphics[width=\linewidth]
-	{Images/6_Physical_Effects_and_adjusted_models/6.2 After Ramp Up Efficiency/combined_shaft_speed_post_ramp_up_comparison.pdf}
+	{Images/5_Physical_Effects_and_Model_Improvement/5.2_Post_Ramp_Up/combined_shaft_speed_post_ramp_up_comparison.pdf}
 	\caption{Comparison of the simulated and experimental
 		shaft speeds in the post-ramp-up phase for the
 		oxidizer and fuel side for the Original Model and
