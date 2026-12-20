@@ -1,0 +1,873 @@
+{
+  "chapter": "Chamber 2.1",
+  "settings_version": "4.4.4",
+  "settings_sha256": "9e66c527ebfa23f4cce6dc93a4172d3040b2b2a373e4916755254ee2b652ee08",
+  "styles": {
+    "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\4 - Chamber\\SAR-style.mplstyle": "28c0b00b389798d3a9488af0f36a2a0cba890e7a3d46e4b7c374ebe5c51b2ed0",
+    "C:\\Users\\bart_pu\\PycharmProjects\\PythonProject1\\Masterthesis DLR\\Thesis Content\\4 - EcoSim Model\\3 - Subsystems\\4 - Chamber\\LUMEN-thesis-override.mplstyle": "0da8169393e8388d9b5ed90790a88dce7a0f8d5fee29befb4b4a8abac1575d96"
+  },
+  "rendering_key": "6175e24c6bba98c61b146357a8ded6b37747f69ed65653dd0e1545de4e4887f1",
+  "normalized": true,
+  "fonts_pt": {
+    "axis_labels": 12,
+    "ticks": 10,
+    "legends": 10,
+    "titles": 12,
+    "annotations": 10
+  },
+  "model": "Chamber and regenerative cooling submodel",
+  "figures": [
+    {
+      "legends": [
+        {
+          "split": false,
+          "overlap_pixels": 0,
+          "boxes_pt": [
+            [
+              137.0192012598425,
+              128.7244094488189,
+              67.61071999999999,
+              48.27772000000001
+            ]
+          ]
+        },
+        {
+          "gap_clearance_pt": [
+            1.7640054724409366,
+            17.638021220472442
+          ],
+          "boxes_pt": [
+            [
+              60.38475751968509,
+              98.14195822834647,
+              137.75016999999997,
+              8.944429999999997
+            ]
+          ]
+        }
+      ],
+      "limits": [
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            -0.03749273696810865,
+            1.3431426097406356
+          ]
+        ],
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            -10.0,
+            40.0
+          ]
+        ]
+      ],
+      "size_mm": [
+        76.8,
+        95.8
+      ],
+      "clipping_risk": false,
+      "sha256": "c0d34587115e733294a8058b012c38162ea68618ce0909850cf52366a3e14e23",
+      "cache_hit": false,
+      "cache_key": "7c416ef990db05424acc277bf1511c13fbf674fe01025c89770081afda3f3501",
+      "file": "combustion_chamber_pressure.pdf",
+      "runs": [
+        "Run4",
+        "Run6"
+      ],
+      "fraction": 0.48,
+      "width_tag": "__w48pct_76p8mm",
+      "verification": "PDF checksum verified, renderer checks passed",
+      "envelope_runs": [
+        "Run1",
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ]
+    },
+    {
+      "legends": [
+        {
+          "split": false,
+          "overlap_pixels": 0,
+          "boxes_pt": [
+            [
+              137.0192012598425,
+              128.7244094488189,
+              67.61071999999999,
+              48.27772000000001
+            ]
+          ]
+        },
+        {
+          "gap_clearance_pt": [
+            1.7640054724409366,
+            17.638021220472442
+          ],
+          "boxes_pt": [
+            [
+              60.38475751968509,
+              98.14195822834647,
+              137.75016999999997,
+              8.944429999999997
+            ]
+          ]
+        }
+      ],
+      "limits": [
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            -0.06590876752495119,
+            1.384084118023975
+          ]
+        ],
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            -10.0,
+            40.0
+          ]
+        ]
+      ],
+      "size_mm": [
+        76.8,
+        95.8
+      ],
+      "clipping_risk": false,
+      "sha256": "623240ad766172520af5c3b322b2c62b69dac835e02439c7e95708d246a3b5bd",
+      "cache_hit": false,
+      "cache_key": "264332fefd58ca0bf64c743ce316412a23812db8df8e166a891bc5e1f4dc0329",
+      "file": "chamber_cooling_mass_flow.pdf",
+      "runs": [
+        "Run4",
+        "Run6"
+      ],
+      "fraction": 0.48,
+      "width_tag": "__w48pct_76p8mm",
+      "verification": "PDF checksum verified, renderer checks passed",
+      "envelope_runs": [
+        "Run1",
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ]
+    },
+    {
+      "legends": [
+        {
+          "split": false,
+          "overlap_pixels": 0,
+          "boxes_pt": [
+            [
+              137.0192012598425,
+              128.7244094488189,
+              67.61071999999999,
+              48.27772000000001
+            ]
+          ]
+        },
+        {
+          "gap_clearance_pt": [
+            1.7640054724409366,
+            17.638021220472442
+          ],
+          "boxes_pt": [
+            [
+              60.38475751968509,
+              98.14195822834647,
+              137.75016999999997,
+              8.944429999999997
+            ]
+          ]
+        }
+      ],
+      "limits": [
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            0.039035564281880396,
+            1.21811186994805
+          ]
+        ],
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            -10.0,
+            40.0
+          ]
+        ]
+      ],
+      "size_mm": [
+        76.8,
+        95.8
+      ],
+      "clipping_risk": false,
+      "sha256": "bec4b10809022eae702664f6e66190970825ad3e1e08d702892074626f486c5f",
+      "cache_hit": false,
+      "cache_key": "413a6ae87c6b01c3d9cab362dc47228b40db2991795fe228d9273e7acdc25768",
+      "file": "chamber_cooling_inlet_pressure.pdf",
+      "runs": [
+        "Run4",
+        "Run6"
+      ],
+      "fraction": 0.48,
+      "width_tag": "__w48pct_76p8mm",
+      "verification": "PDF checksum verified, renderer checks passed",
+      "envelope_runs": [
+        "Run1",
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ]
+    },
+    {
+      "legends": [
+        {
+          "split": false,
+          "overlap_pixels": 0,
+          "boxes_pt": [
+            [
+              137.0192012598425,
+              128.7244094488189,
+              67.61071999999999,
+              48.27772000000001
+            ]
+          ]
+        },
+        {
+          "gap_clearance_pt": [
+            1.7640054724409366,
+            17.638021220472442
+          ],
+          "boxes_pt": [
+            [
+              60.38475751968509,
+              98.14195822834647,
+              137.75016999999997,
+              8.944429999999997
+            ]
+          ]
+        }
+      ],
+      "limits": [
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            0.03590492631324897,
+            1.2526308860859758
+          ]
+        ],
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            -10.0,
+            40.0
+          ]
+        ]
+      ],
+      "size_mm": [
+        76.8,
+        95.8
+      ],
+      "clipping_risk": false,
+      "sha256": "b584126497c8a39225189f18f648b3dffe9a0a798d2fa66ef7473ce9acf5706c",
+      "cache_hit": false,
+      "cache_key": "9e922114d2f375a433712976ed669c46a92b2becc2c36d46b01568d7d3c5a61f",
+      "file": "chamber_cooling_outlet_pressure.pdf",
+      "runs": [
+        "Run4",
+        "Run6"
+      ],
+      "fraction": 0.48,
+      "width_tag": "__w48pct_76p8mm",
+      "verification": "PDF checksum verified, renderer checks passed",
+      "envelope_runs": [
+        "Run1",
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ]
+    },
+    {
+      "legends": [
+        {
+          "split": false,
+          "overlap_pixels": 0,
+          "boxes_pt": [
+            [
+              137.0192012598425,
+              209.3600752755906,
+              67.61071999999999,
+              48.27772000000001
+            ]
+          ]
+        },
+        {
+          "gap_clearance_pt": [
+            1.7640054724409366,
+            17.638021220472442
+          ],
+          "boxes_pt": [
+            [
+              60.38475751968509,
+              98.14195822834647,
+              137.75016999999997,
+              8.944429999999997
+            ]
+          ]
+        }
+      ],
+      "limits": [
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            0.9974151305885358,
+            1.293321214205418
+          ]
+        ],
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            -10.0,
+            40.0
+          ]
+        ]
+      ],
+      "size_mm": [
+        76.8,
+        95.8
+      ],
+      "clipping_risk": false,
+      "sha256": "f7891a9bc26f31c18f101060267fb1431479a183db0ba4674d1cf9533a183042",
+      "cache_hit": false,
+      "cache_key": "1459ac4c2e16f31d2bccf7af923c86743cb4ec214f684d799a324715e5f750fb",
+      "file": "chamber_cooling_inlet_temperature.pdf",
+      "runs": [
+        "Run4",
+        "Run6"
+      ],
+      "fraction": 0.48,
+      "width_tag": "__w48pct_76p8mm",
+      "verification": "PDF checksum verified, renderer checks passed",
+      "envelope_runs": [
+        "Run1",
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ]
+    },
+    {
+      "legends": [
+        {
+          "split": false,
+          "overlap_pixels": 0,
+          "boxes_pt": [
+            [
+              137.0192012598425,
+              128.7244094488189,
+              67.61071999999999,
+              48.27772000000001
+            ]
+          ]
+        },
+        {
+          "gap_clearance_pt": [
+            1.7640054724409366,
+            17.638021220472442
+          ],
+          "boxes_pt": [
+            [
+              60.38475751968509,
+              98.14195822834647,
+              137.75016999999997,
+              8.944429999999997
+            ]
+          ]
+        }
+      ],
+      "limits": [
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            0.29423099602667957,
+            1.2871741441585218
+          ]
+        ],
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            -10.0,
+            40.0
+          ]
+        ]
+      ],
+      "size_mm": [
+        76.8,
+        95.8
+      ],
+      "clipping_risk": false,
+      "sha256": "17fd7b75c5e6ebf7e65eddf7699130bec13e6cd8586565ad59ec5097a904780b",
+      "cache_hit": false,
+      "cache_key": "9be1d76886a856304b36cff1246c98c8582799cdb35bf5caff08a2884856efec",
+      "file": "chamber_cooling_outlet_temperature.pdf",
+      "runs": [
+        "Run4",
+        "Run6"
+      ],
+      "fraction": 0.48,
+      "width_tag": "__w48pct_76p8mm",
+      "verification": "PDF checksum verified, renderer checks passed",
+      "envelope_runs": [
+        "Run1",
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run4"
+      ]
+    },
+    {
+      "legends": [
+        {
+          "split": false,
+          "overlap_pixels": 0,
+          "boxes_pt": [
+            [
+              137.0192012598425,
+              128.7244094488189,
+              67.61071999999999,
+              48.27772000000001
+            ]
+          ]
+        },
+        {
+          "gap_clearance_pt": [
+            1.7640054724409366,
+            17.638021220472442
+          ],
+          "boxes_pt": [
+            [
+              60.38475751968509,
+              98.14195822834647,
+              137.75016999999997,
+              8.944429999999997
+            ]
+          ]
+        }
+      ],
+      "limits": [
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            -0.07033655489193874,
+            1.4770676527307136
+          ]
+        ],
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            -10.0,
+            40.0
+          ]
+        ]
+      ],
+      "size_mm": [
+        76.8,
+        95.8
+      ],
+      "clipping_risk": false,
+      "sha256": "556bdeda08c8eb46f842aed1dc5fe8859bced061821073e3738d15958bc981ca",
+      "cache_hit": false,
+      "cache_key": "301ce5132490d4a7cc8af8ca4eddf61ea4b1c24e6f58285cacf5cc777563c43b",
+      "file": "nozzle_cooling_mass_flow.pdf",
+      "runs": [
+        "Run4",
+        "Run6"
+      ],
+      "fraction": 0.48,
+      "width_tag": "__w48pct_76p8mm",
+      "verification": "PDF checksum verified, renderer checks passed",
+      "envelope_runs": [
+        "Run1",
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ]
+    },
+    {
+      "legends": [
+        {
+          "split": false,
+          "overlap_pixels": 0,
+          "boxes_pt": [
+            [
+              137.0192012598425,
+              128.7244094488189,
+              67.61071999999999,
+              48.27772000000001
+            ]
+          ]
+        },
+        {
+          "gap_clearance_pt": [
+            1.7640054724409366,
+            17.638021220472442
+          ],
+          "boxes_pt": [
+            [
+              60.38475751968509,
+              98.14195822834647,
+              137.75016999999997,
+              8.944429999999997
+            ]
+          ]
+        }
+      ],
+      "limits": [
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            0.046668287665610604,
+            1.2099546395467853
+          ]
+        ],
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            -10.0,
+            40.0
+          ]
+        ]
+      ],
+      "size_mm": [
+        76.8,
+        95.8
+      ],
+      "clipping_risk": false,
+      "sha256": "676025d0cbedcaa3f3af0adbd8641cc7f7f2c9831c10c1066f80bef3b3e0e661",
+      "cache_hit": false,
+      "cache_key": "3673784127ab442a8c2a679c13e81419613a6c1ad03e9c43bf716c3271fcf6a7",
+      "file": "nozzle_cooling_inlet_pressure.pdf",
+      "runs": [
+        "Run4",
+        "Run6"
+      ],
+      "fraction": 0.48,
+      "width_tag": "__w48pct_76p8mm",
+      "verification": "PDF checksum verified, renderer checks passed",
+      "envelope_runs": [
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ]
+    },
+    {
+      "legends": [
+        {
+          "split": false,
+          "overlap_pixels": 0,
+          "boxes_pt": [
+            [
+              137.0192012598425,
+              128.7244094488189,
+              67.61071999999999,
+              48.27772000000001
+            ]
+          ]
+        },
+        {
+          "gap_clearance_pt": [
+            1.7640054724409366,
+            17.638021220472442
+          ],
+          "boxes_pt": [
+            [
+              60.38475751968509,
+              98.14195822834647,
+              137.75016999999997,
+              8.944429999999997
+            ]
+          ]
+        }
+      ],
+      "limits": [
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            0.044754994409170766,
+            1.1925326916616248
+          ]
+        ],
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            -10.0,
+            40.0
+          ]
+        ]
+      ],
+      "size_mm": [
+        76.8,
+        95.8
+      ],
+      "clipping_risk": false,
+      "sha256": "c7cf499dbc21aa9fab17ce2c9f1e3d2aac602104b79c4a6f97f342973d0becca",
+      "cache_hit": false,
+      "cache_key": "ca27241dce8e140f9cba22ab68ec60a08c9c1eb5ea401e3be6449c1b79af07b4",
+      "file": "nozzle_cooling_outlet_pressure.pdf",
+      "runs": [
+        "Run4",
+        "Run6"
+      ],
+      "fraction": 0.48,
+      "width_tag": "__w48pct_76p8mm",
+      "verification": "PDF checksum verified, renderer checks passed",
+      "envelope_runs": [
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ]
+    },
+    {
+      "legends": [
+        {
+          "split": false,
+          "overlap_pixels": 0,
+          "boxes_pt": [
+            [
+              137.0192012598425,
+              128.7244094488189,
+              67.61071999999999,
+              48.27772000000001
+            ]
+          ]
+        },
+        {
+          "gap_clearance_pt": [
+            1.7640054724409366,
+            17.638021220472442
+          ],
+          "boxes_pt": [
+            [
+              60.38475751968509,
+              98.14195822834647,
+              137.75016999999997,
+              8.944429999999997
+            ]
+          ]
+        }
+      ],
+      "limits": [
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            0.39826078207863186,
+            1.042771673033083
+          ]
+        ],
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            -10.0,
+            40.0
+          ]
+        ]
+      ],
+      "size_mm": [
+        76.8,
+        95.8
+      ],
+      "clipping_risk": false,
+      "sha256": "0475cb04619a9fbe6d756e345d3f00fe75e384bc6880ecd38f7edd1b1a7a6c96",
+      "cache_hit": false,
+      "cache_key": "278a6cec9a0728ad4de3c9239b75c1dfe7929dcda20b64241d03e7c849a6144e",
+      "file": "nozzle_cooling_inlet_temperature.pdf",
+      "runs": [
+        "Run4",
+        "Run6"
+      ],
+      "fraction": 0.48,
+      "width_tag": "__w48pct_76p8mm",
+      "verification": "PDF checksum verified, renderer checks passed",
+      "envelope_runs": [
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ]
+    },
+    {
+      "legends": [
+        {
+          "split": false,
+          "overlap_pixels": 0,
+          "boxes_pt": [
+            [
+              137.0192012598425,
+              128.7244094488189,
+              67.61071999999999,
+              48.27772000000001
+            ]
+          ]
+        },
+        {
+          "gap_clearance_pt": [
+            1.7640054724409366,
+            17.638021220472442
+          ],
+          "boxes_pt": [
+            [
+              60.38475751968509,
+              98.14195822834647,
+              137.75016999999997,
+              8.944429999999997
+            ]
+          ]
+        }
+      ],
+      "limits": [
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            0.4595813807701104,
+            1.0130366424859663
+          ]
+        ],
+        [
+          [
+            -0.028225806451612906,
+            0.592741935483871
+          ],
+          [
+            -10.0,
+            40.0
+          ]
+        ]
+      ],
+      "size_mm": [
+        76.8,
+        95.8
+      ],
+      "clipping_risk": false,
+      "sha256": "46aeaaa6ac22083eb3a2ae8bcb6e686568548654babe19fbe124036ee08eb109",
+      "cache_hit": false,
+      "cache_key": "ac05a5297a0bcb0a184ade8602fd91a8f2c32344b5eacd01ad185e70027d504b",
+      "file": "nozzle_cooling_outlet_temperature.pdf",
+      "runs": [
+        "Run4",
+        "Run6"
+      ],
+      "fraction": 0.48,
+      "width_tag": "__w48pct_76p8mm",
+      "verification": "PDF checksum verified, renderer checks passed",
+      "envelope_runs": [
+        "Run5",
+        "Run6",
+        "Run7",
+        "Run8-Boot-Strap",
+        "Run2",
+        "Run3",
+        "Run4"
+      ]
+    }
+  ]
+}
