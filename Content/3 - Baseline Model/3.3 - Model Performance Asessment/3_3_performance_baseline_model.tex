@@ -1,0 +1,208 @@
+\section{Baseline Model Performance}
+
+To assess the predictive capabilities of the baseline model during start-up,
+simulation results are systematically compared with experimental data from
+the LUMEN hot-fire tests. The analysis quantifies the overall
+engine behaviour, including chamber pressure, turbopump shaft speeds, pump
+outlet pressures, cooling channel outlet temperatures, and mass flow rates.
+The most significant deviations are identified and subsequently investigated
+at subsystem level to determine their potential origins.
+
+
+The baseline assessment comprises eight investigated runs. Runs 4 and 6 span lower and higher thrust levels, and additional comparisons are provided in the appendix. The normalised absolute error and the relative error between the simulated values
+$x_{\mathrm{sim}}$ and the experimentally measured values
+$x_{\mathrm{exp}}$ are calculated as
+
+\noindent
+\begin{minipage}{0.47\textwidth}
+	\begin{equation}
+		\varepsilon_{\mathrm{abs,norm}}(t)
+		= \frac{x_{\mathrm{sim}}(t)-x_{\mathrm{exp}}(t)}
+		{x_{\mathrm{ref}}}.
+		\label{eq:absolute_normalized_model_error}
+	\end{equation}
+\end{minipage}%
+\hfill%
+\begin{minipage}{0.47\textwidth}
+	\begin{equation}
+		\varepsilon_{\mathrm{rel}}(t)
+		= \frac{x_{\mathrm{sim}}(t)-x_{\mathrm{exp}}(t)}
+		{|x_{\mathrm{exp}}(t)|}\cdot 100\,\%.
+		\label{eq:relative_model_error}
+	\end{equation}
+\end{minipage}
+
+Relative errors are omitted for zero and near-zero experimental values
+to avoid misleading deviations resulting from division by small
+denominators.
+
+
+% ================================================================
+% 1. CHAMBER PRESSURE AND SHAFT SPEED
+% ================================================================
+
+\subsubsection*{Chamber Pressure and Turbopump Shaft Speeds}
+\label{sec:validation_pressure_speed}
+
+\begin{figure}[H]
+	\centering
+	
+	% First row: chamber pressure
+	\includegraphics[width=0.75\textwidth]
+	{Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/chamber_pressure__w075pct_120mm.pdf}
+	
+	\par\vspace{0.3cm}
+	
+	% Second row: turbopump shaft speeds
+\makebox[\textwidth][s]{%
+	\includegraphics[width=0.48\textwidth]
+	{Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/fuel_shaft_speed__w048pct_76p8mm.pdf}%
+	\hfill%
+	\includegraphics[width=0.48\textwidth]
+	{Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/oxidizer_shaft_speed__w048pct_76p8mm.pdf}%
+}
+	
+	\caption{Comparison of normalized chamber pressure and
+		turbopump shaft speeds between experimental measurements
+		and simulation results for Runs 4 and 6.}
+	\label{fig:validation_pressure_speed_overview}
+\end{figure}
+
+The comparison shows significant deviations between the experimental
+and simulated chamber pressure and turbopump shaft speeds during
+transient operation.
+
+% TODO RESULTS: Quantify the chamber-pressure deviations.
+% TODO RESULTS: Quantify fuel and oxidizer shaft-speed deviations.
+% TODO RESULTS: Identify repeatable deviations across the runs.
+
+
+% ================================================================
+% 2. PUMP OUTLET PRESSURES
+% ================================================================
+
+\subsubsection*{Pump Outlet Pressures}
+\label{sec:validation_pump_pressures}
+
+\begin{figure}[H]
+	\centering
+	
+	\begin{minipage}[t]{0.48\textwidth}
+	\centering
+	\includegraphics[width=\linewidth]
+	{Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/oxidizer_pump_outlet_pressure__w048pct_76p8mm.pdf}
+	\label{fig:validation_oxidizer_pump_pressure}
+	\end{minipage}
+	\hfill%
+	\begin{minipage}[t]{0.48\textwidth}
+	\centering
+	\includegraphics[width=\linewidth]
+	{Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/fuel_pump_outlet_pressure__w048pct_76p8mm.pdf}
+	\label{fig:validation_fuel_pump_pressure}
+	\end{minipage}
+	
+	\caption{Comparison of oxidizer and fuel pump outlet
+		pressures for Runs 4 and 6, including the
+		corresponding deviations between simulation and
+		experiment.}
+	\label{fig:validation_pump_outlet_pressures}
+\end{figure}
+
+The outlet pressures of both the oxidizer and fuel pumps exhibit
+similar trends, with significant discrepancies between the simulated
+and experimental values during the start-up transient.
+
+% TODO RESULTS: Quantify the pump outlet pressure deviations.
+% TODO RESULTS: Evaluate their correlation with shaft-speed deviations.
+% TODO RESULTS: Identify the relevant time intervals.
+
+
+% ================================================================
+% 3. COOLING CHANNEL OUTLET TEMPERATURES
+% ================================================================
+
+\subsubsection*{Cooling Channel Outlet Temperatures}
+\label{sec:validation_cooling_temperatures}
+
+\begin{figure}[H]
+	\centering
+	
+	\begin{minipage}[t]{0.48\textwidth}
+	\centering
+	\includegraphics[width=\linewidth]
+	{Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/chamber_cooling_outlet_temperature__w048pct_76p8mm.pdf}
+	\label{fig:validation_chamber_cooling_temperature}
+	\end{minipage}
+	\hfill%
+	\begin{minipage}[t]{0.48\textwidth}
+	\centering
+	\includegraphics[width=\linewidth]
+	{Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/nozzle_cooling_outlet_temperature__w048pct_76p8mm.pdf}
+	\label{fig:validation_nozzle_cooling_temperature}
+	\end{minipage}
+	
+	\caption{Comparison of chamber and nozzle cooling
+		channel outlet temperatures between simulation
+		and experimental measurements, including the
+		corresponding deviations.}
+	\label{fig:validation_cooling_temperatures}
+\end{figure}
+
+The chamber cooling channel outlet temperature exhibits a large
+deviation at the beginning of start-up but reaches steady-state
+error margins relatively early during the transient. The nozzle
+cooling channel outlet temperature generally exhibits smaller
+deviations, except for the bootstrap run. However, the corresponding
+deviations require more time to converge towards their steady-state
+values.
+
+% TODO RESULTS: Quantify the temperature deviations separately.
+% TODO RESULTS: Evaluate differences in the transient temperature rise.
+% TODO RESULTS: Identify the relevant runs and time intervals.
+
+
+% ================================================================
+% 4. MASS FLOW RATES
+% ================================================================
+
+\subsubsection*{Mass Flow Rates}
+\label{sec:validation_mass_flows}
+
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=\textwidth]{Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/mass_flows_combined_relative_error__w100pct_160mm.pdf}
+	\caption{Relative errors in the simulated mass flow rates at the six valves during start-up. Shaded bands indicate the minimum and maximum errors across all investigated runs; lines indicate the mean errors.}
+	\label{fig:validation_massflow_relative_errors}
+\end{figure}
+
+Figure~\ref{fig:validation_massflow_overview} in Appendix~\ref{app:mass_flow_comparison}
+shows the measured and simulated mass flow rates alongside the relative errors.
+
+
+The mass flow deviations exhibit similar trends at all investigated
+locations, gradually converging throughout the start-up transient.
+The mass flow through the FCV in Run 5, however, exhibits larger
+deviations, a different transient behaviour, and slower convergence
+compared with the other investigated runs.
+
+
+% ================================================================
+% 5. OVERALL EVALUATION
+% ================================================================
+
+\subsubsection*{Overall Evaluation of the System Model}
+\label{sec:validation_overall_evaluation}
+
+The system-level comparison reveals discrepancies between the
+transient simulations of the Baseline Model and the corresponding
+experimental measurements. In particular, deviations in chamber
+pressure and turbopump shaft speeds suggest possible inaccuracies
+in the transient power balance or the dynamic coupling between
+subsystems.
+
+Pump outlet pressures, cooling channel outlet temperatures, and
+mass flow rates provide additional information for identifying
+potential sources of these discrepancies. The following sections
+therefore examine the individual subsystems and the underlying
+physical mechanisms in greater detail.

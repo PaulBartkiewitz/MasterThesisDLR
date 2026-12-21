@@ -1,0 +1,313 @@
+%--------------------------------------------------------------------------
+% ------------------- Thermal Inertia of the Piping System -----------------
+%--------------------------------------------------------------------------
+
+\section{Thermal Inertia of the Piping System}
+\label{sec:piping_thermal_inertia}
+
+The piping network links the engine’s subsystems and therefore governs the fluid’s thermodynamic state via hydraulic pressure losses and thermal exchange with the pipe walls and surrounding environment. These interactions become especially critical during start‑up, when the working fluid experiences rapid variations in temperature, pressure and mass‑flow rate. The present study concentrates on the methane piping that connects the outlet of the nozzle‑extension cooling channels to the inlets of both turbines, where the methane temperature rises significantly as it absorbs heat from the regenerative cooling system.
+
+As the methane flows towards the turbines, a portion of its thermal energy is transferred to the piping structure and the associated components. Experimental data indicate a temperature decrease of approximately \textcolor{red}{XX}\,K along this flow path during start‑up. The preceding model assessment reveals that this decrease is underestimated by the Baseline Model, resulting in an overprediction of turbine‑inlet temperatures during start‑up, whereas good agreement is obtained under steady‑state operating conditions. Consequently, the investigation focuses on improving the representation of the turbine-inlet piping system’s thermal inertia and initial conditions.
+
+
+%--------------------------------------------------------------------------
+% ------------------------- Turbine Inlet Piping ---------------------------
+%--------------------------------------------------------------------------
+
+\subsection{Turbine Inlet Piping}
+\label{subsec:turbine_inlet_piping}
+
+
+%--------------------------------------------------------------------------
+% ------------------------ Initial Thermal Conditions ----------------------
+%--------------------------------------------------------------------------
+
+\subsubsection{Initial Thermal Conditions}
+\label{subsubsec:piping_initial_thermal_conditions}
+
+The initialisation of the turbine inlet piping in the
+Baseline Model provides good agreement with the
+experimental fluid temperatures prior to ignition.
+However, as start-up progresses, the temperature increase
+of the methane is overpredicted.
+
+A reduction of the initial wall temperature improves
+the representation of the subsequent thermal transient,
+while introducing a temperature underprediction prior
+to ignition.
+
+This results in a trade-off between accurately
+reproducing the initial thermal conditions and the
+temperature evolution during and following turbopump
+ramp-up.
+
+Since the primary objective of the present investigation
+is the accurate prediction of the engine start-up
+behaviour, greater emphasis is placed on the temperature
+evolution following ignition.
+
+Consequently, a reduced initial wall temperature is
+adopted in the Improved Model. This temperature is
+interpreted as an effective initial condition rather
+than a direct representation of the actual temperature
+distribution within the piping structure.
+
+The necessity of this adjustment indicates limitations
+in the representation of the thermal behaviour of the
+piping system. In particular, an underestimation of
+its effective thermal capacity may contribute to the
+excessively rapid temperature increase observed in
+the Baseline Model.
+
+
+%--------------------------------------------------------------------------
+% ---------------------- Insufficient Thermal Inertia ----------------------
+%--------------------------------------------------------------------------
+
+\subsubsection{Insufficient Thermal Inertia}
+\label{subsubsec:piping_insufficient_thermal_inertia}
+
+The thermal response of the piping system during
+start-up depends on both the heat transfer between
+the working fluid and the surrounding structure and
+the thermal capacity of the structure itself.
+
+For a simplified lumped representation of an individual
+pipe wall segment, the transient energy balance can
+be expressed as
+\begin{equation}
+	C_{\mathrm{th}}
+	\frac{\mathrm{d}T_{\mathrm{wall}}}{\mathrm{d}t}
+	=
+	\dot{Q}_{\mathrm{fluid\rightarrow wall}}
+	-
+	\dot{Q}_{\mathrm{wall\rightarrow amb}},
+	\label{eq:piping_wall_energy_balance}
+\end{equation}
+where $C_{\mathrm{th}}$ denotes the thermal capacity
+of the pipe wall, defined as
+\begin{equation}
+	C_{\mathrm{th}}
+	=
+	m_{\mathrm{wall}}c_{p,\mathrm{wall}}.
+	\label{eq:piping_thermal_capacity}
+\end{equation}
+
+Under steady-state operating conditions, the temperature
+of the pipe wall remains constant. Consequently,
+Equation~\ref{eq:piping_wall_energy_balance} reduces to
+\begin{equation}
+	\dot{Q}_{\mathrm{fluid\rightarrow wall}}
+	=
+	\dot{Q}_{\mathrm{wall\rightarrow amb}}.
+	\label{eq:piping_steady_state_energy_balance}
+\end{equation}
+
+The thermal capacity therefore does not directly
+influence the steady-state energy balance. Instead,
+it determines the thermal response of the structure
+during transient operation.
+
+This distinction is consistent with the observed
+behaviour of the Baseline Model, which reproduces
+the turbine inlet temperatures under steady-state
+conditions but overpredicts their increase during
+start-up.
+
+The pipe wall thicknesses implemented in the Original
+Model are based on the geometric dimensions of the
+actual piping. However, the complete piping assembly
+includes additional metallic components whose thermal
+masses are not explicitly represented in the model.
+
+These components include valve bodies, flow manifolds,
+T-junctions, connecting flanges and other pipe fittings.
+
+During the initial heating of the piping system,
+these components absorb additional thermal energy
+from the methane. Their omission may therefore lead
+to an underestimation of the effective thermal capacity
+of the complete piping assembly.
+
+As a result, the simulated pipe walls heat up more
+rapidly, reducing the temperature difference between
+the methane and the surrounding structure earlier
+than in the actual engine. The resulting reduction
+in transient heat absorption may contribute to the
+observed overprediction of the turbine inlet
+temperatures.
+
+Although the good agreement under steady-state
+conditions supports the hypothesis of insufficient
+thermal inertia, it does not independently establish
+the accuracy of the individual heat transfer
+correlations.
+
+
+%--------------------------------------------------------------------------
+% ---------------------------- Model Adjustment ----------------------------
+%--------------------------------------------------------------------------
+
+\subsection{Model Adjustment}
+\label{subsec:piping_thermal_inertia_model_adjustment}
+
+To account for the additional thermal mass of the
+components that are not explicitly represented in
+the Baseline Model, the effective thermal capacity
+of the turbine inlet piping is increased.
+
+The thermal capacity of the complete piping assembly
+can conceptually be expressed as
+\begin{equation}
+	C_{\mathrm{th,eff}}
+	=
+	C_{\mathrm{th,pipes}}
+	+
+	\sum_{j=1}^{N_{\mathrm{comp}}}
+	C_{\mathrm{th},j},
+	\label{eq:piping_effective_thermal_capacity}
+\end{equation}
+where $C_{\mathrm{th,pipes}}$ denotes the thermal
+capacity of the existing pipe walls and
+$C_{\mathrm{th},j}$ represents the additional
+thermal capacity of an individual component.
+
+Rather than introducing separate thermal models
+for each valve, flange, manifold and pipe fitting,
+their combined thermal mass is represented through
+an increase in the equivalent wall thickness of
+the existing pipe components.
+
+The increased wall thickness consequently provides
+a simplified representation of the effective
+thermal capacity of the complete piping assembly.
+It does not represent a modification of the actual
+geometric dimensions of the engine piping.
+
+This approach distributes the additional thermal
+mass along the turbine inlet piping instead of
+resolving the individual thermal interactions
+at their respective physical locations.
+
+A more detailed modelling approach would require
+the introduction of separate thermal masses and
+heat transfer interfaces for the individual
+components. This would require additional information
+regarding their geometry, material properties and
+local thermal boundary conditions, while increasing
+the complexity and potentially the computational
+effort of the transient model.
+
+The selected approach therefore represents a
+compromise between physical detail, computational
+efficiency and the predictive capability required
+for the system-level investigation.
+
+In combination with the reduced initial wall
+temperature discussed in
+Section~\ref{subsubsec:piping_initial_thermal_conditions},
+the increased effective thermal capacity improves
+the representation of the transient heat absorption
+within the turbine inlet piping.
+
+% TODO: Document the original and revised equivalent
+%       wall thicknesses.
+%
+% TODO: Quantify the resulting increase in thermal
+%       capacity of the piping assembly.
+%
+% TODO: Document the original and revised initial
+%       wall temperatures.
+%
+% TODO: Verify whether modifying the wall thickness
+%       also influences the thermal conduction
+%       resistance and external heat transfer area
+%       in the EcosimPro implementation.
+
+
+%--------------------------------------------------------------------------
+% ---------------------- Assessment of the Improved Model ------------------
+%--------------------------------------------------------------------------
+
+\subsection{Assessment of the Improved Model}
+\label{subsec:piping_thermal_inertia_assessment}
+
+The effectiveness of the modified thermal representation
+of the turbine inlet piping is assessed by comparing
+the turbine inlet temperatures predicted by the
+Baseline Model and the Improved Model with the
+experimental data.
+
+Particular attention is given to the temperature
+evolution during and following the initial ramp-up
+phase, during which the influence of the thermal
+inertia of the piping system is most pronounced.
+
+\begin{figure}[H]
+	\centering
+	
+	\fbox{
+		\parbox[c][5cm][c]{0.9\linewidth}{
+			\centering
+			\textbf{Placeholder}\\[0.3cm]
+			Turbine Inlet Temperature Comparison\\[0.2cm]
+			Oxidizer Turbine / Fuel Turbine\\[0.2cm]
+			Baseline Model / Improved Model / Experiment
+		}
+	}
+	
+	\caption{Influence of the modified initial thermal
+		conditions and increased effective thermal capacity
+		of the turbine inlet piping on the predicted turbine
+		inlet temperatures during start-up.}
+	\label{fig:piping_thermal_inertia_assessment}
+\end{figure}
+
+The results presented in
+Figure~\ref{fig:piping_thermal_inertia_assessment}
+indicate an improvement in the prediction of the
+turbine inlet temperatures during start-up.
+
+While a minor temperature overshoot remains during
+the initial phase, the pronounced overprediction
+observed in the Baseline Model is substantially
+reduced.
+
+The reduced initial wall temperature introduces
+a larger deviation from the experimental data
+prior to ignition. However, this deviation is
+accepted in favour of an improved representation
+of the temperature evolution during engine
+start-up.
+
+% TODO: Quantify the reduction of the turbine inlet
+%       temperature residuals.
+%
+% TODO: Discuss potential differences between the
+%       oxidizer and fuel turbine inlet temperatures.
+%
+% TODO: Assess whether the previously established
+%       steady-state agreement is preserved.
+%
+% TODO: Investigate the individual influence of the
+%       initial temperature adjustment and increased
+%       equivalent wall thickness, if available.
+
+Due to the relevance of the turbine inlet temperature
+to the available turbine power, the improved thermal
+representation of the piping system is also expected
+to influence the prediction of the transient
+turbopump behaviour within the integrated Full Model.
+
+The corresponding influence on the turbine power,
+pump outlet pressures and combustion chamber pressure
+is investigated during the subsequent assessment
+of the integrated Improved Model.
+
+Although the selected approach improves the
+representation of the transient thermal behaviour,
+the distributed additional thermal mass remains
+a simplified approximation of the actual piping
+assembly. The local temperature distributions and
+individual thermal contributions of the omitted
+components are not resolved.
