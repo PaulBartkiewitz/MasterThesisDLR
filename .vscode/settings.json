@@ -1,16 +1,24 @@
-﻿{
-  "latex-workshop.latex.outDir": "${env:LOCALAPPDATA}/Codex/latex-build/Masterarbeit-DLR",
-  "latex-workshop.latex.autoBuild.run": "onSave",
-  "latex-workshop.latex.autoClean.run": "never",
-  "latex-workshop.latex.recipe.default": "first",
-  "latex-workshop.latex.recipes": [
-    {"name": "Thesis incremental latexmk", "tools": ["thesis-latexmk"]}
-  ],
-  "latex-workshop.latex.tools": [
-    {
-      "name": "thesis-latexmk",
-      "command": "latexmk",
-      "args": ["-pdf", "-interaction=nonstopmode", "-file-line-error", "-synctex=1", "%DOC%"]
-    }
-  ]
+{
+    "latex-workshop.latex.outDir": "C:/Users/paulb/AppData/Local/Codex/latex-build/Masterarbeit-DLR",
+    "latex-workshop.view.pdf.viewer": "tab",
+    "latex-workshop.view.pdf.watch.delay": 1000,
+    "latex-workshop.latex.autoBuild.run": "onSave",
+    "latex-workshop.latex.autoClean.run": "never",
+    "latex-workshop.latex.recipe.default": "first",
+    "latex-workshop.latex.recipes": [
+        {
+            "name": "Thesis incremental latexmk",
+            "tools": ["thesis-latexmk"]
+        }
+    ],
+    "latex-workshop.latex.tools": [
+        {
+            "name": "thesis-latexmk",
+            "command": "latexmk",
+            "args": [
+                "-pdf",
+                "%DOC%"
+            ]
+        }
+    ]
 }

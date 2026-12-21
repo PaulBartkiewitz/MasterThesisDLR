@@ -1,23 +1,25 @@
 
 \section{Model Architecture}
 
+
+
 The original transient system-level model of the LUMEN engine used in this work is based on the model developed and validated by Kurudzija et al. \cite{Kurudzija_Transient}. It is implemented in EcoSimPro using the European Space Propulsion System Simulation (ESPSS) toolkit, which provides predefined components for modelling liquid rocket propulsion systems.
 
 The model follows an object-oriented, lumped-parameter approach, in which individual engine components are represented by systems of differential and algebraic equations. The components are interconnected through ports exchanging mass, momentum and energy, allowing the coupled transient behaviour of the engine to be simulated.
 
-\begin{figure}[htbp]
-	\centering
-	\begin{minipage}[c]{0.43\textwidth}
-		The overall model shown in Figure~\ref{fig:schematic_baseline_LUMEN_model} consists of the oxidizer and fuel turbopumps, the thrust chamber assembly, the regenerative cooling channels, and the connecting feedlines and valves. The individual components are parameterized using geometrical information, component characteristics and experimental data from the LUMEN test campaigns. Further details on the development and validation of the Baseline Model are provided in \cite{Kurudzija_Transient}.
-	\end{minipage}
-	\hfill
-	\begin{minipage}[c]{0.52\textwidth}
-		\centering
-		\includegraphics[width=\linewidth]{Images/3_Baseline_Model_and_Methodology/3.1_Model_Architecture/screenshot_lumen_cycle_eldin.png}
-		\caption{Baseline LUMEN model architecture.}
-		\label{fig:schematic_baseline_LUMEN_model}
-	\end{minipage}%
-\end{figure}
+\noindent
+\begin{minipage}[t]{0.36\textwidth}
+\vspace{0pt}%
+The overall model shown in Figure~\ref{fig:schematic_baseline_LUMEN_model} consists of the oxidizer and fuel turbopumps, the thrust chamber assembly, the regenerative cooling channels, and the connecting feedlines and valves. The individual components are parameterized using geometrical information, component characteristics and experimental data from the LUMEN test campaigns. Further details on the development and validation of the Baseline Model are provided in \cite{Kurudzija_Transient}.
+\end{minipage}%
+\hfill%
+\begin{minipage}[t]{0.58\textwidth}
+\vspace{0pt}%
+\centering
+\includegraphics[width=\linewidth]{Images/3_Baseline_Model_and_Methodology/3.1_Model_Architecture/screenshot_lumen_cycle_eldin.png}
+\captionof{figure}{Baseline LUMEN model architecture.}
+\label{fig:schematic_baseline_LUMEN_model}
+\end{minipage}
 
 \paragraph{Simulation Setup}
 

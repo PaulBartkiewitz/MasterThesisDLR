@@ -5,20 +5,16 @@ simulation results are systematically compared with experimental data from
 the LUMEN hot-fire tests. The analysis quantifies the overall
 engine behaviour, including chamber pressure, turbopump shaft speeds, pump
 outlet pressures, cooling channel outlet temperatures, and mass flow rates.
-The most significant deviations are identified and subsequently investigated
-at subsystem level to determine their potential origins.
-
-
-The baseline assessment comprises eight investigated runs. Runs 4 and 6 span lower and higher thrust levels, and additional comparisons are provided in the appendix. The normalised absolute error and the relative error between the simulated values
+The baseline assessment comprises eight investigated runs, with additional comparisons provided in the appendix. The normalised absolute error and the relative error between the simulated values
 $x_{\mathrm{sim}}$ and the experimentally measured values
-$x_{\mathrm{exp}}$ are calculated as
+$x_{\mathrm{exp}}$ are calculated as follows, with $x_{\mathrm{ref}}$ denoting the reference value used for normalisation.
 
 \noindent
 \begin{minipage}{0.47\textwidth}
 	\begin{equation}
 		\varepsilon_{\mathrm{abs,norm}}(t)
 		= \frac{x_{\mathrm{sim}}(t)-x_{\mathrm{exp}}(t)}
-		{x_{\mathrm{ref}}}.
+		{x_{\mathrm{ref}}}
 		\label{eq:absolute_normalized_model_error}
 	\end{equation}
 \end{minipage}%
@@ -32,9 +28,9 @@ $x_{\mathrm{exp}}$ are calculated as
 	\end{equation}
 \end{minipage}
 
-Relative errors are omitted for zero and near-zero experimental values
+Relative errors are not calculated for zero and near-zero experimental values
 to avoid misleading deviations resulting from division by small
-denominators.
+denominators. Instead, the corresponding absolute errors are presented.
 
 
 % ================================================================
@@ -43,6 +39,14 @@ denominators.
 
 \subsubsection*{Chamber Pressure and Turbopump Shaft Speeds}
 \label{sec:validation_pressure_speed}
+
+Figure~\ref{fig:validation_pressure_speed_overview} compares the chamber
+pressure and turbopump shaft speeds. The comparison
+reveals substantial deviations between the experimental and simulated
+quantities during transient operation. During the early start-up,
+hereafter referred to as the ramp-up phase, the relative chamber-pressure
+error increases sharply, and the simulated chamber pressure rises earlier
+than the experimental value.
 
 \begin{figure}[H]
 	\centering
@@ -62,15 +66,23 @@ denominators.
 	{Images/3_Baseline_Model_and_Methodology/3.3_Baseline_Model_Performance/oxidizer_shaft_speed__w048pct_76p8mm.pdf}%
 }
 	
-	\caption{Comparison of normalized chamber pressure and
+	\caption{Comparison of chamber pressure and
 		turbopump shaft speeds between experimental measurements
-		and simulation results for Runs 4 and 6.}
+		and simulation results.}
 	\label{fig:validation_pressure_speed_overview}
 \end{figure}
 
-The comparison shows significant deviations between the experimental
-and simulated chamber pressure and turbopump shaft speeds during
-transient operation.
+The mean error reaches approximately
+\textcolor{red}{30\,\%} during this phase and subsequently decreases
+during the post-ramp-up phase, converging to approximately
+\textcolor{red}{5\,\%} under steady-state conditions. The relative errors
+of the oxidizer and fuel turbopump shaft speeds exhibit similar
+behaviour, reaching approximately \textcolor{red}{23\,\%} during the
+ramp-up phase before decreasing towards lower values during the
+post-ramp-up phase.
+
+
+The relative errors of the oxidizer and fuel turbopump shaft speeds exhibit similar behaviour, reaching approximately \textcolor{red}{23\,\%} during the ramp-up phase before decreasing towards lower values during the post-ramp-up phase.
 
 % TODO RESULTS: Quantify the chamber-pressure deviations.
 % TODO RESULTS: Quantify fuel and oxidizer shaft-speed deviations.
@@ -83,6 +95,15 @@ transient operation.
 
 \subsubsection*{Pump Outlet Pressures}
 \label{sec:validation_pump_pressures}
+
+Figure~\ref{fig:validation_pump_outlet_pressures} compares the oxidizer
+and fuel pump outlet pressures. Both quantities exhibit
+pronounced deviations during the ramp-up phase, with the mean relative
+error reaching approximately \textcolor{red}{40\,\%}. During the
+post-ramp-up phase, the errors decrease continuously as the simulated
+pressures approach the experimental values. Towards steady-state, the
+mean relative error decreases to approximately \textcolor{red}{5\,\%}
+for both pumps.
 
 \begin{figure}[H]
 	\centering
@@ -102,15 +123,11 @@ transient operation.
 	\end{minipage}
 	
 	\caption{Comparison of oxidizer and fuel pump outlet
-		pressures for Runs 4 and 6, including the
+		pressures, including the
 		corresponding deviations between simulation and
 		experiment.}
 	\label{fig:validation_pump_outlet_pressures}
 \end{figure}
-
-The outlet pressures of both the oxidizer and fuel pumps exhibit
-similar trends, with significant discrepancies between the simulated
-and experimental values during the start-up transient.
 
 % TODO RESULTS: Quantify the pump outlet pressure deviations.
 % TODO RESULTS: Evaluate their correlation with shaft-speed deviations.
@@ -123,6 +140,8 @@ and experimental values during the start-up transient.
 
 \subsubsection*{Cooling Channel Outlet Temperatures}
 \label{sec:validation_cooling_temperatures}
+
+Figure~\ref{fig:validation_cooling_temperatures} compares the chamber and nozzle cooling-channel outlet temperatures. The chamber cooling-channel outlet temperature shows a pronounced deviation at the beginning of start-up, followed by a comparatively rapid convergence of the relative error towards zero. The nozzle cooling-channel outlet temperature exhibits a delayed rise in the simulation relative to the experimental data. Consequently, its relative error remains elevated for longer and converges more gradually during the post-ramp-up phase.
 
 \begin{figure}[H]
 	\centering
@@ -148,13 +167,7 @@ and experimental values during the start-up transient.
 	\label{fig:validation_cooling_temperatures}
 \end{figure}
 
-The chamber cooling channel outlet temperature exhibits a large
-deviation at the beginning of start-up but reaches steady-state
-error margins relatively early during the transient. The nozzle
-cooling channel outlet temperature generally exhibits smaller
-deviations, except for the bootstrap run. However, the corresponding
-deviations require more time to converge towards their steady-state
-values.
+
 
 % TODO RESULTS: Quantify the temperature deviations separately.
 % TODO RESULTS: Evaluate differences in the transient temperature rise.
