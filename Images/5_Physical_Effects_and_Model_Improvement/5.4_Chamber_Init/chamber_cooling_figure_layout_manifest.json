@@ -1,0 +1,71 @@
+{
+  "version": "Chamber cooling correction 1.4",
+  "settings_version": "4.4.4",
+  "settings_sha256": "9e66c527ebfa23f4cce6dc93a4172d3040b2b2a373e4916755254ee2b652ee08",
+  "style_sheets": {},
+  "runs": [
+    "Run1",
+    "Run2",
+    "Run3",
+    "Run4",
+    "Run5",
+    "Run6",
+    "Run7",
+    "Run8-Boot-Strap"
+  ],
+  "selected_initialization_variants": {
+    "Run1": "default",
+    "Run2": "default",
+    "Run3": "default",
+    "Run4": "default",
+    "Run5": "default",
+    "Run6": "default",
+    "Run7": "default",
+    "Run8-Boot-Strap": "default"
+  },
+  "analysis_window_s": [
+    0.0,
+    5.0
+  ],
+  "grid_step_s": 0.01,
+  "normalized": true,
+  "reference_time_s": 62.0,
+  "reference_temperature_K": 436.1088,
+  "font_targets": {
+    "axis_labels": 12,
+    "ticks": 10,
+    "legends": 10,
+    "titles": 12,
+    "annotations": 10
+  },
+  "figures": [
+    {
+      "legends": [
+        {
+          "split": false,
+          "overlap_pixels": 0
+        }
+      ],
+      "limits": [
+        [
+          [
+            0.0,
+            0.08064516129032258
+          ],
+          [
+            -62.381762621504805,
+            60.75235070679544
+          ]
+        ]
+      ],
+      "size_mm": [
+        160.0,
+        88.0
+      ],
+      "clipping_risk": false,
+      "file": "chamber_cooling_outlet_temperature_relative_error_band_comparison.pdf",
+      "key": "754eb29d7e1ac5a7c97a6f79ff552824ae1eeb612bb50057daf5a1a88fbab948",
+      "sha256": "5aeddd284032cdd5189346491c6826cff0b74ddaa5c681e9f730cadc98c8424f"
+    }
+  ]
+}

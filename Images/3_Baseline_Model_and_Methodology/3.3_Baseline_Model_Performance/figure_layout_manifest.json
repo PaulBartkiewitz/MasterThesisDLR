@@ -4,10 +4,10 @@
   "thesis_text_width_mm": 160.0,
   "font_sizes_tex_pt": {
     "axis": 12.0,
-    "tick": 10.0,
-    "legend": 10.0,
+    "tick": 12.0,
+    "legend": 12.0,
     "title": 12.0,
-    "annotation": 10.0
+    "annotation": 12.0
   },
   "relative_error_display_limits_percent": [
     -20,
@@ -25,14 +25,14 @@
       "native_pdf_height_mm": 99.17441860465117,
       "font_sizes_tex_pt_at_target_width": {
         "axis": 12.0,
-        "tick": 10.0,
-        "legend": 10.0,
+        "tick": 12.0,
+        "legend": 12.0,
         "title": 12.0,
-        "annotation": 10.0
+        "annotation": 12.0
       },
       "layout_verified": true,
       "fonts_verified": true,
-      "pdf_sha256": "f0dfafc4749e948cf800f9f9a01b8b69c78add6d44378b7e04fdb55ead9a5760"
+      "pdf_sha256": "6b66ff2b12098fa9e8bc36a675e7a674dc37492c5613f0096b3bfe5a922c46dd"
     },
     {
       "path": "fuel_shaft_speed__w048pct_76p8mm.pdf",
@@ -45,14 +45,14 @@
       "native_pdf_height_mm": 99.17441860465117,
       "font_sizes_tex_pt_at_target_width": {
         "axis": 12.0,
-        "tick": 10.0,
-        "legend": 10.0,
+        "tick": 12.0,
+        "legend": 12.0,
         "title": 12.0,
-        "annotation": 10.0
+        "annotation": 12.0
       },
       "layout_verified": true,
       "fonts_verified": true,
-      "pdf_sha256": "af8786fd2243af32d0cd7aef39c1769b7e53b5c6ada510fb4456a50bf39247c4"
+      "pdf_sha256": "c2694399bc5418c2caa51d3214f2cfc1da40cbe8aba5423fa8ec38f8af86e6c5"
     },
     {
       "path": "oxidizer_shaft_speed__w048pct_76p8mm.pdf",
@@ -65,14 +65,14 @@
       "native_pdf_height_mm": 99.17441860465117,
       "font_sizes_tex_pt_at_target_width": {
         "axis": 12.0,
-        "tick": 10.0,
-        "legend": 10.0,
+        "tick": 12.0,
+        "legend": 12.0,
         "title": 12.0,
-        "annotation": 10.0
+        "annotation": 12.0
       },
       "layout_verified": true,
       "fonts_verified": true,
-      "pdf_sha256": "b93fa50b23b06454c4569358af6ccaee191f78120a1395d550e5c50a1b9351d9"
+      "pdf_sha256": "14522163cb9b82b046067f5cd04fc6b43506d1bb746520931e61ae8a51666faf"
     },
     {
       "path": "fuel_pump_outlet_pressure__w048pct_76p8mm.pdf",
@@ -85,14 +85,14 @@
       "native_pdf_height_mm": 99.17441860465117,
       "font_sizes_tex_pt_at_target_width": {
         "axis": 12.0,
-        "tick": 10.0,
-        "legend": 10.0,
+        "tick": 12.0,
+        "legend": 12.0,
         "title": 12.0,
-        "annotation": 10.0
+        "annotation": 12.0
       },
       "layout_verified": true,
       "fonts_verified": true,
-      "pdf_sha256": "afc91f0fd9c87fda29ed55bae36e79dca7d334d5983e43bf40e2a3ee2d429d1e"
+      "pdf_sha256": "f1650b9377a252270af97cbff602ec2578a3e05b3845efec8380b88d93752ba7"
     },
     {
       "path": "oxidizer_pump_outlet_pressure__w048pct_76p8mm.pdf",
@@ -105,14 +105,14 @@
       "native_pdf_height_mm": 99.17441860465117,
       "font_sizes_tex_pt_at_target_width": {
         "axis": 12.0,
-        "tick": 10.0,
-        "legend": 10.0,
+        "tick": 12.0,
+        "legend": 12.0,
         "title": 12.0,
-        "annotation": 10.0
+        "annotation": 12.0
       },
       "layout_verified": true,
       "fonts_verified": true,
-      "pdf_sha256": "814f6de817d55d152582db4807dcee926e34dfdd6a9dc32c020ebedd1502f6ba"
+      "pdf_sha256": "8242740e022c9c29e42dcbad8b3d6306a270ea47e12178e714e9fcf858c37e0e"
     },
     {
       "path": "chamber_cooling_outlet_temperature__w048pct_76p8mm.pdf",
@@ -125,14 +125,14 @@
       "native_pdf_height_mm": 99.17441860465117,
       "font_sizes_tex_pt_at_target_width": {
         "axis": 12.0,
-        "tick": 10.0,
-        "legend": 10.0,
+        "tick": 12.0,
+        "legend": 12.0,
         "title": 12.0,
-        "annotation": 10.0
+        "annotation": 12.0
       },
       "layout_verified": true,
       "fonts_verified": true,
-      "pdf_sha256": "fce53cfada187c9016562eecc2955c17f67b14185bc2090f65c59df2707594d6"
+      "pdf_sha256": "363b4f5b863b4ea82b47ad8740e0fce2c4671753fd1ea4f98204117e6a0b0d93"
     },
     {
       "path": "nozzle_cooling_outlet_temperature__w048pct_76p8mm.pdf",
@@ -145,14 +145,14 @@
       "native_pdf_height_mm": 99.17441860465117,
       "font_sizes_tex_pt_at_target_width": {
         "axis": 12.0,
-        "tick": 10.0,
-        "legend": 10.0,
+        "tick": 12.0,
+        "legend": 12.0,
         "title": 12.0,
-        "annotation": 10.0
+        "annotation": 12.0
       },
       "layout_verified": true,
       "fonts_verified": true,
-      "pdf_sha256": "8b1f47c8b4e7ef5292ab99e20b482b59daa63b2bf439b9fd2a0cec9eccef3f60"
+      "pdf_sha256": "ac7df41e85e3069ff4c6b21bb7038adbf4c7dd013a42ab10ec706a1256b9be37"
     },
     {
       "path": "mass_flows_combined_relative_error__w100pct_160mm.pdf",
@@ -165,14 +165,14 @@
       "native_pdf_height_mm": 125.0,
       "font_sizes_tex_pt_at_target_width": {
         "axis": 12.0,
-        "tick": 10.0,
-        "legend": 10.0,
+        "tick": 12.0,
+        "legend": 12.0,
         "title": 12.0,
-        "annotation": 10.0
+        "annotation": 12.0
       },
       "layout_verified": true,
       "fonts_verified": true,
-      "pdf_sha256": "c31920c7f28e4c578362b78c9104fec6ea9744836b5167efb8a4bcf8c9a1438d"
+      "pdf_sha256": "cd35c1ce952536b092d1cb1e99870d3e66864ff48c8cb9c0df56b34e9a55ff6f"
     }
   ],
   "rejected_layouts": []

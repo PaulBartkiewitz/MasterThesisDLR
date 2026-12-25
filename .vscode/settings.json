@@ -1,5 +1,5 @@
 {
-    "latex-workshop.latex.outDir": "C:/Users/paulb/AppData/Local/Codex/latex-build/Masterarbeit-DLR",
+    "latex-workshop.latex.outDir": "%DIR%",
     "latex-workshop.view.pdf.viewer": "tab",
     "latex-workshop.view.pdf.watch.delay": 1000,
     "latex-workshop.latex.autoBuild.run": "onSave",

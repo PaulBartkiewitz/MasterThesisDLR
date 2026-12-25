@@ -72,17 +72,15 @@ than the experimental value.
 	\label{fig:validation_pressure_speed_overview}
 \end{figure}
 
-The mean error reaches approximately
-\textcolor{red}{30\,\%} during this phase and subsequently decreases
-during the post-ramp-up phase, converging to approximately
-\textcolor{red}{5\,\%} under steady-state conditions. The relative errors
-of the oxidizer and fuel turbopump shaft speeds exhibit similar
-behaviour, reaching approximately \textcolor{red}{23\,\%} during the
-ramp-up phase before decreasing towards lower values during the
-post-ramp-up phase.
+Following ramp-up, the mean chamber-pressure error is approximately
+\textcolor{red}{30\,\%}. It then decreases during the post-ramp-up phase,
+converging to approximately \textcolor{red}{5\,\%} under steady-state
+conditions. For both turbopump shaft speeds, the mean relative error
+reaches approximately \textcolor{red}{23\,\%} shortly after ramp-up. It
+then decreases through the post-ramp-up phase, reaching approximately
+7\,\% towards the end of the displayed interval. The error bands indicate a spread between runs,
+particularly during the initial transient.
 
-
-The relative errors of the oxidizer and fuel turbopump shaft speeds exhibit similar behaviour, reaching approximately \textcolor{red}{23\,\%} during the ramp-up phase before decreasing towards lower values during the post-ramp-up phase.
 
 % TODO RESULTS: Quantify the chamber-pressure deviations.
 % TODO RESULTS: Quantify fuel and oxidizer shaft-speed deviations.
@@ -97,13 +95,14 @@ The relative errors of the oxidizer and fuel turbopump shaft speeds exhibit simi
 \label{sec:validation_pump_pressures}
 
 Figure~\ref{fig:validation_pump_outlet_pressures} compares the oxidizer
-and fuel pump outlet pressures. Both quantities exhibit
-pronounced deviations during the ramp-up phase, with the mean relative
-error reaching approximately \textcolor{red}{40\,\%}. During the
-post-ramp-up phase, the errors decrease continuously as the simulated
-pressures approach the experimental values. Towards steady-state, the
-mean relative error decreases to approximately \textcolor{red}{5\,\%}
-for both pumps.
+and fuel pump outlet pressures. For both pumps, the mean relative error
+rises to approximately 38\,\% during ramp-up, then decreases as the simulated
+pressures approach the measured values. Towards the end of the displayed
+interval, the mean error is approximately 7\,\%. These values are
+approximate readings from the plotted mean curves, not statistics
+calculated from the underlying time series. The error bands show a
+substantial spread between runs, particularly during the initial
+transient, so the mean does not describe every run equally well. The
 
 \begin{figure}[H]
 	\centering
@@ -141,7 +140,9 @@ for both pumps.
 \subsubsection*{Cooling Channel Outlet Temperatures}
 \label{sec:validation_cooling_temperatures}
 
-Figure~\ref{fig:validation_cooling_temperatures} compares the chamber and nozzle cooling-channel outlet temperatures. The chamber cooling-channel outlet temperature shows a pronounced deviation at the beginning of start-up, followed by a comparatively rapid convergence of the relative error towards zero. The nozzle cooling-channel outlet temperature exhibits a delayed rise in the simulation relative to the experimental data. Consequently, its relative error remains elevated for longer and converges more gradually during the post-ramp-up phase.
+Figure~\ref{fig:validation_cooling_temperatures} compares the normalised chamber and nozzle cooling-channel outlet temperatures, together with the error band and mean error across the investigated runs. The chamber outlet temperature exhibits an initial mean-error peak of approximately 28\,\%, after which the mean error converges towards zero and remains within a few percentage points of zero.
+
+At the nozzle outlet, the simulated temperature generally rises earlier than the measured temperature. The mean relative error reaches approximately 13\,\% during the early transient and remains positive for longer than at the chamber outlet, decreasing to approximately 2\,\% towards the end of the displayed interval. The error band indicates that individual runs can deviate substantially more than the mean.
 
 \begin{figure}[H]
 	\centering
@@ -193,11 +194,9 @@ Figure~\ref{fig:validation_massflow_overview} in Appendix~\ref{app:mass_flow_com
 shows the measured and simulated mass flow rates alongside the relative errors.
 
 
-The mass flow deviations exhibit similar trends at all investigated
-locations, gradually converging throughout the start-up transient.
-The mass flow through the FCV in Run 5, however, exhibits larger
-deviations, a different transient behaviour, and slower convergence
-compared with the other investigated runs.
+Figure~\ref{fig:validation_massflow_relative_errors} shows predominantly positive mean errors at all six valves after the initial fluctuations, indicating an overprediction of the mass flow rates. During the early post-ramp-up phase, the mean errors are approximately 33\,\% at the MOV, MFV, RAV, TFV and TOV, compared with approximately 20\,\% at the FCV. These values describe the early elevated portion of the mean curves and exclude the short initial excursions, some of which exceed the displayed range.
+
+The mean errors generally decrease thereafter, reaching approximately 3\,\% at the MOV, MFV and RAV and approximately 7\,\% at the FCV, TFV and TOV towards the end of the displayed interval. This reduction in the mean does not imply equally close agreement for every run: the FCV retains a particularly broad and irregular upper error band. The individual-run comparison in the appendix identifies larger deviations and slower convergence for the FCV in Run~5.
 
 
 % ================================================================
@@ -207,15 +206,8 @@ compared with the other investigated runs.
 \subsubsection*{Overall Evaluation of the System Model}
 \label{sec:validation_overall_evaluation}
 
-The system-level comparison reveals discrepancies between the
-transient simulations of the Baseline Model and the corresponding
-experimental measurements. In particular, deviations in chamber
-pressure and turbopump shaft speeds suggest possible inaccuracies
-in the transient power balance or the dynamic coupling between
-subsystems.
+The baseline model reproduces the broad evolution of the investigated start-up quantities, but the timing and magnitude of the transient response differ from the measurements. The early rise in chamber pressure, together with the shaft-speed and pump-outlet-pressure deviations, motivates an examination of the transient turbopump power balance and its coupling to the engine flow system. The predominantly positive mass-flow errors provide further evidence of an overly rapid system response, although the system-level comparison alone cannot establish which component is responsible.
 
-Pump outlet pressures, cooling channel outlet temperatures, and
-mass flow rates provide additional information for identifying
-potential sources of these discrepancies. The following sections
-therefore examine the individual subsystems and the underlying
-physical mechanisms in greater detail.
+The temperature comparisons additionally reveal differences in the thermal response: the chamber outlet exhibits a short, larger mean-error excursion, whereas the nozzle outlet retains a smaller positive mean error for longer. Initial thermal conditions, heat transfer and thermal storage therefore require assessment at subsystem level. These are possible contributors to the observed discrepancies, rather than causes established by the integrated comparison.
+
+Agreement generally improves during post-ramp-up, but the remaining spread between runs, particularly for the FCV mass flow, limits conclusions based on the mean alone. The following chapter therefore examines the individual subsystems to distinguish component-level discrepancies from effects of their coupling in the integrated model.
