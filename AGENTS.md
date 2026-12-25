@@ -22,7 +22,8 @@ scientific or structural modifications.
 - Identify inconsistencies rather than silently resolving them.
 - Ask before making significant structural changes.
 - Respect confidentiality requirements.
-- Do not upload project files to external services.
+- Do not upload project files to external services except for the
+  authorised GitHub repository specified in Section 9.
 
 ## 3. Scientific Writing Style
 
@@ -114,8 +115,13 @@ Do not modify the thesis template merely to suppress warnings.
 - Preserve unrelated user modifications.
 - Never discard uncommitted changes.
 - Never reset or rewrite Git history without explicit approval.
-- Do not automatically commit changes unless requested.
-- Do not push files to remote repositories.
+- After each completed set of thesis edits, rebuild the PDF, review
+  the changes and commit the relevant source files and assets.
+- Push each completed project update to origin/main after verifying
+  that origin points to github.com/PaulBartkiewitz/MasterThesisDLR.
+  Verify that the remote branch contains the commit.
+- Exclude unrelated edits, credentials and generated build files.
+  If synchronisation fails, preserve local work and report the issue.
 - Summarise modified files after completing a task.
 
 ## 10. Persistent Project Knowledge
