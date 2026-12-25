@@ -120,7 +120,9 @@ Do not modify the thesis template merely to suppress warnings.
 - Push each completed project update to origin/main after verifying
   that origin points to github.com/PaulBartkiewitz/MasterThesisDLR.
   Verify that the remote branch contains the commit.
-- Exclude unrelated edits, credentials and generated build files.
+- Include the latest successfully compiled main.pdf in each thesis
+  update and verify that the remote copy matches the local PDF.
+  Exclude unrelated edits, credentials and other generated build files.
   If synchronisation fails, preserve local work and report the issue.
 - Summarise modified files after completing a task.
 

@@ -27,9 +27,6 @@
 *.vrb
 *.xdv
 
-# Generated thesis PDF
-/main.pdf
-
 # Temporary and backup files
 *.bak
 *.tmp
