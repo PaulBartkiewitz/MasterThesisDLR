@@ -4,6 +4,15 @@
 \section{Pump Submodel Assessment}
 \label{subsec:pump_submodel_assessment}
 
+Figure~\ref{fig:schematic_pump_submodels} shows the oxidizer and fuel
+pump submodels. Both use the pump formulation described in
+Section~\ref{sec:pump_component_model}. Measured test bench conditions are imposed at inlet
+boundaries shortly upstream of the pumps. The rotational speed is
+prescribed within each pump model, and the downstream junction
+prescribes the mass flow rate through the pump. The simulated outlet
+pressures are compared with the experimental measurements, and the
+simulated pump powers are recorded for subsequent analysis.
+
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.8\textwidth]
@@ -12,10 +21,15 @@
 \label{fig:schematic_pump_submodels}
 \end{figure}
 
-Figures~\ref{fig:ox_pump_data_comparison} and
-\ref{fig:fuel_pump_data_comparison} compare the simulated and experimental
-outlet pressures of the oxidizer and fuel pumps across all investigated
-start-up sequences, together with the corresponding relative residuals.
+As shown in Figure~\ref{fig:pump_outlet_pressure_comparison}, the
+relative outlet pressure residuals decrease rapidly for both pumps
+shortly after initialisation.
+After ramp-up, the simulated outlet pressures of both pumps agree
+closely with the measurements, although the fuel pump residuals take
+longer to converge than those of the oxidizer pump. The oxidizer pump
+residuals remain consistent across all investigated runs and within
+the measurement uncertainty of the outlet pressure throughout the
+subsequent start-up phase.
 
 \begin{figure}[H]
 	\centering
@@ -24,36 +38,20 @@ start-up sequences, together with the corresponding relative residuals.
 		\centering
 		\includegraphics[width=\linewidth]
 		{Images/4_Sub_Model_Assessments/4.1_Pumps/oxidizer_pump_outlet_pressure_normalized__w48pct_76p8mm.pdf}
-		\caption{Oxidizer pump outlet pressure and relative residual.}
-		\label{fig:ox_pump_data_comparison}
 	\end{minipage}
 	\hfill
 	\begin{minipage}[t]{0.48\textwidth}
 		\centering
 		\includegraphics[width=\linewidth]
 		{Images/4_Sub_Model_Assessments/4.1_Pumps/fuel_pump_outlet_pressure_normalized__w48pct_76p8mm.pdf}
-		\caption{Fuel pump outlet pressure and relative residual.}
-		\label{fig:fuel_pump_data_comparison}
 	\end{minipage}
-	
+	\caption{Simulated and experimental outlet pressures and corresponding
+		residuals for the oxidizer pump (left) and fuel pump (right).}
+	\label{fig:pump_outlet_pressure_comparison}
+	\label{fig:ox_pump_data_comparison}
+	\label{fig:fuel_pump_data_comparison}
 \end{figure}
 
-The simulated outlet pressures generally show good agreement with the
-experimental data. To further quantify the observed deviations, the
-absolute residuals across all investigated runs are presented in
-Figures~\ref{fig:ox_pump_data_comparison} and
-\ref{fig:fuel_pump_data_comparison}.
-
-An initial peak in the absolute residuals is observed for both pumps
-immediately after initialization, followed by a rapid decrease.
-For the oxidizer pump, the residuals remain consistent across all
-investigated runs and within the measurement uncertainty of the outlet
-pressure throughout the subsequent start-up phase. The fuel pump
-similarly demonstrates good agreement with the experimental data
-following the initial ramp-up phase, although its residuals take
-longer to converge than those of the oxidizer pump.
-
-Overall, the results demonstrate sufficient predictive capability
-of the pump submodels under the prescribed experimental boundary
-conditions. Consequently, no modifications to the pump submodels
-are considered necessary at this stage of the investigation.
+The agreement with the experimental data under the prescribed boundary
+conditions indicates that no modifications to the pump submodels are
+necessary at this stage.

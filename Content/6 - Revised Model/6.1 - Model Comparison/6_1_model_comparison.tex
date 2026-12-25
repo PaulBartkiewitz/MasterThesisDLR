@@ -1,14 +1,40 @@
 
-\section{Comparison of the Original and Improved Engine Models}
+\section{Comparison of the Baseline Model and the Revised Model}
 \label{sec:integrated_model_comparison}
 
-This section evaluates the influence of the implemented
-modifications on the transient response of the integrated
-LUMEN engine model.
+Table~\ref{tab:revised_model_adjustments} summarises the changes
+incorporated into the Revised Model. To assess their combined effect
+on the transient engine response, predictions from both models are
+compared with experimental measurements.
 
-Both the original and improved models are compared
-against experimental measurements to assess the
-overall improvement in simulation accuracy.
+\begin{table}[htbp]
+    \centering
+    \caption{Modelling adjustments in the Revised Model relative to the Baseline Model.}
+    \label{tab:revised_model_adjustments}
+    \label{tab:piping_thermal_adjustments}
+    \begin{tabular}{@{}p{0.29\linewidth}p{0.54\linewidth}c@{}}
+        \toprule
+        Component & Adjustment & Section \\
+        \midrule
+        Turbines during ramp-up &
+        Corrected turbine power as a function of shaft speed for both turbopumps. &
+        \ref{sec:ramp_up} \\
+        \addlinespace
+        Turbines after ramp-up &
+        Applied a linear correction to turbine power based on inlet temperature. &
+        \ref{sec:turbine_power_overprediction} \\
+        \addlinespace
+        Turbine inlet piping &
+        Reduced the initial wall temperature and increased the equivalent
+        wall thickness to account for additional thermal mass. &
+        \ref{sec:piping_thermal_inertia} \\
+        \addlinespace
+        Chamber cooling channels &
+        Reduced the initial temperature of the chamber wall nodes to $128\,\mathrm{K}$. &
+        \ref{sec:cooling_channel_temperature_correction} \\
+        \bottomrule
+    \end{tabular}
+\end{table}
 
 
 \subsection{Overall Transient Behaviour}

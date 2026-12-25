@@ -1,9 +1,18 @@
 
-\section{Turbo Pumps - Spin Start}
+\section{Turbo Pumps - Ramp Up}
 \label{sec:turbo_pumps-ramp_up}
 
-The spin start is evaluted by using the integrated model \ref{fig:schematic_submodel_turbopumps_spin_start} of both turbopumps and the nitrogen supply system as well as the methane cooling channel interface. The system will be used later in this thesis again in order to evaluate the piping system in between the cooling channel outlet and the turbines inlet, see \ref{lab:piping_old_model_subsystem}
-.
+The ramp-up assessment uses the integrated model shown in
+Figure~\ref{fig:schematic_submodel_turbopumps_spin_start}, which includes
+both turbopumps, the nitrogen supply system and the methane cooling
+channel interface. The piping and the nitrogen used to start the
+turbines are assumed to be close to ambient temperature, so heat
+transfer is neglected. Since the turbines receive different fluids
+during ramp-up, the turbine mass flow is calculated using the
+prescribed nitrogen supply pressure and valve timings. When the methane
+pressure from the cooling channels exceeds the spin-start supply
+pressure, the check valve closes, ending spin start, and the engine
+continues to operate without the nitrogen supply.
 
 \begin{center}
 	\includegraphics[
@@ -13,12 +22,14 @@ The spin start is evaluted by using the integrated model \ref{fig:schematic_subm
 	\label{fig:schematic_submodel_turbopumps_spin_start}
 \end{center}
 
-In this analysis the pipes are considered close to ambient temperature as well as the nitrogen starting the turbines during spin start up. This is why the heat transfer is not taken into account here. In contradiction to the pump setup, the mass flow here is not a input variable for the turbines, since the mass flow is not fully correct due to the different fluids used. To account for this, the pressure is given in the nitrogen supply, as well as the valve timings. As soon as the pressure of the methane from the cooling channels is bigger then the one given by the spin start the engine is self sustaining and the spin starts ends automatically by the checkvalve closing.
 
 
-In the data which was evaluated the majority of the runs are started using the spin start system. It also includes another runs starting with boot-Strap to compare the behavior of both start up mechanism with the simulation predictions.
-
-First of all the nitrogen and methane mass flows are shown in order to get a first overview of the conditons inside the turbines. 
+Most of the investigated runs used nitrogen spin start. The dataset
+also includes bootstrap start-up, allowing the simulation predictions
+to be assessed against measurements for both start-up methods.
+Figure~\ref{fig:total_mass_flows_turbopumps_spin_start} shows the
+nitrogen and methane mass flow rates through the turbines during
+ramp-up.
 
 
 % TWO PLOTS SIDE BY SIDE (LEFT: OXIDIZER | RIGHT: FUEL)
@@ -32,9 +43,6 @@ First of all the nitrogen and methane mass flows are shown in order to get a fir
 	\label{fig:total_mass_flows_turbopumps_spin_start}
 \end{center}
 
-
-
-The analysis of the pumps bevorehand showed that all simulations predict the outlet pressure very well, so that the pumps are considered working corrctly in this analysis. This leads also to the evalution of the shaft speed of the turbopump and the outlet pressure in order to get an idea of the predictiove capability.
 
 
 % TWO PLOTS SIDE BY SIDE (LEFT: OXIDIZER | RIGHT: FUEL)
@@ -66,15 +74,14 @@ The analysis of the pumps bevorehand showed that all simulations predict the out
 		
 	\end{minipage}
 	
-	\caption{Shaft speed over time for the turbopumps}
+	\caption{Shaft speed over time for the turbopumps.}
 	\label{plot:turbopump_shaft_speed_spin_start_submodel}
 \end{figure}
 
-
-
-% TWO PLOTS SIDE BY SIDE (LEFT: OXIDIZER | RIGHT: FUEL)
-% Y-axis: Outlet Pressure
-% X-axis: Time
+In Figure~\ref{plot:turbopump_shaft_speed_spin_start_submodel}, the
+simulated shaft speeds rise earlier than measured for both turbopumps.
+The deviation is larger on the fuel side and decreases for both
+turbopumps towards the end of the ramp up phase.
 
 \begin{figure}[H]
 	\centering
@@ -101,9 +108,25 @@ The analysis of the pumps bevorehand showed that all simulations predict the out
 		
 	\end{minipage}
 	
-	\caption{Outlet pressure over time for the turbopumps. The oxidizer error envelope extends below the displayed lower limit.}
+	\caption{Outlet pressure over time for the turbopumps. The oxidizer
+		outlet pressure error envelope extends below the displayed lower limit.}
 	\label{plot:turbopump_outlet_pressure_spin_start_submodel}
 \end{figure}
 
 
-It is visible that the spin start mostly overpredicts the turbine outlet power, which is visible by the shaft speed overprediction and outlet pressure overprediction of the pumps.
+Figure~\ref{plot:turbopump_outlet_pressure_spin_start_submodel} shows
+an initial dip in oxidizer pump outlet pressure in both the simulation
+and the measurements. The subsequent pressure rise occurs earlier in
+the simulations for both pumps, with a larger deviation on the fuel side.
+
+In the isolated pump assessment (Section~\ref{subsec:pump_submodel_assessment}),
+the simulated outlet pressures were underpredicted during ramp-up. The
+coupled simulations overpredict shaft speeds
+(Figure~\ref{plot:turbopump_shaft_speed_spin_start_submodel}) and pump outlet
+pressures (Figure~\ref{plot:turbopump_outlet_pressure_spin_start_submodel})
+during ramp-up. The isolated pressure comparison alone is insufficient
+to assess the pump contribution to these deviations because the measured
+shaft speeds were prescribed. In the coupled model, pump torque contributes
+to the shaft torque balance and thus affects the predicted speeds and
+outlet pressures. This interaction is discussed in Chapter~5, specifically
+in Section~\ref{subsec:ramp_up_pump_characteristics}.

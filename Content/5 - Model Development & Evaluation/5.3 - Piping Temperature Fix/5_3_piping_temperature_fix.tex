@@ -1,0 +1,212 @@
+%--------------------------------------------------------------------------
+% ------------------- Thermal Inertia of the Piping System -----------------
+%--------------------------------------------------------------------------
+
+\section{Thermal Inertia of the Piping System}
+\label{sec:piping_thermal_inertia}
+
+During start-up, hot methane leaving the nozzle extension cooling channels
+loses heat to the initially cold turbine inlet piping and its surroundings.
+As shown in Section~\ref{lab:piping_old_model_subsystem}, the baseline piping submodel
+reproduces the measured fuel turbine inlet temperature well at steady state
+but overpredicts it during start-up. This temperature error contributes to
+the overprediction of turbine power and may also contribute to the observed
+overprediction of combustion chamber pressure. The following analysis examines
+the influence of the initial wall temperature and the thermal inertia of
+the piping.
+
+%--------------------------------------------------------------------------
+% ------------------------- Turbine Inlet Piping ---------------------------
+%--------------------------------------------------------------------------
+
+\subsection{Potential Sources of Temperature Overprediction}
+\label{subsec:turbine_inlet_piping}
+
+
+%--------------------------------------------------------------------------
+% ------------------------ Initial Thermal Conditions ----------------------
+%--------------------------------------------------------------------------
+
+\subsubsection{Initial Thermal Conditions}
+\label{subsubsec:piping_initial_thermal_conditions}
+
+The baseline piping submodel reproduces the measured methane temperature
+well before ignition. Lowering the initial wall temperature leads to an
+underprediction before ignition but improves agreement during and after
+ramp-up. Since the assessment focuses on the transient following ignition,
+the modified piping submodel uses the lower value as an effective initial
+condition. The actual temperature distribution within the piping may
+differ from this initial value.
+
+%--------------------------------------------------------------------------
+% ---------------------- Insufficient Thermal Inertia ----------------------
+%--------------------------------------------------------------------------
+
+\subsubsection{Potential Underestimation of Thermal Inertia}
+\label{subsubsec:piping_insufficient_thermal_inertia}
+
+Early in start-up, heat transfer from the methane to the pipe walls
+and connected components dominates the thermal response of the piping
+system. Heat loss to the surroundings is initially small because the
+piping temperature is close to ambient.
+For a simplified lumped representation of an individual
+pipe wall segment, the transient energy balance and
+the wall thermal capacity $C_{\mathrm{th}}$ are given by
+
+\noindent
+\begin{minipage}[t]{0.61\linewidth}
+\vspace{0pt}
+\setlength{\abovedisplayshortskip}{\abovedisplayskip}
+\begin{equation}
+	C_{\mathrm{th}}
+	\frac{\mathrm{d}T_{\mathrm{wall}}}{\mathrm{d}t}
+	=
+	\dot{Q}_{\mathrm{fluid\rightarrow wall}}
+	-
+	\dot{Q}_{\mathrm{wall\rightarrow amb}},
+	\label{eq:piping_wall_energy_balance}
+\end{equation}
+\end{minipage}\hfill%
+\begin{minipage}[t]{0.36\linewidth}
+\vspace{0pt}
+\setlength{\abovedisplayshortskip}{\abovedisplayskip}
+\begin{equation}
+	\vphantom{\frac{\mathrm{d}T_{\mathrm{wall}}}{\mathrm{d}t}}
+	C_{\mathrm{th}}
+	=
+	m_{\mathrm{wall}}c_{p,\mathrm{wall}}.
+	\label{eq:piping_thermal_capacity}
+\end{equation}
+\end{minipage}
+
+Under steady-state operating conditions, the temperature
+of the pipe wall remains constant. Consequently,
+Equation~\ref{eq:piping_wall_energy_balance} reduces to
+\begin{equation}
+	\dot{Q}_{\mathrm{fluid\rightarrow wall}}
+	=
+	\dot{Q}_{\mathrm{wall\rightarrow amb}}.
+	\label{eq:piping_steady_state_energy_balance}
+\end{equation}
+
+The thermal capacity affects the rate at which the wall heats up but
+drops out of the steady-state balance. An underestimated thermal capacity
+could therefore explain why the simulated methane temperature rises too
+rapidly despite good agreement at steady state. This agreement alone
+does not establish the accuracy of the heat transfer correlations.
+
+The baseline piping submodel uses the actual pipe wall thicknesses but omits the
+thermal masses of valve bodies, manifolds, T-junctions, flanges and other
+fittings. These components absorb heat from the methane during start-up.
+Omitting them may cause the simulated walls to warm too quickly. The
+temperature difference between the methane and the walls would then
+decrease too early, reducing heat transfer from the methane and increasing
+the predicted turbine inlet temperature.
+
+%--------------------------------------------------------------------------
+% ---------------------------- Model Adjustment ----------------------------
+%--------------------------------------------------------------------------
+
+\subsection{Model Adjustment}
+\label{subsec:piping_thermal_inertia_model_adjustment}
+
+The effective thermal capacity of the piping assembly comprises the
+thermal capacity of the pipe walls and the contributions of the
+$N_{\mathrm{comp}}$ additional components,
+
+\begin{equation}
+	C_{\mathrm{th,eff}}
+	=
+	C_{\mathrm{th,pipes}}
+	+
+	\sum_{j=1}^{N_{\mathrm{comp}}}
+	C_{\mathrm{th},j},
+	\label{eq:piping_effective_thermal_capacity}
+\end{equation}
+where $C_{\mathrm{th,pipes}}$ denotes the thermal
+capacity of the existing pipe walls and
+$C_{\mathrm{th},j}$ represents the additional
+thermal capacity of an individual component.
+
+The modified piping submodel represents the combined thermal mass of
+these components by increasing the equivalent wall thickness of the
+existing pipes. This modelling parameter distributes the additional
+thermal mass along the pipes while the physical dimensions of the engine
+remain unchanged. Resolving each component separately would require
+further data on its geometry, material properties and local thermal
+boundary conditions. The resulting increase in model complexity would
+also be expected to substantially increase the computational time
+required for transient simulations.
+
+% TODO: Document the original and revised equivalent
+%       wall thicknesses.
+%
+% TODO: Quantify the resulting increase in thermal
+%       capacity of the piping assembly.
+%
+% TODO: Document the original and revised initial
+%       wall temperatures.
+%
+% TODO: Verify whether modifying the wall thickness
+%       also influences the thermal conduction
+%       resistance and external heat transfer area
+%       in the EcosimPro implementation.
+
+
+%--------------------------------------------------------------------------
+% ---------------------- Assessment of the Modified Piping Submodel ------------------
+%--------------------------------------------------------------------------
+
+\subsection{Assessment of the Modified Piping Submodel}
+\label{subsec:piping_thermal_inertia_assessment}
+
+Figure~\ref{fig:piping_thermal_inertia_assessment} compares the relative
+errors in fuel turbine inlet temperature for the baseline and modified
+piping submodels, labelled \emph{Original} and \emph{Improved}, respectively.
+The curves show the
+mean error across the investigated runs, and the shaded bands span the
+minimum and maximum errors. The comparison focuses on the fuel turbine
+because inlet temperature measurements were unavailable for the oxidizer
+turbine.
+
+\begin{figure}[H]
+	\centering
+	
+	\includegraphics[width=\linewidth]
+		{Images/5_Physical_Effects_and_Model_Improvement/5.3_Turbine_Inlet_Tubes/fuel_turbine_inlet_temperature_relative_error_comparison__w100pct_160mm.pdf}
+	
+	\caption{Relative errors in fuel turbine inlet temperature before and
+        after adjustment of the piping submodel.}
+
+\label{fig:piping_thermal_inertia_assessment}
+\end{figure}
+
+The modified piping submodel initially underpredicts the temperature
+more strongly than the baseline piping submodel. Following ramp-up, however,
+the mean relative error approaches zero much earlier, while the baseline
+submodel continues to overpredict the temperature. The modified submodel
+also generally shows a narrower spread between runs during this period.
+Towards the end of the plotted interval, the mean errors converge to
+similar values. This trend is consistent with the transient influence
+of thermal capacity described by
+Equations~\eqref{eq:piping_wall_energy_balance}--\eqref{eq:piping_steady_state_energy_balance}.
+
+% TODO: Quantify the reduction of the turbine inlet
+%       temperature residuals.
+%
+% TODO: Discuss potential differences between the
+%       oxidizer and fuel turbine inlet temperatures.
+%
+% TODO: Assess whether the previously established
+%       steady-state agreement is preserved.
+%
+% TODO: Investigate the individual influence of the
+%       initial temperature adjustment and increased
+%       equivalent wall thickness, if available.
+
+The comparison shows the combined effect of both adjustments and does
+not isolate their individual contributions. The distributed thermal
+mass also leaves the local temperature of each fitting unresolved.
+The effects on turbine power, pump outlet pressures and combustion
+chamber pressure are assessed in Chapter~6 after integration of the
+modified piping submodel into the Revised Model.

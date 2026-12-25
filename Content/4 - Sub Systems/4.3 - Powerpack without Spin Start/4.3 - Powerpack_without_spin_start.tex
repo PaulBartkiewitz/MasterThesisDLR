@@ -2,7 +2,7 @@
 % ---------------------- Turbopumps - Without Spin Start ------------------
 %--------------------------------------------------------------------------
 \newpage
-\section{Turbopumps -- Without Spin Start}
+\section{Turbo Pumps - After Ramp Up}
 \label{sec:tp_without_spin_start}
 
 An independent assessment of the turbine submodels is not feasible due
@@ -14,7 +14,10 @@ The subsystem incorporates only the piping elements required for
 numerically stable operation. This approach minimises the influence
 of heat transfer and pressure losses within the turbine inlet piping,
 allowing the investigation to focus on the predictive capability of
-the turbopump submodels themselves.
+the turbopump submodels themselves. In contradiction to the ramp-up model, 
+this model directly uses the measured mass flow as an inlet condition and 
+can be simplified. This is possible since only methane is exisiting in the 
+pipeing system at all times and data for the mass flow in general is available.
 
 %--------------------------------------------------------------------------
 % ----------------------------- Submodel Schematic ------------------------
@@ -32,17 +35,12 @@ the turbopump submodels themselves.
 \end{center}
 
 The assessment focuses on the transient engine operation following
-the spin-start phase, which was investigated separately in the
-preceding section. It should be noted that due to the absence
+the ramp-up phase. It should be noted that due to the absence
 of experimental oxidizer turbine inlet temperature measurements,
-the measured fuel turbine inlet temperature is used as a reference
-for the oxidizer turbine inlet.
-
+the measured fuel turbine inlet temperature is used for the oxidizer turbine inlet. 
 The predictive capability of the coupled turbopump submodels is
 assessed based on the shaft speeds, pump outlet pressures, and
-turbine shaft powers. Figure~\ref{plot:turbopump_shaft_speed_no_spin_start_submodel}
-compares the simulated and experimental shaft speeds of the fuel
-and oxidizer turbopumps, together with the corresponding residuals.
+turbine shaft powers.
 
 \begin{figure}[H]
 	\centering
@@ -70,19 +68,10 @@ and oxidizer turbopumps, together with the corresponding residuals.
 	\label{plot:turbopump_shaft_speed_no_spin_start_submodel}
 \end{figure}
 
-The simulated shaft speeds reproduce the general trend of the
-experimental data. However, pronounced deviations are observed during
-the transient phase following spin start. A similar behaviour is
-observed for the fuel and oxidizer turbopumps, indicating a common
-deficiency in the representation of the transient system dynamics.
-
-%--------------------------------------------------------------------------
-% --------------------------- Pump Outlet Pressure ------------------------
-%--------------------------------------------------------------------------
-
-The influence of the shaft speed deviations on the pump performance
-is investigated by comparing the simulated and experimental pump
-outlet pressures in
+The simulated shaft speeds follow the general trend of the experimental
+data, although significant deviations occur at the beginning of the investiagted timeframe. 
+To assess how these deviations affect pump performance,
+the simulated and measured pump outlet pressures are compared in
 Figure~\ref{plot:turbopump_outlet_pressure_no_spin_start_submodel}.
 
 \begin{figure}[H]

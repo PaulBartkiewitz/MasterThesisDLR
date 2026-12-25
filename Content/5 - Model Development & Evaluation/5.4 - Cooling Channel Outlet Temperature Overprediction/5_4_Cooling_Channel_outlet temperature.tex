@@ -93,15 +93,16 @@ wall node can be approximated as
 	=
 	m_{\mathrm{wall}}c_{p,\mathrm{wall}}
 	\left(
-	T_{\mathrm{wall},0,\mathrm{imp}}
+	T_{\mathrm{wall},0,\mathrm{rev}}
 	-
-	T_{\mathrm{wall},0,\mathrm{orig}}
+	T_{\mathrm{wall},0,\mathrm{base}}
 	\right),
 	\label{eq:cooling_channel_initial_thermal_energy}
 \end{equation}
 where $m_{\mathrm{wall}}$ denotes the mass represented
 by the wall node and $c_{p,\mathrm{wall}}$ its specific
-heat capacity.
+heat capacity. The subscripts $\mathrm{rev}$ and $\mathrm{base}$
+refer to the Revised Model and the Baseline Model, respectively.
 A lower initial wall temperature reduces the thermal
 energy initially stored within the chamber structure.
 Under otherwise comparable operating conditions, this
@@ -109,79 +110,48 @@ reduces the heat transfer to the methane and may
 therefore mitigate the outlet temperature
 overshoot observed during ramp-up.
 
-% TODO: Document the original and revised values
-%       of the initial wall temperature T_o.
+Lowering the initial wall temperature in the isolated cooling channel
+submodel did not yield a clear improvement. The initial wall temperature
+was therefore selected using the integrated Revised Model. All other
+submodel adjustments described in Sections~\ref{sec:ramp_up}
+to~\ref{sec:piping_thermal_inertia} were active throughout this process
+so that each trial accounted for their coupled effects on the cooling
+channel operating conditions.
 
-However, the influence of this adjustment differs
-between the isolated cooling channel submodel and
-the integrated engine model. While the boundary
-conditions of the isolated submodel are prescribed
-independently of the surrounding engine components,
-the corresponding operating conditions within the
-integrated engine model result from the coupled transient behaviour
-of the engine.
-An improvement is observed within the integrated
-engine model, whereas an equivalent improvement has
-not been demonstrated for the isolated submodel.
-The underlying cause of this difference has not
-been conclusively identified.
-Consequently, the observed improvement cannot be
-attributed exclusively to the direct reduction in
-heat transfer from the chamber walls. The interaction
-with the surrounding engine components must also
-be considered.
+The initial wall temperature was varied iteratively. For each trial,
+the mean relative error in the cooling channel outlet temperature was
+examined across the eight runs. The aim was to bring the mean error
+close to zero as early as possible after the initial underprediction.
+Comparing the error histories led to the selection
+of \texttt{T\_o}~=~$128\,\mathrm{K}$ for the chamber wall nodes.
 
 
 %--------------------------------------------------------------------------
-% ---------------------- Assessment of the Improved Model ------------------
+% ---------------------- Integrated Model Comparison -----------------------
 %--------------------------------------------------------------------------
 
-\subsection{Assessment of the Improved Model}
+\subsection{Assessment of the Integrated Engine Models}
 \label{subsec:cooling_channel_model_assessment}
 
-The effectiveness of the modified initial wall temperature
-is assessed within the integrated engine model.
-Reducing the initial wall temperature mitigates the
-overprediction of the cooling channel outlet
-temperature during ramp-up. Although the initial
-temperature underprediction remains, the subsequent
-temperature residual approaches zero rather than
-exhibiting the overshoot observed in the
-Baseline Model.
-
-The remaining initial underprediction indicates that
-the adjustment of the initial wall temperature alone
-is insufficient to reproduce the complete thermal
-behaviour during the initial phase of start-up.
-This discrepancy may be associated with the previously
-discussed uncertainties in the initial fluid conditions
-and the prescribed boundary conditions.
-
-
-%--------------------------------------------------------------------------
-% ----------------------- Assessment Placeholder ---------------------------
-%--------------------------------------------------------------------------
+Figure~\ref{fig:cooling_channel_temperature_assessment} compares the
+chamber cooling channel outlet temperatures predicted by the integrated
+Baseline Model and Revised Model with the measurements. The legend
+identifies these models as \emph{Original Model} and \emph{Improved Model},
+respectively. The curves show the mean relative error across the eight
+runs, and the shaded bands span the minimum and maximum errors at each
+time step.
 
 \begin{figure}[H]
 	\centering
 	
-	\fbox{
-		\parbox[c][5cm][c]{0.9\linewidth}{
-			\centering
-			\textbf{Placeholder}\\[0.3cm]
-			Chamber Cooling Channel Outlet Temperature\\[0.2cm]
-			Baseline Model / Improved Model / Experiment
-		}
-	}
+	\includegraphics[width=\linewidth]
+		{Images/5_Physical_Effects_and_Model_Improvement/5.4_Chamber_Init/chamber_cooling_outlet_temperature_relative_error_band_comparison.pdf}
 	
-	\caption{Comparison of the simulated and experimental
-		chamber cooling channel outlet temperatures during
-		engine start-up.}
+	\caption{Relative errors in chamber cooling channel outlet temperature
+		during start-up for the Baseline Model and the Revised Model.}
 	\label{fig:cooling_channel_temperature_assessment}
 \end{figure}
 
-% TODO: Insert the comparison figure.
-%
 % TODO: Quantify the reduction of the temperature overshoot.
 %
 % TODO: Discuss the remaining initial underprediction.
@@ -190,23 +160,15 @@ and the prescribed boundary conditions.
 %       wall temperature from the other model adjustments.
 
 
-Since the temperature deviations are primarily
-limited to the initial ramp-up phase, the influence of
-the modified initial wall temperature is expected to
-decrease as start-up progresses.
-The subsequent thermal behaviour of the cooling channels
-is increasingly governed by the combustion-side heat
-input and the coolant flow conditions rather than the
-initial thermal state of the chamber structure.
-This behaviour is also observed in the integrated
-simulations of the Improved Model, in which the
-adjustment has only a limited influence on the
-subsequent engine operation.
+Both models initially underpredict the outlet temperature. The initial
+underprediction is larger and persists longer in the Revised Model.
+The mean error of the Baseline Model passes through zero and then
+reaches a positive peak during ramp-up. In the Revised Model, the mean
+error approaches zero with only a small subsequent overshoot. Towards
+the end of the plotted interval, the mean errors of both models converge.
 
-The adjustment therefore primarily improves the
-representation of the initial thermal transient
-without substantially altering the subsequent
-engine behaviour. Nevertheless, uncertainties
-regarding the initial fluid conditions and the
-different response of the isolated and integrated
-models remain.
+The comparison captures the combined effect of all modifications in
+the Revised Model. The reduction in overshoot therefore cannot be
+attributed to the lower initial wall temperature alone. Uncertainty
+in the initial state of the methane within the channels may also
+contribute to the remaining underprediction.
