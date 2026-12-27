@@ -22,9 +22,8 @@ that decreases as start-up progresses. Through the thermal coupling of
 the expander-bleed cycle, this overprediction may contribute
 to excessive turbine power and affect turbopump speeds,
 pump outlet pressures and combustion chamber pressure.
-Unlike the turbine power discrepancy investigated in
-Section~\ref{sec:turbine_power_overprediction}, these
-temperature deviations are primarily limited to ramp-up.
+The overprediction peaks during ramp-up and persists
+into the early post-ramp-up phase.
 The following investigation therefore examines the initial
 thermal conditions of the chamber cooling channels and
 their influence on the predicted outlet temperature.
@@ -118,7 +117,7 @@ energy initially stored within the chamber structure.
 Under otherwise comparable operating conditions, this
 reduces the heat transfer to the methane and may
 therefore mitigate the outlet temperature
-overshoot observed during ramp-up.
+overshoot during ramp-up and shortly thereafter.
 
 Lowering the initial wall temperature in the isolated cooling channel
 submodel did not yield a clear improvement. As the simulation
@@ -127,8 +126,8 @@ the initial wall temperature was adjusted manually in the
 integrated Revised Model. For each trial, the relative error in
 the cooling channel outlet temperature was averaged across the
 eight runs at each time step. The initial wall temperature was
-reduced until the maximum positive value of this mean error
-during ramp-up was only a few per cent. This adjustment reduced
+reduced until the peak positive mean error was limited
+to a few per cent. This adjustment reduced
 the initial wall temperature \texttt{T\_o} of the chamber cooling
 channels from $180\,\mathrm{K}$ in the Baseline Model to
 $128\,\mathrm{K}$ in the Revised Model.
@@ -155,8 +154,7 @@ assessed separately.
 
 \begin{figure}[H]
 	\centering
-	% The exported legend is clipped at the right edge. The caption provides the key.
-	\includegraphics[width=\linewidth,trim=0 0 0 23mm,clip]
+	\includegraphics[width=\linewidth]
 		{Images/5_Physical_Effects_and_Model_Improvement/5.4_Chamber_Init/chamber_cooling_outlet_temperature_relative_error_band_comparison.pdf}
 	\caption[Relative errors in chamber cooling channel outlet temperature
 		during start-up]{Relative error in chamber cooling channel outlet
@@ -173,8 +171,9 @@ and reaches a slightly lower positive peak than that of the Baseline
 Model. However, the mean error subsequently remains positive for
 longer. Around the peak, even the lower edge of the blue band lies
 above zero, indicating that all eight runs overpredict the outlet
-temperature. The preceding modifications therefore leave a systematic
-overshoot during ramp-up.
+temperature. The mean error of the Revised Model remains positive
+beyond the end of ramp-up at $\tau = 0.045$ and gradually decreases
+during the early post-ramp-up phase.
 
 Reducing the initial wall temperature to $128\,\mathrm{K}$ largely
 eliminates this overshoot in the mean. The reduction comes at the
@@ -183,6 +182,6 @@ By the time the mean error at $180\,\mathrm{K}$ reaches its maximum,
 the mean error at $128\,\mathrm{K}$ is still negative. It then
 approaches zero, although individual runs still overpredict the
 outlet temperature. Towards the end of the interval, the two
-Revised Model curves converge. The benefit of the lower initial
-wall temperature is thus concentrated in the overshoot phase
-and does not extend to the earliest part of start-up.
+Revised Model curves converge. The lower initial wall temperature
+therefore reduces the overprediction during ramp-up and into
+early post-ramp-up, but increases the initial underprediction.
