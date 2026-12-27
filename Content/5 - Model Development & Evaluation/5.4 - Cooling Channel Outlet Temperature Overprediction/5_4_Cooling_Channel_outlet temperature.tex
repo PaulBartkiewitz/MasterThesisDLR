@@ -141,13 +141,28 @@ $128\,\mathrm{K}$ in the Revised Model.
 \subsection{Assessment of the Integrated Engine Models}
 \label{subsec:cooling_channel_model_assessment}
 
-Figure~\ref{fig:cooling_channel_temperature_assessment} compares the
-chamber cooling channel outlet temperatures predicted by the integrated
-Baseline Model and Revised Model with the measurements. The legend
-identifies these models as \emph{Original Model} and \emph{Improved Model},
-respectively. The curves show the mean relative error across the eight
-runs, and the shaded bands span the minimum and maximum errors at each
-time step.
+The key question is whether the chamber cooling channel outlet
+temperature is still overpredicted after the modifications described
+in Sections~\ref{sec:ramp_up} to~\ref{sec:piping_thermal_inertia}.
+These modifications can affect the conditions at the cooling channel
+inlet through the coupling between the feed system and the chamber.
+The overshoot in the Baseline Model alone therefore provides
+insufficient evidence for reducing the initial wall temperature.
+
+The assessment distinguishes three configurations of the integrated
+engine model. The Baseline Model and the Revised Model incorporating
+the changes up to Section~\ref{sec:piping_thermal_inertia} both use
+an initial wall temperature of $180\,\mathrm{K}$. Comparing these
+configurations establishes how the preceding modifications affect
+the outlet temperature error. In the third configuration, the initial
+wall temperature of the Revised Model is reduced to $128\,\mathrm{K}$,
+with all other settings unchanged. The difference between the two
+Revised Model configurations thus isolates the effect of this reduction.
+
+Figure~\ref{fig:cooling_channel_temperature_assessment} currently
+shows the Baseline Model and the Revised Model at $128\,\mathrm{K}$.
+The curves represent the mean relative error across the eight runs.
+The shaded bands span the minimum and maximum errors at each time step.
 
 \begin{figure}[H]
 	\centering
@@ -155,28 +170,30 @@ time step.
 	\includegraphics[width=\linewidth]
 		{Images/5_Physical_Effects_and_Model_Improvement/5.4_Chamber_Init/chamber_cooling_outlet_temperature_relative_error_band_comparison.pdf}
 	
-	\caption{Relative errors in chamber cooling channel outlet temperature
-		during start-up for the Baseline Model and the Revised Model.}
+	\caption[Relative errors in chamber cooling channel outlet temperature
+		during start-up]{Relative errors in chamber cooling channel outlet
+		temperature during start-up. Provisional comparison of the Baseline
+		Model at $180\,\mathrm{K}$ and the Revised Model at $128\,\mathrm{K}$.}
 	\label{fig:cooling_channel_temperature_assessment}
 \end{figure}
 
-% TODO: Quantify the reduction of the temperature overshoot.
-%
-% TODO: Discuss the remaining initial underprediction.
-%
-% TODO: Isolate the influence of the modified initial
-%       wall temperature from the other model adjustments.
+% TODO: Add the intermediate configuration to the figure and update the
+% caption and text. Report the peak positive mean error and its timing
+% for each configuration using the underlying data.
+During the manual adjustment, the Revised Model still overpredicted
+the outlet temperature during ramp-up at $180\,\mathrm{K}$. This
+residual overshoot motivated the reduction in initial wall temperature.
+At $128\,\mathrm{K}$, the peak positive mean error was limited to a few
+per cent. The difference between the two curves shown includes the
+effects of the preceding modifications. Quantifying the contribution
+of the wall temperature adjustment requires the peak positive mean
+error of the Revised Model at $180\,\mathrm{K}$ as a reference.
 
-
-Both models initially underpredict the outlet temperature. The initial
-underprediction is larger and persists longer in the Revised Model.
-The mean error of the Baseline Model passes through zero and then
-reaches a positive peak during ramp-up. In the Revised Model, the mean
-error approaches zero with only a small subsequent overshoot. Towards
-the end of the plotted interval, the mean errors of both models converge.
-
-The comparison captures the combined effect of all modifications in
-the Revised Model. The reduction in overshoot therefore cannot be
-attributed to the lower initial wall temperature alone. Uncertainty
-in the initial state of the methane within the channels may also
-contribute to the remaining underprediction.
+Both configurations shown initially underpredict the outlet
+temperature. This underprediction is larger and persists longer in
+the Revised Model at $128\,\mathrm{K}$ than in the Baseline Model.
+Towards the end of the plotted interval, the mean errors converge.
+The comparison of the two Revised Model configurations must therefore
+also account for the magnitude and duration of the initial
+underprediction. Uncertainty in the initial state of the methane
+within the channels may contribute to this discrepancy.
