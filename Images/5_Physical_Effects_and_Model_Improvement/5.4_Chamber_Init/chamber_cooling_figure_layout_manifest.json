@@ -1,5 +1,5 @@
 {
-  "version": "Chamber cooling correction 1.4",
+  "version": "Chamber cooling correction 1.7",
   "settings_version": "4.4.4",
   "settings_sha256": "9e66c527ebfa23f4cce6dc93a4172d3040b2b2a373e4916755254ee2b652ee08",
   "style_sheets": {},
@@ -12,6 +12,11 @@
     "Run6",
     "Run7",
     "Run8-Boot-Strap"
+  ],
+  "models": [
+    "Baseline Model",
+    "Revised Model",
+    "Revised Model (no CC init. change)"
   ],
   "selected_initialization_variants": {
     "Run1": "default",
@@ -60,12 +65,12 @@
       ],
       "size_mm": [
         160.0,
-        88.0
+        105.00000000000001
       ],
-      "clipping_risk": false,
+      "clipping_risk": true,
       "file": "chamber_cooling_outlet_temperature_relative_error_band_comparison.pdf",
-      "key": "754eb29d7e1ac5a7c97a6f79ff552824ae1eeb612bb50057daf5a1a88fbab948",
-      "sha256": "5aeddd284032cdd5189346491c6826cff0b74ddaa5c681e9f730cadc98c8424f"
+      "key": "bad28b9efd89354774b1ff13830927d5aad4ae9cb27c56c95be1e6cafd8ce2a4",
+      "sha256": "a270f92ee0801b2cc1ea214ef5f0edf66122daa592d2e36708837a979f82a62d"
     }
   ]
 }
