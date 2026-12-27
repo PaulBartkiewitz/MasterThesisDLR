@@ -5,10 +5,20 @@
 \section{Chamber Cooling Channel Initialisation}
 \label{sec:cooling_channel_temperature_correction}
 
-The chamber cooling channel assessment shows an initial
-underprediction of the outlet temperature, followed by
-an overshoot in the Baseline Model that decreases as
-start-up progresses. Through the thermal coupling of
+The outlet temperature error investigated here was
+determined using the integrated Revised Model with the
+modifications described in Sections~\ref{sec:ramp_up}
+to~\ref{sec:piping_thermal_inertia}. In the isolated chamber
+cooling channel submodel, the simulated methane mass flow
+rate did not consistently match the experimental values
+specified in the input file (Figure~\ref{fig:chamber-pressure-and-cooling-mass-flow}).
+The cause of this discrepancy remains unclear. As the mass
+flow rate affects the outlet temperature, the submodel
+results were unsuitable for quantifying the temperature error.
+
+The Baseline Model initially underpredicts the outlet
+temperature and subsequently overpredicts it by a margin
+that decreases as start-up progresses. Through the thermal coupling of
 the expander-bleed cycle, this overprediction may contribute
 to excessive turbine power and affect turbopump speeds,
 pump outlet pressures and combustion chamber pressure.
@@ -111,19 +121,15 @@ therefore mitigate the outlet temperature
 overshoot observed during ramp-up.
 
 Lowering the initial wall temperature in the isolated cooling channel
-submodel did not yield a clear improvement. The initial wall temperature
-was therefore selected using the integrated Revised Model. All other
-submodel adjustments described in Sections~\ref{sec:ramp_up}
-to~\ref{sec:piping_thermal_inertia} were active throughout this process
-so that each trial accounted for their coupled effects on the cooling
-channel operating conditions.
-
-The initial wall temperature was varied iteratively. For each trial,
-the mean relative error in the cooling channel outlet temperature was
-examined across the eight runs. The aim was to bring the mean error
-close to zero as early as possible after the initial underprediction.
-Comparing the error histories led to the selection
-of \texttt{T\_o}~=~$128\,\mathrm{K}$ for the chamber wall nodes.
+submodel did not yield a clear improvement. As the simulation
+environment made it difficult to automate the parameter study,
+the initial wall temperature was adjusted manually in the
+integrated Revised Model. For each trial, the relative error in
+the cooling channel outlet temperature was averaged across the
+eight runs at each time step. The initial wall temperature was
+reduced until the maximum positive value of this mean error
+during ramp-up was only a few per cent. This procedure yielded
+\texttt{T\_o}~=~$128\,\mathrm{K}$ for the chamber wall nodes.
 
 
 %--------------------------------------------------------------------------
