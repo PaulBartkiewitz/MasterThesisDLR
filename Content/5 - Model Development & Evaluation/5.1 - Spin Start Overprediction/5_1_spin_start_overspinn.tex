@@ -123,13 +123,13 @@ their design conditions. The representation of pump
 characteristics in this region is particularly challenging,
 as discussed by Binder~\cite{Binder1997RL10} in the
 development of the transient RL10 engine model.
-
-Zhou et al.~\cite{Zhou2022NaturalFlow} investigated the
-propellant flow through the pump during initial start-up,
-referred to as natural flow. The redirection of the fluid
-by the impeller blades changes its angular momentum,
-resulting in a reaction torque that may influence shaft
-acceleration independently of the turbine torque.
+Zhou et al.~\cite{Zhou2022NaturalFlow} studied the flow of
+propellant through the pump at the onset of start-up, which
+they termed \emph{natural flow}. As the impeller blades
+redirect the propellant, they change its angular momentum.
+In turn, the propellant exerts a torque on the impeller.
+This torque can affect shaft acceleration even if the
+turbine torque remains unchanged.
 
 The pump submodel assessment reveals discrepancies in
 the predicted outlet pressures of both pumps during
@@ -138,7 +138,6 @@ agreement during subsequent acceleration. However, since
 the rotational speeds are prescribed from the experimental
 data, this assessment primarily evaluates the hydraulic
 performance rather than the shaft torque characteristics.
-
 For approximately incompressible flow, neglecting changes
 in kinetic energy, the hydraulic power and corresponding
 shaft torque under normal pumping conditions are given by
@@ -157,10 +156,8 @@ power is correctly predicted, an inaccurate pump efficiency
 may result in an incorrect shaft torque without affecting
 the externally prescribed rotational speed.
 
-In contrast, during the ramp-up investigations at submodel
-level in Sections~5.1 and~5.2, as well as in the Baseline
-Model, the rotational speed is governed by the shaft
-torque balance
+In the coupled turbopump submodel and the Baseline Model,
+the angular acceleration follows from the shaft torque balance
 \begin{equation}
 	J\frac{\mathrm{d}\omega}{\mathrm{d}t}
 	=
@@ -169,7 +166,6 @@ torque balance
 	- M_{\mathrm{mech}}.
 	\label{eq:turbopump_ramp_up_torque_balance}
 \end{equation}
-
 An overprediction of pump efficiency or an underprediction
 of the pressure increase may therefore result in insufficient
 resisting pump torque and excessive shaft acceleration.
