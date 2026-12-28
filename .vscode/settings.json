@@ -1,7 +1,8 @@
 {
     "latex-workshop.latex.outDir": "%DIR%",
     "latex-workshop.view.pdf.viewer": "tab",
-    "latex-workshop.view.pdf.watch.delay": 1000,
+    "latex-workshop.latex.watch.pdf.delay": 1000,
+    "latex-workshop.latex.watch.delay": 10000,
     "latex-workshop.latex.autoBuild.run": "onSave",
     "latex-workshop.latex.autoClean.run": "never",
     "latex-workshop.latex.recipe.default": "first",
