@@ -229,16 +229,18 @@ variation between adjacent tabulated speeds are given by
 	\quad \text{for } n \geq n_{\mathrm{lim}},
 	\label{eq:ramp_up_correction_limits}\\[2pt]
 	f_{\mathrm{ramp}}(n) =
-	f_i + \frac{f_{i+1}-f_i}{n_{i+1}-n_i}(n-n_i).
+	f_{\mathrm{ramp}}(n_i)
+	+ \frac{f_{\mathrm{ramp}}(n_{i+1})-f_{\mathrm{ramp}}(n_i)}
+	{n_{i+1}-n_i}(n-n_i).
 	\label{eq:ramp_up_linear_interpolation}
 \end{gather}
 At and above the rotational speed $n_{\mathrm{lim}}$, the
 correction factor is unity, preserving the original turbine
 performance. Separate one-dimensional lookup tables for the
-OTP and FTP specify the correction factors $f_i$ at rotational
+OTP and FTP specify the correction factors $f_{\mathrm{ramp}}(n_i)$ at rotational
 speeds $n_i$. For speeds between $n_i$ and $n_{i+1}$, the
-correction factor is interpolated linearly between $f_i$
-and $f_{i+1}$.
+correction factor is interpolated linearly between the
+corresponding tabulated values.
 
 
 \subsubsection{Calibration of the Correction Characteristics}
