@@ -1,0 +1,61 @@
+\section{Quantitative Assessment of Model Accuracy}
+\label{subsec:quantitative_model_accuracy}
+
+The mean error can conceal deviations of opposite sign in individual runs.
+For each quantity, the normalised root mean square error (NRMSE) is therefore
+evaluated separately for each model $m$ and run $r$ within each phase:
+\begin{equation}
+    E_{m,r} =
+    \sqrt{\frac{1}{N_r}\sum_{i=1}^{N_r}
+    \left(\frac{x_{m,r}(t_i)-x_{\mathrm{exp},r}(t_i)}
+    {x_{\mathrm{ref}}}\right)^2}.
+    \label{eq:integrated_nrmse}
+\end{equation}
+Here, $N_r$ is the number of valid samples on a common time grid.
+Both models use the same experimental samples and reference value.
+The arithmetic mean $\overline{E}_m$ assigns equal weight to each
+of the runs available for both models. For a non-zero baseline error,
+the percentage reduction is
+\begin{equation}
+    I = \left(1-\frac{\overline{E}_{\mathrm{Revised}}}
+    {\overline{E}_{\mathrm{Baseline}}}\right)100\,\%.
+    \label{eq:integrated_error_reduction}
+\end{equation}
+Positive values indicate a reduction in error and negative values
+indicate an increase. Table~\ref{tab:integrated_model_summary} separates
+ramp-up ($\tau \leq 0.045$) from post-ramp-up ($\tau > 0.045$).
+
+\begin{table}[htbp]
+    \centering
+    \caption{Mean NRMSE and percentage reduction during start-up.
+    B and R denote the Baseline Model and the Revised Model, respectively.
+    Dashes indicate results pending evaluation.}
+    \label{tab:integrated_model_summary}
+    \small
+    \begin{tabular}{@{}lccc@{\quad}ccc@{}}
+        \toprule
+        & \multicolumn{3}{c}{Ramp-up} & \multicolumn{3}{c}{Post-ramp-up} \\
+        \cmidrule(lr){2-4}\cmidrule(lr){5-7}
+        Quantity & B & R & $I$ (\%) & B & R & $I$ (\%) \\
+        \midrule
+        Chamber pressure & -- & -- & -- & -- & -- & -- \\
+        OTP shaft speed & -- & -- & -- & -- & -- & -- \\
+        FTP shaft speed & -- & -- & -- & -- & -- & -- \\
+        Oxidizer pump outlet pressure & -- & -- & -- & -- & -- & -- \\
+        Fuel pump outlet pressure & -- & -- & -- & -- & -- & -- \\
+        Chamber cooling outlet temperature & -- & -- & -- & -- & -- & -- \\
+        Nozzle cooling outlet temperature & -- & -- & -- & -- & -- & -- \\
+        OTP turbine inlet temperature & -- & -- & -- & -- & -- & -- \\
+        FTP turbine inlet temperature & -- & -- & -- & -- & -- & -- \\
+        MOV mass flow rate & -- & -- & -- & -- & -- & -- \\
+        MFV mass flow rate & -- & -- & -- & -- & -- & -- \\
+        RAV mass flow rate & -- & -- & -- & -- & -- & -- \\
+        FCV mass flow rate & -- & -- & -- & -- & -- & -- \\
+        TFV mass flow rate & -- & -- & -- & -- & -- & -- \\
+        TOV mass flow rate & -- & -- & -- & -- & -- & -- \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+% TODO: Report valid run counts and investigate deterioration in individual runs.
+% Compare with Section 5.1 only after matching the order of averaging and RMSE calculation.

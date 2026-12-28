@@ -1,47 +1,126 @@
-
-\section{Transient Start-Up Behaviour}
+\section{Assessment of the Transient Engine Behaviour}
 \label{sec:integrated_startup}
+\label{subsec:overall_transient_behaviour}
 
-The start-up of the LUMEN engine involves strongly
-coupled thermal, hydraulic, and mechanical processes.
+Following Section~\ref{chap:methodology}, the upper panels compare
+the Revised Model with measurements for Runs~4 and~6. The lower panels
+compare the errors of both models across all runs with matching data.
+Lines represent the arithmetic mean and shaded bands span the minimum
+and maximum at each time. These bands describe variation between runs.
+The mass flow comparison shows only the error distributions.
 
-This section examines the ability of the improved model
-to reproduce the experimentally observed start-up sequence
-and its characteristic transient behaviour.
-
-
-\subsection{Initial Chilldown and Thermal Conditioning}
-\label{subsec:integrated_chilldown}
-
-% TODO:
-% Compare fluid temperatures during initial chilldown.
-% Discuss thermal inertia and heat transfer.
-% Evaluate downstream temperature predictions.
-
-
-\subsection{Turbopump Acceleration}
+\subsection{Chamber Pressure and Turbopump Shaft Speeds}
 \label{subsec:integrated_turbopump_acceleration}
-
-% TODO:
-% Compare fuel and oxidizer shaft speeds.
-% Discuss acceleration rates.
-% Identify temporal deviations.
-% Relate deviations to turbine and pump power balances.
-
-
-\subsection{Ignition and Chamber Pressure Build-Up}
 \label{subsec:integrated_ignition}
 
-% TODO:
-% Compare experimental and simulated ignition timing.
-% Evaluate chamber pressure evolution.
-% Discuss pressure build-up rates and transient discrepancies.
+The Baseline Model predicts an early rise in chamber pressure.
+Figure~\ref{fig:integrated_dynamics} compares the timing of this rise
+with the acceleration of both turbopumps. The normalised absolute error
+in Equation~\eqref{eq:absolute_normalized_model_error} retains the sign
+of the deviation and remains defined at zero shaft speed.
 
+\begin{figure}[htbp]
+    \centering
+    \begin{minipage}{.75\linewidth}
+        \includegraphics[width=\linewidth]{Images/6_Revised/chamber.pdf}
+    \end{minipage}\par\medskip
+    \begin{minipage}{.48\linewidth}
+        \includegraphics[width=\linewidth]{Images/6_Revised/otp_speed.pdf}
+    \end{minipage}%
+    \hfill
+    \begin{minipage}{.48\linewidth}
+        \includegraphics[width=\linewidth]{Images/6_Revised/ftp_speed.pdf}
+    \end{minipage}
+    \caption{Chamber pressure (top), OTP and FTP shaft speeds (bottom)
+    and the corresponding normalised absolute errors during start-up.}
+    \label{fig:integrated_dynamics}
+\end{figure}
 
-\subsection{Transition Towards the Operating Point}
+% TODO: Compare the pressure rise, shaft acceleration and post-ramp-up offsets.
+% Distinguish imposed ignition timing from the predicted pressure response.
+
+\subsection{Pump Outlet Pressures}
 \label{subsec:integrated_operating_point}
 
-% TODO:
-% Examine stabilization of shaft speeds and pressures.
-% Compare quasi-steady operating conditions.
-% Identify remaining offsets after acceleration.
+The pump submodels remain unchanged. Figure~\ref{fig:integrated_pumps}
+allows the pressure response of each pump to be assessed alongside
+the corresponding shaft speed in Figure~\ref{fig:integrated_dynamics}.
+Relative errors follow Equation~\eqref{eq:relative_model_error} and
+exclude zero and near-zero measurements throughout this chapter.
+At each time $t$, the mean relative error for model $m$ is
+\begin{equation}
+    \overline{\varepsilon}_{\mathrm{rel},m}(t)
+    = \frac{1}{|\mathcal{R}(t)|}
+    \sum_{r\in\mathcal{R}(t)} \varepsilon_{\mathrm{rel},m,r}(t),
+    \label{eq:integrated_relative_error}
+\end{equation}
+where $\mathcal{R}(t)$ contains the runs with valid data for both
+models and the experiment. No mean is reported for an empty set.
+
+\begin{figure}[htbp]
+    \centering
+    \begin{minipage}{.48\linewidth}
+        \includegraphics[width=\linewidth]{Images/6_Revised/otp_p.pdf}
+    \end{minipage}%
+    \hfill
+    \begin{minipage}{.48\linewidth}
+        \includegraphics[width=\linewidth]{Images/6_Revised/ftp_p.pdf}
+    \end{minipage}
+    \caption{Oxidizer and fuel pump outlet pressures and relative errors during start-up.}
+    \label{fig:integrated_pumps}
+\end{figure}
+
+\subsection{Thermal Behaviour}
+\label{subsec:integrated_chilldown}
+
+The comparison of the chamber and nozzle cooling channel outlets
+in Figure~\ref{fig:integrated_cooling} extends the assessment of the
+initial chamber wall temperature in Section~\ref{sec:cooling_channel_temperature_correction}.
+The turbine inlet temperatures in Figure~\ref{fig:integrated_inlets}
+also enter the post-ramp-up turbine power correction.
+
+\begin{figure}[htbp]
+    \centering
+    \begin{minipage}{.48\linewidth}
+        \includegraphics[width=\linewidth]{Images/6_Revised/chamber_T.pdf}
+    \end{minipage}%
+    \hfill
+    \begin{minipage}{.48\linewidth}
+        \includegraphics[width=\linewidth]{Images/6_Revised/nozzle_T.pdf}
+    \end{minipage}
+    \caption{Chamber and nozzle cooling channel outlet temperatures and relative errors during start-up.}
+    \label{fig:integrated_cooling}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \begin{minipage}{.48\linewidth}
+        \includegraphics[width=\linewidth]{Images/6_Revised/otp_T.pdf}
+    \end{minipage}%
+    \hfill
+    \begin{minipage}{.48\linewidth}
+        \includegraphics[width=\linewidth]{Images/6_Revised/ftp_T.pdf}
+    \end{minipage}
+    \caption{OTP and FTP turbine inlet temperatures and relative errors during start-up.}
+    \label{fig:integrated_inlets}
+\end{figure}
+
+% TODO: Check initial underprediction, overshoot and subsequent convergence separately.
+
+\subsection{Mass Flow Rates}
+\label{subsec:integrated_mass_flows}
+
+Figure~\ref{fig:integrated_flows} compares the six valve mass flow rates
+using the same error definition as Figure~\ref{fig:validation_massflow_relative_errors}.
+The broad range of FCV errors in the baseline assessment warrants
+particular attention to individual runs.
+
+\begin{figure}[htbp]
+    \centering
+    \begin{minipage}{1\linewidth}
+        \includegraphics[width=\linewidth]{Images/6_Revised/flows.pdf}
+    \end{minipage}
+    \caption{Relative mass flow rate errors at the MOV, MFV, RAV, FCV, TFV and TOV for the Baseline Model and the Revised Model.}
+    \label{fig:integrated_flows}
+\end{figure}
+\clearpage

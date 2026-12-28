@@ -1,17 +1,18 @@
 
-\section{Analysis of Remaining Model Deviations}
+\section{Remaining Deviations and Model Limitations}
 \label{sec:remaining_model_deviations}
 
-Despite the implemented improvements, deviations between
-simulated and experimental engine behaviour may remain.
-
-This section discusses the most significant discrepancies
-and investigates possible explanations based on component
-interactions, modelling assumptions, and uncertainties.
-
+\label{sec:overall_model_assessment}
+The comparison of the coupled engine with the subsystem results
+provides a basis for assessing how the adjustments interact.
 
 \subsection{Systematic Deviations in Engine Parameters}
 \label{subsec:systematic_deviations}
+
+The sign of the mean error indicates whether the model tends to
+overpredict or underpredict a quantity. The individual runs show
+whether this tendency persists across operating points or whether
+deviations of opposite sign cancel in the mean.
 
 % TODO:
 % Identify overpredicted and underpredicted variables.
@@ -22,6 +23,11 @@ interactions, modelling assumptions, and uncertainties.
 \subsection{Coupling Effects Between Engine Components}
 \label{subsec:component_coupling}
 
+The shaft speeds and pump outlet pressures provide a link between
+the turbopump assessment and the chamber pressure response. A change
+in chamber pressure alone cannot establish the contribution of an
+individual turbine or thermal adjustment.
+
 % TODO:
 % Investigate interactions between turbine and pump power.
 % Discuss thermal effects on turbine inlet conditions.
@@ -30,6 +36,11 @@ interactions, modelling assumptions, and uncertainties.
 
 \subsection{Model Assumptions and Uncertainties}
 \label{subsec:model_uncertainties}
+
+The reference turbine powers used in the subsystem assessment depend
+on the pump submodels. Agreement with measured shaft speeds therefore
+does not independently verify the physical origin of the inferred
+power losses.
 
 % TODO:
 % Discuss assumptions in fluid and thermal modelling.
