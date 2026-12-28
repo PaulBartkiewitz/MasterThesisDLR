@@ -221,29 +221,25 @@ turbine torque and resulting shaft power are given by
 
 At identical turbine operating conditions, this
 corresponds to a proportional reduction in the turbine
-efficiency. To preserve the original turbine performance
-at higher rotational speeds, the correction factor is
-subject to the conditions
-\begin{equation}
+efficiency. The bounds on the correction factor and its
+variation between adjacent tabulated speeds are given by
+\begin{gather}
 	0 < f_{\mathrm{ramp}}(n) \leq 1,
 	\qquad
 	f_{\mathrm{ramp}}(n) = 1
 	\quad \text{for } n \geq n_{\mathrm{lim}},
-	\label{eq:ramp_up_correction_limits}
-\end{equation}
-where $n_{\mathrm{lim}}$ denotes the rotational speed
-above which the correction is no longer applied.
-
-Separate correction characteristics are implemented
-for the OTP and FTP using one-dimensional lookup tables.
-Between the specified rotational speeds $n_i$ and
-$n_{i+1}$, the correction factor is obtained through
-linear interpolation:
-\begin{equation}
+	\label{eq:ramp_up_correction_limits}\\
 	f_{\mathrm{ramp}}(n) =
 	f_i + \frac{f_{i+1}-f_i}{n_{i+1}-n_i}(n-n_i).
 	\label{eq:ramp_up_linear_interpolation}
-\end{equation}
+\end{gather}
+At and above the rotational speed $n_{\mathrm{lim}}$, the
+correction factor is unity, preserving the original turbine
+performance. Separate one-dimensional lookup tables for the
+OTP and FTP specify the correction factors $f_i$ at rotational
+speeds $n_i$. For speeds between $n_i$ and $n_{i+1}$, the
+correction factor is interpolated linearly between $f_i$
+and $f_{i+1}$.
 
 
 \subsubsection{Calibration of the Correction Characteristics}
