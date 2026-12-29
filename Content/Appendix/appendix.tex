@@ -262,19 +262,19 @@ Heat transfer can affect performance characteristics inferred from
 turbomachinery measurements
 \cite{Sirakov2011HeatTransfer,KazemiBakhshmand2021Turbocharger}.
 The present model assumes that the original turbine map already
-accounts for the equilibrium heat transfer. Replacing that contribution
+accounts for equilibrium heat transfer. Replacing that contribution
 in Eq.~\eqref{eq:turbine_thermal_energy_balance} by the transient heat
-flow and introducing a dimensionless weighting factor \(\beta\geq0\)
-gives the corrected shaft power
+flow gives the corrected shaft power
 \begin{equation}
  P_{\mathrm{corr}}=P_{\mathrm{orig}}
- +\beta(\dot Q_{\mathrm{ref}}-\dot Q_{\mathrm{actual}}).
+ +(\dot Q_{\mathrm{ref}}-\dot Q_{\mathrm{actual}}).
  \label{eq:turbine_thermal_power_correction}
 \end{equation}
 The indices \(\mathrm{orig}\) and \(\mathrm{corr}\) denote the original
-and corrected predictions. The map assumption and the prescribed
-weighting are specific to this model. At equilibrium the two heat
-flows coincide and the correction vanishes.
+and corrected predictions. The heat-flow difference is applied
+without additional scaling, corresponding to the unit weighting
+used for every investigated run. At equilibrium the two heat flows
+coincide and the correction vanishes.
 
 \subsection{Parameter Identification}
 
@@ -312,7 +312,7 @@ actual rate. Equation~\eqref{eq:turbine_thermal_metal_balance} gives
 =(H+K)(T_{m,\mathrm{eq}}-T_m)\). Combining these expressions yields
 \begin{equation}
  P_{\mathrm{corr}}-P_{\mathrm{orig}}
- =-\beta\frac{H}{H+K}C_{\mathrm{th}}\frac{\mathrm dT_m}{\mathrm dt}.
+ =-\frac{H}{H+K}C_{\mathrm{th}}\frac{\mathrm dT_m}{\mathrm dt}.
  \label{eq:turbine_thermal_storage_dependency}
 \end{equation}
 Only heating can reduce the predicted power. For a single run, the
@@ -326,7 +326,7 @@ the first and last evaluated times \(t_1\) and \(t_2\) is
 Since \(0\leq H/(H+K)\leq1\), omitting this factor bounds the attainable
 reduction from above for the calculated metal temperature history,
 \begin{equation}
- E_{\mathrm{storage}}=\beta\int_{t_1}^{t_2}
+ E_{\mathrm{storage}}=\int_{t_1}^{t_2}
  \max\!\left(C_{\mathrm{th}}\frac{\mathrm dT_m}{\mathrm dt},0\right)
  \,\mathrm dt .
  \label{eq:turbine_thermal_storage_energy}
