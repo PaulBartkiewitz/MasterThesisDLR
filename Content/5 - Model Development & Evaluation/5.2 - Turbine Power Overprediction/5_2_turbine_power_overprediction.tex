@@ -5,30 +5,12 @@
 \section{Post-Ramp-Up Model Improvement}
 \label{sec:turbine_power_overprediction}
 
-The preceding assessment of the turbopump
-models in Section~\ref{sec:tp_without_spin_start} reveals
-a significant overprediction of the turbine shaft power
-for both turbopumps following the initial ramp-up phase.
-In the Baseline Model, this overprediction may contribute
-to the observed chamber pressure overshoot.
-
-Due to the strongly coupled nature of the expander-bleed
-cycle, this discrepancy may be further amplified through
-the thermal interaction between the combustion chamber,
-the regenerative cooling system and the turbines.
-An increase in chamber pressure generally promotes
-increased heat transfer to the coolant, potentially
-increasing the turbine inlet temperature and the
-available turbine power. This may, in turn, further
-increase the rotational speeds and pump outlet pressures,
-thereby amplifying the initial discrepancy.
-
-While Section~\ref{sec:ramp_up} addresses the
-discrepancies during the initial acceleration of the
-turbopumps, the following investigation focuses on the
-remaining power discrepancies after ramp-up. Based on
-an investigation of their potential physical origins,
-a semi-empirical correction model is developed.
+Under the experimentally prescribed boundary conditions in
+Section~\ref{sec:tp_without_spin_start}, the coupled turbopump
+submodel overpredicts turbine shaft power for both turbopumps
+after ramp-up. This section investigates the potential physical
+causes of the overprediction and develops a semi-empirical
+correction.
 
 
 %--------------------------------------------------------------------------
