@@ -23,9 +23,11 @@ The overall model shown in Figure~\ref{fig:schematic_baseline_LUMEN_model} consi
 
 \paragraph{Simulation Setup}
 
-All simulations are performed using a relative solver
-tolerance of $10^{-4}$ and a timestep of
-$0.1\,\mathrm{s}$. This timestep provides sufficient
+During the first $5\,\mathrm{s}$ of each simulation, a relative solver
+tolerance of $10^{-5}$ is used to apply stricter error control during
+the initial transient. After this interval, the tolerance is set to
+$10^{-4}$. A damping factor of $1.5$ and a timestep of
+$0.1\,\mathrm{s}$ are used throughout. This timestep provides sufficient
 temporal resolution for the transient analyses while
 maintaining reasonable computational times.
 
