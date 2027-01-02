@@ -23,9 +23,7 @@ The overall model shown in Figure~\ref{fig:schematic_baseline_LUMEN_model} consi
 
 \paragraph{Simulation Setup}
 
-The \texttt{CVODE\_BDF\_SPARSE} solver is used for all simulations.
-
-During the first $5\,\mathrm{s}$ of each simulation, a relative solver
+All simulations use the \texttt{CVODE\_BDF\_SPARSE} solver. During the first $5\,\mathrm{s}$ of each simulation, a relative solver
 tolerance of $10^{-5}$ is used to apply stricter error control during
 the initial transient. After this interval, the tolerance is set to
 $10^{-4}$. A damping factor of $1.5$ and a timestep of
